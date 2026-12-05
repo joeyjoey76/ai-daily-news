@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Daily — 每日 AI 重要新闻</title>
+<meta name="description" content="每天早上 6 点更新：AI 模型进展、资本市场、中美 AI 竞争、开源模型等重要新闻，按分类汇总。">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">AI&nbsp;DAILY</a>
+    <div class="header-right">
+      <div class="header-meta">
+        <span id="today-label"></span>
+        <span class="dot">·</span>
+        <span data-i18n="daily_update">每天 06:00 更新</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="zh" class="active">中文</button>
+        <button data-lang="ja">日本語</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 data-i18n="hero_title">今日 AI 要闻</h1>
+    <p class="hero-sub" id="update-label">…</p>
+  </section>
+
+  <nav class="filters" id="filters" aria-label="Category filters"></nav>
+
+  <section id="top-story"></section>
+  <div id="sections"></div>
+  <p class="empty" id="empty" hidden data-i18n="empty">该分类今天暂无新闻。</p>
+
+  <section class="archive">
+    <h2 data-i18n="archive">往期归档</h2>
+    <div class="archive-list" id="archive-list"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p data-i18n="disclaimer">内容自动采集自公开来源，标题链接指向原文。本站仅做新闻汇总，不构成投资建议。</p>
+    <p class="foot-meta" id="foot-meta"></p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
