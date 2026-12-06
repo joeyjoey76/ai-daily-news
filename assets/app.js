@@ -1,38 +1,43 @@
 (function () {
-  // ---------- 三语词典：界面与分类名全部走这里，新闻标题/摘要保留原文并链接出处 ----------
+  // ---------- 三语词典：界面、分类名、栏目名；每条新闻的摘要按当前语言取 summaries[lang] ----------
   const I18N = {
     zh: {
-      locale: 'zh-CN', daily_update: '每天 06:00 更新', hero_title: '今日 AI 要闻',
-      archive: '往期归档', empty: '该分类今天暂无新闻。', top: '头条',
-      disclaimer: '内容自动采集自公开来源，标题链接指向原文。本站仅做新闻汇总，不构成投资建议。',
+      locale: 'zh-CN', hero_title: '今日 AI 要闻', toc_title: '一分钟速览',
+      intro: '每天早上 6 点，为你汇总过去 24 小时 AI 领域最重要的新闻 — 模型进展、资本市场、中美竞争与开源动态，每条附摘要与原文链接。',
+      archive: '往期归档', empty: '该分类今天暂无新闻。',
+      disclaimer: '内容自动采集自公开来源，每条新闻末尾附原文链接。本站仅做新闻汇总，不构成投资建议。',
       loading: '正在加载最新数据…', load_failed: '数据加载失败，请稍后再试。',
+      source: '来源', read_more: '阅读原文',
       summary: (date, count, t) => `${date} · 共 ${count} 条 · 更新于 ${t}`,
       summary_archive: (date, count) => `${date}（归档）· 共 ${count} 条`,
       data_date: d => `数据日期 ${d}`, no_data: '（无）',
       cats: { all: '全部', model: '模型进展', capital: '资本市场', us_china: '中美竞争', open_source: '开源模型', policy: '政策监管', industry: '行业应用', general: '行业动态' }
     },
     ja: {
-      locale: 'ja-JP', daily_update: '毎日 06:00 更新', hero_title: '今日のAIニュース',
-      archive: '過去のアーカイブ', empty: 'このカテゴリのニュースは今日はありません。', top: 'トップ',
-      disclaimer: 'コンテンツは公開ソースから自動収集し、タイトルは原文へのリンクです。ニュースのまとめであり、投資助言ではありません。',
+      locale: 'ja-JP', hero_title: '今日のAIニュース', toc_title: '1分で速覧',
+      intro: '毎朝6時、過去24時間のAI分野の重要ニュースをまとめます — モデルの進展、資本市場、米中競争、オープンソース動向。各記事に要約と原文リンク付き。',
+      archive: '過去のアーカイブ', empty: 'このカテゴリのニュースは今日はありません。',
+      disclaimer: 'コンテンツは公開ソースから自動収集し、各ニュースの末尾に原文リンクを付けています。ニュースのまとめであり、投資助言ではありません。',
       loading: '最新データを読み込み中…', load_failed: 'データの読み込みに失敗しました。しばらくしてからお試しください。',
+      source: '出典', read_more: '原文を読む',
       summary: (date, count, t) => `${date} · 全 ${count} 件 · ${t} 更新`,
       summary_archive: (date, count) => `${date}（アーカイブ）· 全 ${count} 件`,
       data_date: d => `データ日付 ${d}`, no_data: '（なし）',
       cats: { all: 'すべて', model: 'モデル進展', capital: '資本市場', us_china: '米中競争', open_source: 'オープンソース', policy: '政策・規制', industry: '産業応用', general: '業界動向' }
     },
     en: {
-      locale: 'en-US', daily_update: 'Updated daily at 06:00', hero_title: "Today's AI News",
-      archive: 'Archive', empty: 'No news in this category today.', top: 'Top Story',
-      disclaimer: 'Content is collected automatically from public sources; titles link to the original articles. This site is a news digest, not investment advice.',
+      locale: 'en-US', hero_title: "Today's AI News", toc_title: 'One-Minute Overview',
+      intro: 'Every day at 06:00, a digest of the most important AI news of the past 24 hours — model progress, capital markets, US–China rivalry and open source, each with a summary and a link to the original story.',
+      archive: 'Archive', empty: 'No news in this category today.',
+      disclaimer: 'Content is collected automatically from public sources; each item ends with a link to the original article. This site is a news digest, not investment advice.',
       loading: 'Loading the latest data…', load_failed: 'Failed to load data. Please try again later.',
+      source: 'Source', read_more: 'Read the original',
       summary: (date, count, t) => `${date} · ${count} stories · updated ${t}`,
       summary_archive: (date, count) => `${date} (archive) · ${count} stories`,
       data_date: d => `Data date ${d}`, no_data: ' (none)',
       cats: { all: 'All', model: 'Model Progress', capital: 'Capital Markets', us_china: 'US–China Rivalry', open_source: 'Open Source', policy: 'Policy & Regulation', industry: 'Industry Applications', general: 'Industry News' }
     }
   };
-  // 分类展示顺序固定，页面按此顺序分区分组显示，不混杂
   const CAT_ORDER = ['model', 'capital', 'us_china', 'open_source', 'policy', 'industry', 'general'];
 
   let lang = localStorage.getItem('ai-daily-lang') || 'zh';
@@ -44,6 +49,8 @@
   const esc = s => (s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmtTime = iso => iso ? new Date(iso).toLocaleString(t().locale, { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
   const catName = key => t().cats[key] || key;
+  const summaryOf = item => (item.summaries && (item.summaries[lang] || item.summaries.en)) || item.summary || '';
+  const itemId = (item, idx) => 'n' + idx;
 
   function applyStatic() {
     document.documentElement.lang = { zh: 'zh-CN', ja: 'ja-JP', en: 'en' }[lang];
@@ -52,43 +59,44 @@
     $('today-label').textContent = new Date().toLocaleDateString(t().locale, { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' });
   }
 
-  function renderFilters() {
-    const counts = {};
-    items.forEach(i => { counts[i.category] = (counts[i.category] || 0) + 1; });
+  function renderFilters(counts) {
     const keys = ['all', ...CAT_ORDER.filter(k => counts[k])];
     $('filters').innerHTML = keys.map(k =>
       `<button class="chip ${k === currentCat ? 'active' : ''}" data-cat="${k}">${catName(k)}${k === 'all' ? ` ${items.length}` : ` ${counts[k] || 0}`}</button>`).join('');
   }
 
-  function card(item, isTop) {
-    const meta = `<div class="meta"><span>${esc(item.source)}</span><span>${fmtTime(item.published_at)}</span></div>`;
-    if (isTop) return `<article class="top-card"><span class="tag">${t().top} · ${catName(item.category)}</span>
-      <h2><a href="${esc(item.link)}" target="_blank" rel="noopener">${esc(item.title)}</a></h2>
-      <p>${esc(item.summary)}</p>${meta}</article>`;
-    return `<article class="card"><h3><a href="${esc(item.link)}" target="_blank" rel="noopener">${esc(item.title)}</a></h3>
-      <p>${esc(item.summary)}</p>${meta}</article>`;
-  }
-
   function render() {
     applyStatic();
-    renderFilters();
+    const counts = {};
+    items.forEach(i => { counts[i.category] = (counts[i.category] || 0) + 1; });
+    renderFilters(counts);
     const visible = currentCat === 'all' ? items : items.filter(i => i.category === currentCat);
     $('empty').hidden = visible.length > 0;
-    // 头条：全部视图时取第一条
-    let rest = visible;
-    if (currentCat === 'all' && visible.length) {
-      $('top-story').innerHTML = card(visible[0], true);
-      rest = visible.slice(1);
-    } else $('top-story').innerHTML = '';
-    // 按分类分区显示：每个分类一个区块（标题+条数+卡片网格）
+
+    // 速览目录：与正文同序，■ + 标题，点击跳到对应条目
+    $('toc-box').style.display = visible.length ? '' : 'none';
+    $('toc-list').innerHTML = visible.map((item, i) =>
+      `<li><a href="#${itemId(item, items.indexOf(item))}">■ ${esc(item.title)}</a></li>`).join('');
+
+    // 正文：按分类分区，编号横幅标题（02 起，01 留给速览）
     const groups = {};
-    rest.forEach(i => { (groups[i.category] = groups[i.category] || []).push(i); });
+    visible.forEach(i => { (groups[i.category] = groups[i.category] || []).push(i); });
     const order = currentCat === 'all' ? CAT_ORDER : [currentCat];
-    $('sections').innerHTML = order.filter(k => groups[k]).map(k => `
-      <section class="cat-section">
-        <div class="cat-head"><h2>${catName(k)}</h2><span class="cat-count">${groups[k].length}</span></div>
-        <div class="grid">${groups[k].map(i => card(i, false)).join('')}</div>
-      </section>`).join('');
+    let secNo = 1;
+    $('sections').innerHTML = order.filter(k => groups[k]).map(k => {
+      secNo += 1;
+      const no = String(secNo).padStart(2, '0');
+      const body = groups[k].map(item => `
+        <article class="news-item" id="${itemId(item, items.indexOf(item))}">
+          <h3><a href="${esc(item.link)}" target="_blank" rel="noopener">${esc(item.title)}</a></h3>
+          <p class="news-summary">${esc(summaryOf(item))}</p>
+          <p class="news-source">${t().source}：${esc(item.source)} · ${fmtTime(item.published_at)} · <a href="${esc(item.link)}" target="_blank" rel="noopener">${t().read_more} →</a></p>
+        </article>`).join('');
+      return `<section class="cat-section">
+        <div class="section-banner"><span class="sec-no">${no}</span><h2>${catName(k)}</h2><span class="cat-count">${groups[k].length}</span></div>
+        ${body}</section>`;
+    }).join('');
+
     if (currentData) {
       $('update-label').textContent = currentData.archived
         ? t().summary_archive(currentData.date, currentData.count)
@@ -128,7 +136,7 @@
     const box = $('archive-list'), now = new Date();
     for (let d = 1; d <= 14; d++) {
       const day = new Date(now); day.setDate(day.getDate() - d);
-      const key = day.toLocaleDateString('sv-SE'); // YYYY-MM-DD 本地日期
+      const key = day.toLocaleDateString('sv-SE');
       const btn = document.createElement('button');
       btn.textContent = key;
       btn.addEventListener('click', async () => {
