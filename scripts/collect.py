@@ -176,8 +176,21 @@ def main():
 
     collected.sort(key=lambda i: i["_score"], reverse=True)
     top = collected[: args.max]
+
+    # 三语摘要：默认用原文摘要兜底；若旧数据里同一链接已有人工/AI 生成的三语摘要则保留，不覆盖
+    previous = {}
+    latest_path = ROOT / "data" / "latest.json"
+    if latest_path.exists():
+        try:
+            for old in json.loads(latest_path.read_text(encoding="utf-8")).get("items", []):
+                if old.get("summaries"):
+                    previous[old.get("link", "")] = old["summaries"]
+        except Exception:
+            pass
     for i in top:
         i.pop("_score", None)
+        i["summaries"] = previous.get(i["link"]) or {
+            "zh": i["summary"], "ja": i["summary"], "en": i["summary"]}
 
     payload = {
         "date": now.strftime("%Y-%m-%d"),
