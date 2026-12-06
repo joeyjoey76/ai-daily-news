@@ -26,6 +26,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "chore: daily AI news $(date -u +%F)"
+            git commit -m "chore: daily AI news $(TZ=Asia/Tokyo date +%F)"
             git push
           fi
