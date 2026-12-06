@@ -15,7 +15,8 @@ fi
 
 cp "$APP_DIR/deploy/nginx.conf" /etc/nginx/sites-available/ai-daily-news
 ln -sf /etc/nginx/sites-available/ai-daily-news /etc/nginx/sites-enabled/ai-daily-news
-rm -f /etc/nginx/sites-enabled/default
+# 注意：绝不删除/修改已有的其他站点配置。本站只是新增一个 server 块，
+# 与现有网站靠 server_name（域名）区分，互不影响。改完先 nginx -t 通过才 reload。
 cp "$APP_DIR/deploy/ai-daily-news.cron" /etc/cron.d/ai-daily-news
 chmod +x "$APP_DIR/deploy/update.sh"
 
