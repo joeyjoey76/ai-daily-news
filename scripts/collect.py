@@ -183,14 +183,19 @@ def main():
     if latest_path.exists():
         try:
             for old in json.loads(latest_path.read_text(encoding="utf-8")).get("items", []):
-                if old.get("summaries"):
-                    previous[old.get("link", "")] = old["summaries"]
+                if old.get("summaries") or old.get("titles"):
+                    previous[old.get("link", "")] = {
+                        "summaries": old.get("summaries"), "titles": old.get("titles")}
         except Exception:
             pass
     for i in top:
         i.pop("_score", None)
-        i["summaries"] = previous.get(i["link"]) or {
+        prev = previous.get(i["link"]) or {}
+        i["summaries"] = prev.get("summaries") or {
             "zh": i["summary"], "ja": i["summary"], "en": i["summary"]}
+        # 三语标题（速览目录用）：已有则保留，没有先用原标题兜底，等每日补齐任务生成
+        i["titles"] = prev.get("titles") or {
+            "zh": i["title"], "ja": i["title"], "en": i["title"]}
 
     payload = {
         "date": now.strftime("%Y-%m-%d"),
