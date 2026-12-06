@@ -50,6 +50,7 @@
   const fmtTime = iso => iso ? new Date(iso).toLocaleString(t().locale, { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
   const catName = key => t().cats[key] || key;
   const summaryOf = item => (item.summaries && (item.summaries[lang] || item.summaries.en)) || item.summary || '';
+  const titleOf = item => (item.titles && (item.titles[lang] || item.titles.en)) || item.title || '';
   const itemId = (item, idx) => 'n' + idx;
 
   function applyStatic() {
@@ -76,7 +77,7 @@
     // 速览目录：与正文同序，■ + 标题，点击跳到对应条目
     $('toc-box').style.display = visible.length ? '' : 'none';
     $('toc-list').innerHTML = visible.map((item, i) =>
-      `<li><a href="#${itemId(item, items.indexOf(item))}">■ ${esc(item.title)}</a></li>`).join('');
+      `<li><a href="#${itemId(item, items.indexOf(item))}">■ ${esc(titleOf(item))}</a></li>`).join('');
 
     // 正文：按分类分区，编号横幅标题（02 起，01 留给速览）
     const groups = {};
