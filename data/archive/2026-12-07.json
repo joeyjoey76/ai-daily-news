@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T11:20:10.795228+09:00",
+  "count": 8,
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "date": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "category": "model",
+      "published_at": "2026-12-06T05:22:40+09:00",
+      "summaries": {
+        "zh": "OpenAI 与 Anthropic 发表联合声明，回应近期一项引发美国联邦安全机构警觉的密码学研究，称新发现的漏洞并不构成迫在眉睫的威胁。",
+        "ja": "OpenAIとAnthropicが共同声明を発表。連邦セキュリティ機関に警戒感を与えた最近の暗号研究について、新たに見つかった脆弱性は差し迫った脅威ではないとの見解を示した。",
+        "en": "OpenAI and Anthropic issued a joint statement on recent cryptography research that had alarmed federal security agencies, saying the newly found vulnerabilities are not an immediate threat."
+      },
+      "titles": {
+        "zh": "OpenAI 与 Anthropic：新发现的密码学漏洞并非迫在眉睫的威胁",
+        "ja": "OpenAIとAnthropic「新たに見つかった暗号の脆弱性は差し迫った脅威ではない」",
+        "en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "date": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "category": "capital",
+      "published_at": "2026-12-07T06:42:49+09:00",
+      "summaries": {
+        "zh": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "ja": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "en": "Anything is recommending that its app-building customers migrate to rival Replit."
+      },
+      "titles": {
+        "zh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "ja": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "date": "Sun, 06 Dec 2026 21:03:40 +0000",
+      "category": "general",
+      "published_at": "2026-12-07T06:03:40+09:00",
+      "summaries": {
+        "zh": "This was probably inevitable.",
+        "ja": "This was probably inevitable.",
+        "en": "This was probably inevitable."
+      },
+      "titles": {
+        "zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "ja": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "en": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "date": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "category": "general",
+      "published_at": "2026-12-07T05:29:22+09:00",
+      "summaries": {
+        "zh": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "ja": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "en": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+      },
+      "titles": {
+        "zh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "ja": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "date": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "category": "general",
+      "published_at": "2026-12-07T01:32:36+09:00",
+      "summaries": {
+        "zh": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "ja": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "en": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      },
+      "titles": {
+        "zh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "ja": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-05T18:00:00+09:00",
+      "summaries": {
+        "zh": "OpenAI 与 Anthropic 在联合声明中指出，部分现行网络密码技术存在弱点，呼吁加快采用不受这些问题影响的 NIST 后量子密码标准。",
+        "ja": "OpenAIとAnthropicは共同声明で、現在使われている一部の暗号技術の弱点を指摘し、影響を受けないNISTのポスト量子暗号標準への移行加速を支持した。",
+        "en": "In a joint statement, OpenAI and Anthropic reported weaknesses in some cryptography used online and backed faster adoption of NIST's post-quantum standards, which are unaffected."
+      },
+      "titles": {
+        "zh": "OpenAI 与 Anthropic 就密码学新进展发表联合声明",
+        "ja": "OpenAIとAnthropic、暗号技術の進展に関する共同声明",
+        "en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "date": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "category": "general",
+      "published_at": "2026-12-06T03:51:03+09:00",
+      "summaries": {
+        "zh": "YouTube 表示将停止向“完全由 AI 生成”的音乐曲目支付订阅分成，但并未下架这类内容或完全取消其变现资格。",
+        "ja": "YouTubeは「完全にAI生成」の楽曲へのサブスクリプション収益の分配を停止する方針。ただし削除や完全な収益化停止までは行わない。",
+        "en": "YouTube will stop subscription payouts for 'fully AI' tracks, though it stopped short of removing such music or fully demonetizing it."
+      },
+      "titles": {
+        "zh": "YouTube 将停付“完全 AI 生成”曲目的订阅分成",
+        "ja": "YouTube、「完全AI生成」楽曲へのサブスク収益分配を停止へ",
+        "en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "date": "Sat, 05 Dec 2026 16:45:11 +0000",
+      "category": "policy",
+      "published_at": "2026-12-06T01:45:11+09:00",
+      "summaries": {
+        "zh": "英伟达 CEO 黄仁勋在国会闭门作证时，据统计说了 138 次“不记得”和 122 次“不知道”，引发外界对其证词可信度的质疑。",
+        "ja": "NVIDIAのジェンスン・フアンCEOは議会の非公開証言で「覚えていない」を138回、「知らない」を122回発言したとされ、証言の信憑性が問われている。",
+        "en": "During closed-door congressional testimony, Nvidia CEO Jensen Huang reportedly said 'I do not recall' 138 times and 'I don't know' 122 times, raising questions about his testimony."
+      },
+      "titles": {
+        "zh": "黄仁勋国会作证频说“不记得”",
+        "ja": "ジェンスン・フアン氏、議会証言で「覚えていない」を連発",
+        "en": "Jensen Huang does not recall"
+      }
+    }
+  ]
+}

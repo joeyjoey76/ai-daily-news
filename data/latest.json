@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06T11:09:03.665148+09:00",
-  "count": 14,
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T11:20:10.795228+09:00",
+  "count": 8,
   "items": [
     {
       "source": "TechCrunch AI",
@@ -24,21 +24,97 @@
     },
     {
       "source": "TechCrunch AI",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-      "date": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "date": "Sun, 06 Dec 2026 21:42:49 +0000",
       "category": "capital",
-      "published_at": "2026-12-05T07:07:35+09:00",
+      "published_at": "2026-12-07T06:42:49+09:00",
       "summaries": {
-        "zh": "台积电将再向其亚利桑那芯片工厂追加 1000 亿美元投资，以应对全球对先进芯片持续旺盛的需求。",
-        "ja": "TSMCはアリゾナの半導体工場にさらに1000億ドルを追加投資する。先端チップへの世界的な需要の高まりに対応する。",
-        "en": "TSMC will pour another $100 billion into its Arizona chip factory as global demand for advanced chips keeps surging."
+        "zh": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "ja": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "en": "Anything is recommending that its app-building customers migrate to rival Replit."
       },
       "titles": {
-        "zh": "台积电再投 1000 亿美元扩建亚利桑那芯片厂",
-        "ja": "TSMC、アリゾナ工場にさらに1000億ドルを追加投資",
-        "en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+        "zh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "ja": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "date": "Sun, 06 Dec 2026 21:03:40 +0000",
+      "category": "general",
+      "published_at": "2026-12-07T06:03:40+09:00",
+      "summaries": {
+        "zh": "This was probably inevitable.",
+        "ja": "This was probably inevitable.",
+        "en": "This was probably inevitable."
+      },
+      "titles": {
+        "zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "ja": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "en": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "date": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "category": "general",
+      "published_at": "2026-12-07T05:29:22+09:00",
+      "summaries": {
+        "zh": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "ja": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "en": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+      },
+      "titles": {
+        "zh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "ja": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "date": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "category": "general",
+      "published_at": "2026-12-07T01:32:36+09:00",
+      "summaries": {
+        "zh": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "ja": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "en": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      },
+      "titles": {
+        "zh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "ja": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-05T18:00:00+09:00",
+      "summaries": {
+        "zh": "OpenAI 与 Anthropic 在联合声明中指出，部分现行网络密码技术存在弱点，呼吁加快采用不受这些问题影响的 NIST 后量子密码标准。",
+        "ja": "OpenAIとAnthropicは共同声明で、現在使われている一部の暗号技術の弱点を指摘し、影響を受けないNISTのポスト量子暗号標準への移行加速を支持した。",
+        "en": "In a joint statement, OpenAI and Anthropic reported weaknesses in some cryptography used online and backed faster adoption of NIST's post-quantum standards, which are unaffected."
+      },
+      "titles": {
+        "zh": "OpenAI 与 Anthropic 就密码学新进展发表联合声明",
+        "ja": "OpenAIとAnthropic、暗号技術の進展に関する共同声明",
+        "en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
       }
     },
     {
@@ -77,196 +153,6 @@
         "zh": "黄仁勋国会作证频说“不记得”",
         "ja": "ジェンスン・フアン氏、議会証言で「覚えていない」を連発",
         "en": "Jensen Huang does not recall"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "category": "general",
-      "published_at": "2026-12-05T18:00:00+09:00",
-      "summaries": {
-        "zh": "OpenAI 与 Anthropic 在联合声明中指出，部分现行网络密码技术存在弱点，呼吁加快采用不受这些问题影响的 NIST 后量子密码标准。",
-        "ja": "OpenAIとAnthropicは共同声明で、現在使われている一部の暗号技術の弱点を指摘し、影響を受けないNISTのポスト量子暗号標準への移行加速を支持した。",
-        "en": "In a joint statement, OpenAI and Anthropic reported weaknesses in some cryptography used online and backed faster adoption of NIST's post-quantum standards, which are unaffected."
-      },
-      "titles": {
-        "zh": "OpenAI 与 Anthropic 就密码学新进展发表联合声明",
-        "ja": "OpenAIとAnthropic、暗号技術の進展に関する共同声明",
-        "en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "date": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "category": "model",
-      "published_at": "2026-12-05T01:00:00+09:00",
-      "summaries": {
-        "zh": "OpenAI 面向加州州及地方政府机构推出优惠：符合条件的机构可免平台月费使用 ChatGPT Enterprise，用量费用五折。",
-        "ja": "OpenAIはカリフォルニア州・地方自治体向けに、ChatGPT Enterpriseのプラットフォーム月額料を無料にし、利用料を半額にする提供を開始した。",
-        "en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee and 50% off usage under a new OpenAI offer."
-      },
-      "titles": {
-        "zh": "OpenAI 为加州公务员扩大 AI 使用优惠",
-        "ja": "OpenAI、カリフォルニア州公務員向けにAI提供を拡大",
-        "en": "Expanding AI access for California’s public servants"
-      }
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "summary": "",
-      "date": "Fri, 04 Dec 2026 15:30:06 GMT",
-      "category": "model",
-      "published_at": "2026-12-05T00:30:06+09:00",
-      "summaries": {
-        "zh": "Hugging Face 上发布了 Ash：一款为边缘设备打造的紧凑型物理 AI（机器人）模型，主打在端侧设备上运行。",
-        "ja": "Hugging Faceで、エッジデバイス向けに設計されたコンパクトなフィジカルAI（ロボット）モデル「Ash」が公開された。",
-        "en": "Ash, a compact Physical AI model built to run on edge devices, was featured on Hugging Face."
-      },
-      "titles": {
-        "zh": "Ash：为边缘设备打造的物理 AI 模型",
-        "ja": "Ash：エッジ向けフィジカルAIモデルが登場",
-        "en": "Ash: a leading Physical AI model built for the edge"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "date": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "category": "policy",
-      "published_at": "2026-12-05T10:29:08+09:00",
-      "summaries": {
-        "zh": "英伟达在提交 SEC 的文件中解释季报延迟原因时，将问题归咎于公司高层“基调”问题；此时针对黄仁勋的调查仍在继续。",
-        "ja": "NVIDIAはSEC提出書類で四半期報告の遅れについて、経営トップの「姿勢」に問題があったと説明した。フアン氏への調査は継続中とされる。",
-        "en": "In an SEC filing explaining its late quarterly report, Nvidia pointed to a problem with the 'tone at the top,' while a probe involving CEO Jensen Huang continues."
-      },
-      "titles": {
-        "zh": "英伟达 SEC 文件归咎高层，黄仁勋调查继续",
-        "ja": "NVIDIA、SEC提出書類で経営トップの姿勢を問題視",
-        "en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "date": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "category": "model",
-      "published_at": "2026-12-05T09:14:47+09:00",
-      "summaries": {
-        "zh": "据报道 OpenAI 年化收入约在 500 亿美元上下，本季度收入增长停滞，公司称两款新前沿模型出现计费问题，广告收入则可能在改善。",
-        "ja": "OpenAIの年換算収益は約500億ドルと報じられた。今四半期は伸びが停滞したが、新モデルの課金問題が一因で、広告収入は改善しつつあるという。",
-        "en": "OpenAI's annualized revenue reportedly hovers around $50B; growth was stagnant this quarter amid a billing issue with two new frontier models, while ad revenue may be improving."
-      },
-      "titles": {
-        "zh": "据报 OpenAI 年化收入约 500 亿美元",
-        "ja": "OpenAIの年換算収益は約500億ドルと報道",
-        "en": "OpenAI’s annualized revenue reportedly hovers at $50B"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "date": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "category": "policy",
-      "published_at": "2026-12-05T06:02:42+09:00",
-      "summaries": {
-        "zh": "OpenAI 在自家实验室接待独立评估者的试点项目刚起步就引来抱怨，Apollo Research 高管称 OpenAI 正在限制评估者的工作。",
-        "ja": "OpenAIの研究室で独立評価者を受け入れる試験的取り組みに早くも不満の声。Apollo Researchの幹部は、OpenAIが評価者の活動を制限していると述べた。",
-        "en": "OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints, with an Apollo Research exec saying the company is restricting evaluators' work."
-      },
-      "titles": {
-        "zh": "Apollo Research 高管称 OpenAI 限制独立评估者",
-        "ja": "Apollo Research幹部「OpenAIは独立評価者を制限している」",
-        "en": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "date": "Fri, 04 Dec 2026 18:52:15 +0000",
-      "category": "us_china",
-      "published_at": "2026-12-05T03:52:15+09:00",
-      "summaries": {
-        "zh": "黄仁勋赴国会山原本想平息芯片走私风波，证词却适得其反，让英伟达的麻烦变得更大。",
-        "ja": "チップ密輸疑惑を鎮めるはずだったフアン氏の議会証言は裏目に出て、NVIDIAの混乱をさらに大きくしたと報じられた。",
-        "en": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story, but his testimony had the opposite effect and made Nvidia's mess bigger."
-      },
-      "titles": {
-        "zh": "黄仁勋的证词让英伟达的麻烦变得更大",
-        "ja": "フアン氏の証言でNVIDIAの混乱はさらに拡大",
-        "en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "date": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "category": "industry",
-      "published_at": "2026-12-04T22:00:00+09:00",
-      "summaries": {
-        "zh": "分析指出，阻挡 AI 智能体失控式扩张的最大障碍意外地平凡：它们需要找到并付得起赖以生存的算力。",
-        "ja": "AIエージェントの暴走を阻む最大の障害は意外にも平凡で、生き延びるための計算資源を確保し、その費用を払えるかどうかだという分析。",
-        "en": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the compute they need to survive."
-      },
-      "titles": {
-        "zh": "阻挡 AI 失控扩张的最大障碍是算力账单",
-        "ja": "AIの暴走を阻む最大の障害は計算資源の費用",
-        "en": "The biggest obstacle to runaway AI is paying for compute"
-      }
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "date": "Fri, 04 Dec 2026 20:37:49 +0000",
-      "category": "policy",
-      "published_at": "2026-12-05T05:37:49+09:00",
-      "summaries": {
-        "zh": "机器人士兵初创公司 Foundation 在解雇联合创始人、拖欠工资后陷入内乱，联合创始人的诉讼指控其 CEO 是“惯犯式欺诈者”。",
-        "ja": "ロボット兵士スタートアップFoundationが、共同創業者の解雇や給与未払いを経て内紛状態に。共同創業者はCEOを「常習的な詐欺師」と訴えている。",
-        "en": "Robot-soldier startup Foundation is imploding after a co-founder firing and missed payrolls; a co-founder's lawsuit accuses its CEO of being a 'serial fraudster.'"
-      },
-      "titles": {
-        "zh": "机器人士兵初创 Foundation 因内乱濒临崩塌",
-        "ja": "ロボット兵士スタートアップFoundationが内紛で崩壊寸前",
-        "en": "Robo-soldier startup imploding after co-founder firing, missed payrolls"
-      }
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "date": "Fri, 04 Dec 2026 19:48:39 +0000",
-      "category": "general",
-      "published_at": "2026-12-05T04:48:39+09:00",
-      "summaries": {
-        "zh": "Ars Technica 举办线上对谈，邀请参与制定《AI 权利法案》蓝图的 Alondra Nelson 讨论如何确保 AI 造福社会。",
-        "ja": "Ars Technicaがオンライン対談を開催。「AI権利章典」ブループリントの策定に関わったアロンドラ・ネルソン氏と、AIが社会の利益になる方法を議論する。",
-        "en": "Ars Technica hosts a live talk with Alondra Nelson, who helped develop the AI Bill of Rights blueprint, on making sure AI benefits society."
-      },
-      "titles": {
-        "zh": "Ars 对谈：如何确保 AI 造福社会",
-        "ja": "Ars対談：AIが社会の利益になるには",
-        "en": "Ars Live: How to make sure AI benefits society"
       }
     }
   ]
