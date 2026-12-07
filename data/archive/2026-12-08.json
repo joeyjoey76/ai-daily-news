@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T06:47:49.508374+09:00",
+  "count": 24,
+  "items": [
+    {
+      "source": "arXiv cs.AI",
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "link": "https://arxiv.org/abs/2612.06477",
+      "summary": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "general",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given",
+        "ja": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given",
+        "en": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given"
+      },
+      "titles": {
+        "zh": "Mimicking Human Solving Techniques for the Rubik's Cube",
+        "ja": "Mimicking Human Solving Techniques for the Rubik's Cube",
+        "en": "Mimicking Human Solving Techniques for the Rubik's Cube"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "link": "https://arxiv.org/abs/2612.06827",
+      "summary": "arXiv:2612.06827v1 Announce Type: new \nAbstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06827v1 Announce Type: new \nAbstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We",
+        "ja": "arXiv:2612.06827v1 Announce Type: new \nAbstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We",
+        "en": "arXiv:2612.06827v1 Announce Type: new \nAbstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We"
+      },
+      "titles": {
+        "zh": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+        "ja": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+        "en": "Beyond Source Records: Benchmarking Memory Control in LLM Agents"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Neuro-Simulator: first principle modeling for city crowds",
+      "link": "https://arxiv.org/abs/2612.07028",
+      "summary": "arXiv:2612.07028v1 Announce Type: new \nAbstract: Neuro-Simulator is an agent-level, mechanism-grounded modeling paradigm for city crowd flows. It learns probabilistic agent decisions and social corrections within an executable environment, so collective flow emerges through repeated individual state",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07028v1 Announce Type: new \nAbstract: Neuro-Simulator is an agent-level, mechanism-grounded modeling paradigm for city crowd flows. It learns probabilistic agent decisions and social corrections within an executable environment, so collective flow emerges through repeated individual state",
+        "ja": "arXiv:2612.07028v1 Announce Type: new \nAbstract: Neuro-Simulator is an agent-level, mechanism-grounded modeling paradigm for city crowd flows. It learns probabilistic agent decisions and social corrections within an executable environment, so collective flow emerges through repeated individual state",
+        "en": "arXiv:2612.07028v1 Announce Type: new \nAbstract: Neuro-Simulator is an agent-level, mechanism-grounded modeling paradigm for city crowd flows. It learns probabilistic agent decisions and social corrections within an executable environment, so collective flow emerges through repeated individual state"
+      },
+      "titles": {
+        "zh": "Neuro-Simulator: first principle modeling for city crowds",
+        "ja": "Neuro-Simulator: first principle modeling for city crowds",
+        "en": "Neuro-Simulator: first principle modeling for city crowds"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+      "link": "https://arxiv.org/abs/2612.07456",
+      "summary": "arXiv:2612.07456v1 Announce Type: new \nAbstract: A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representati",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "policy",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07456v1 Announce Type: new \nAbstract: A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representati",
+        "ja": "arXiv:2612.07456v1 Announce Type: new \nAbstract: A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representati",
+        "en": "arXiv:2612.07456v1 Announce Type: new \nAbstract: A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representati"
+      },
+      "titles": {
+        "zh": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+        "ja": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+        "en": "Robot morphology bridges task intent and robot-native action for embodied intelligence"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+      "link": "https://arxiv.org/abs/2612.07467",
+      "summary": "arXiv:2612.07467v1 Announce Type: new \nAbstract: As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may chan",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "industry",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07467v1 Announce Type: new \nAbstract: As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may chan",
+        "ja": "arXiv:2612.07467v1 Announce Type: new \nAbstract: As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may chan",
+        "en": "arXiv:2612.07467v1 Announce Type: new \nAbstract: As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may chan"
+      },
+      "titles": {
+        "zh": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+        "ja": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+        "en": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+      "link": "https://arxiv.org/abs/2612.07503",
+      "summary": "arXiv:2612.07503v1 Announce Type: new \nAbstract: Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-cap",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07503v1 Announce Type: new \nAbstract: Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-cap",
+        "ja": "arXiv:2612.07503v1 Announce Type: new \nAbstract: Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-cap",
+        "en": "arXiv:2612.07503v1 Announce Type: new \nAbstract: Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-cap"
+      },
+      "titles": {
+        "zh": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+        "ja": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+        "en": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+      "link": "https://arxiv.org/abs/2612.06331",
+      "summary": "arXiv:2612.06331v1 Announce Type: cross \nAbstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average pr",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06331v1 Announce Type: cross \nAbstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average pr",
+        "ja": "arXiv:2612.06331v1 Announce Type: cross \nAbstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average pr",
+        "en": "arXiv:2612.06331v1 Announce Type: cross \nAbstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average pr"
+      },
+      "titles": {
+        "zh": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+        "ja": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+        "en": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Rethinking Text-First Pretraining for Audio Language Models",
+      "link": "https://arxiv.org/abs/2612.06721",
+      "summary": "arXiv:2612.06721v1 Announce Type: cross \nAbstract: How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through co",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06721v1 Announce Type: cross \nAbstract: How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through co",
+        "ja": "arXiv:2612.06721v1 Announce Type: cross \nAbstract: How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through co",
+        "en": "arXiv:2612.06721v1 Announce Type: cross \nAbstract: How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through co"
+      },
+      "titles": {
+        "zh": "Rethinking Text-First Pretraining for Audio Language Models",
+        "ja": "Rethinking Text-First Pretraining for Audio Language Models",
+        "en": "Rethinking Text-First Pretraining for Audio Language Models"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+      "link": "https://arxiv.org/abs/2612.07089",
+      "summary": "arXiv:2612.07089v1 Announce Type: cross \nAbstract: Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial properties, such as clip length or loudness that differ between real and fake recordings for reasons of data",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "general",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07089v1 Announce Type: cross \nAbstract: Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial properties, such as clip length or loudness that differ between real and fake recordings for reasons of data",
+        "ja": "arXiv:2612.07089v1 Announce Type: cross \nAbstract: Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial properties, such as clip length or loudness that differ between real and fake recordings for reasons of data",
+        "en": "arXiv:2612.07089v1 Announce Type: cross \nAbstract: Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial properties, such as clip length or loudness that differ between real and fake recordings for reasons of data"
+      },
+      "titles": {
+        "zh": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+        "ja": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+        "en": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+      "link": "https://arxiv.org/abs/2612.07148",
+      "summary": "arXiv:2612.07148v1 Announce Type: cross \nAbstract: Large language models offer an effective way to assess financial cases in context by combining world knowledge with customer profiles and activity records. One promising application is financial risk scoring to assist analysts' review. For example,",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07148v1 Announce Type: cross \nAbstract: Large language models offer an effective way to assess financial cases in context by combining world knowledge with customer profiles and activity records. One promising application is financial risk scoring to assist analysts' review. For example,",
+        "ja": "arXiv:2612.07148v1 Announce Type: cross \nAbstract: Large language models offer an effective way to assess financial cases in context by combining world knowledge with customer profiles and activity records. One promising application is financial risk scoring to assist analysts' review. For example,",
+        "en": "arXiv:2612.07148v1 Announce Type: cross \nAbstract: Large language models offer an effective way to assess financial cases in context by combining world knowledge with customer profiles and activity records. One promising application is financial risk scoring to assist analysts' review. For example,"
+      },
+      "titles": {
+        "zh": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+        "ja": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+        "en": "FinJev: A System One Model for Multi-Task Financial Risk Scoring"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "link": "https://arxiv.org/abs/2612.07194",
+      "summary": "arXiv:2612.07194v1 Announce Type: cross \nAbstract: We study when frontier language models can infer network behavior from weights and improve networks through direct weight edits. We evaluate GPT-6 Astra, Claude Fable 5.1, and Kimi K3.1 Pro using controlled modifications of released networks and a s",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07194v1 Announce Type: cross \nAbstract: We study when frontier language models can infer network behavior from weights and improve networks through direct weight edits. We evaluate GPT-6 Astra, Claude Fable 5.1, and Kimi K3.1 Pro using controlled modifications of released networks and a s",
+        "ja": "arXiv:2612.07194v1 Announce Type: cross \nAbstract: We study when frontier language models can infer network behavior from weights and improve networks through direct weight edits. We evaluate GPT-6 Astra, Claude Fable 5.1, and Kimi K3.1 Pro using controlled modifications of released networks and a s",
+        "en": "arXiv:2612.07194v1 Announce Type: cross \nAbstract: We study when frontier language models can infer network behavior from weights and improve networks through direct weight edits. We evaluate GPT-6 Astra, Claude Fable 5.1, and Kimi K3.1 Pro using controlled modifications of released networks and a s"
+      },
+      "titles": {
+        "zh": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+        "ja": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+        "en": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+      "link": "https://arxiv.org/abs/2612.07552",
+      "summary": "arXiv:2612.07552v1 Announce Type: cross \nAbstract: Typed decision models such as Jev answer a question about an input with a probability for each declared answer instead of text. Asked of every record in a collection, such a question becomes a probabilistic semantic predicate whose mean estimates ho",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07552v1 Announce Type: cross \nAbstract: Typed decision models such as Jev answer a question about an input with a probability for each declared answer instead of text. Asked of every record in a collection, such a question becomes a probabilistic semantic predicate whose mean estimates ho",
+        "ja": "arXiv:2612.07552v1 Announce Type: cross \nAbstract: Typed decision models such as Jev answer a question about an input with a probability for each declared answer instead of text. Asked of every record in a collection, such a question becomes a probabilistic semantic predicate whose mean estimates ho",
+        "en": "arXiv:2612.07552v1 Announce Type: cross \nAbstract: Typed decision models such as Jev answer a question about an input with a probability for each declared answer instead of text. Asked of every record in a collection, such a question becomes a probabilistic semantic predicate whose mean estimates ho"
+      },
+      "titles": {
+        "zh": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+        "ja": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+        "en": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "link": "https://arxiv.org/abs/2612.07734",
+      "summary": "arXiv:2612.07734v1 Announce Type: cross \nAbstract: Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "capital",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07734v1 Announce Type: cross \nAbstract: Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is",
+        "ja": "arXiv:2612.07734v1 Announce Type: cross \nAbstract: Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is",
+        "en": "arXiv:2612.07734v1 Announce Type: cross \nAbstract: Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is"
+      },
+      "titles": {
+        "zh": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+        "ja": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+        "en": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+      "link": "https://arxiv.org/abs/2612.07814",
+      "summary": "arXiv:2612.07814v1 Announce Type: cross \nAbstract: Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains fro",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "industry",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.07814v1 Announce Type: cross \nAbstract: Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains fro",
+        "ja": "arXiv:2612.07814v1 Announce Type: cross \nAbstract: Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains fro",
+        "en": "arXiv:2612.07814v1 Announce Type: cross \nAbstract: Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains fro"
+      },
+      "titles": {
+        "zh": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+        "ja": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+        "en": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "link": "https://arxiv.org/abs/2612.02298",
+      "summary": "arXiv:2612.02298v2 Announce Type: replace \nAbstract: Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus produci",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "industry",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.02298v2 Announce Type: replace \nAbstract: Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus produci",
+        "ja": "arXiv:2612.02298v2 Announce Type: replace \nAbstract: Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus produci",
+        "en": "arXiv:2612.02298v2 Announce Type: replace \nAbstract: Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus produci"
+      },
+      "titles": {
+        "zh": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+        "ja": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+        "en": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios",
+      "link": "https://arxiv.org/abs/2603.28130",
+      "summary": "arXiv:2603.28130v2 Announce Type: replace-cross \nAbstract: We introduce Multilingual Document Parsing Benchmark, the first benchmark for multilingual digital and photographed document parsing. Document parsing has made remarkable strides, yet almost exclusively on clean, digital, well-formatted page",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2603.28130v2 Announce Type: replace-cross \nAbstract: We introduce Multilingual Document Parsing Benchmark, the first benchmark for multilingual digital and photographed document parsing. Document parsing has made remarkable strides, yet almost exclusively on clean, digital, well-formatted page",
+        "ja": "arXiv:2603.28130v2 Announce Type: replace-cross \nAbstract: We introduce Multilingual Document Parsing Benchmark, the first benchmark for multilingual digital and photographed document parsing. Document parsing has made remarkable strides, yet almost exclusively on clean, digital, well-formatted page",
+        "en": "arXiv:2603.28130v2 Announce Type: replace-cross \nAbstract: We introduce Multilingual Document Parsing Benchmark, the first benchmark for multilingual digital and photographed document parsing. Document parsing has made remarkable strides, yet almost exclusively on clean, digital, well-formatted page"
+      },
+      "titles": {
+        "zh": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios",
+        "ja": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios",
+        "en": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Approximate Speculative Decoding",
+      "link": "https://arxiv.org/abs/2608.03447",
+      "summary": "arXiv:2608.03447v4 Announce Type: replace-cross \nAbstract: Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft token that differs from the target argmax, discardin",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2608.03447v4 Announce Type: replace-cross \nAbstract: Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft token that differs from the target argmax, discardin",
+        "ja": "arXiv:2608.03447v4 Announce Type: replace-cross \nAbstract: Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft token that differs from the target argmax, discardin",
+        "en": "arXiv:2608.03447v4 Announce Type: replace-cross \nAbstract: Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft token that differs from the target argmax, discardin"
+      },
+      "titles": {
+        "zh": "Approximate Speculative Decoding",
+        "ja": "Approximate Speculative Decoding",
+        "en": "Approximate Speculative Decoding"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking",
+      "link": "https://arxiv.org/abs/2610.11096",
+      "summary": "arXiv:2610.11096v3 Announce Type: replace-cross \nAbstract: Visual tracking across the air-water interface is challenged by splashes, bubbles, refraction, reflections, and abrupt appearance changes that can temporarily invalidate observations. This setting poses two coupled difficulties: first, for e",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "policy",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2610.11096v3 Announce Type: replace-cross \nAbstract: Visual tracking across the air-water interface is challenged by splashes, bubbles, refraction, reflections, and abrupt appearance changes that can temporarily invalidate observations. This setting poses two coupled difficulties: first, for e",
+        "ja": "arXiv:2610.11096v3 Announce Type: replace-cross \nAbstract: Visual tracking across the air-water interface is challenged by splashes, bubbles, refraction, reflections, and abrupt appearance changes that can temporarily invalidate observations. This setting poses two coupled difficulties: first, for e",
+        "en": "arXiv:2610.11096v3 Announce Type: replace-cross \nAbstract: Visual tracking across the air-water interface is challenged by splashes, bubbles, refraction, reflections, and abrupt appearance changes that can temporarily invalidate observations. This setting poses two coupled difficulties: first, for e"
+      },
+      "titles": {
+        "zh": "Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking",
+        "ja": "Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking",
+        "en": "Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+      "link": "https://arxiv.org/abs/2611.08269",
+      "summary": "arXiv:2611.08269v3 Announce Type: replace-cross \nAbstract: After an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it. We report a preregistered study of 73 tasks on 60 documented changes in CPython, Node.js and SQLite. In t",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2611.08269v3 Announce Type: replace-cross \nAbstract: After an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it. We report a preregistered study of 73 tasks on 60 documented changes in CPython, Node.js and SQLite. In t",
+        "ja": "arXiv:2611.08269v3 Announce Type: replace-cross \nAbstract: After an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it. We report a preregistered study of 73 tasks on 60 documented changes in CPython, Node.js and SQLite. In t",
+        "en": "arXiv:2611.08269v3 Announce Type: replace-cross \nAbstract: After an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it. We report a preregistered study of 73 tasks on 60 documented changes in CPython, Node.js and SQLite. In t"
+      },
+      "titles": {
+        "zh": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+        "ja": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+        "en": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "CROSS-TRACE: Adversarially Robust Security Risk Certification for Critical Infrastructure via Decomposable Verification Frontiers",
+      "link": "https://arxiv.org/abs/2612.04900",
+      "summary": "arXiv:2612.04900v2 Announce Type: replace-cross \nAbstract: Critical infrastructure operators may need to combine alarms from industrial process and network monitors without knowing whether their records refer to the same events. Individual alarm rates alone cannot determine their combined false-alar",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "general",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.04900v2 Announce Type: replace-cross \nAbstract: Critical infrastructure operators may need to combine alarms from industrial process and network monitors without knowing whether their records refer to the same events. Individual alarm rates alone cannot determine their combined false-alar",
+        "ja": "arXiv:2612.04900v2 Announce Type: replace-cross \nAbstract: Critical infrastructure operators may need to combine alarms from industrial process and network monitors without knowing whether their records refer to the same events. Individual alarm rates alone cannot determine their combined false-alar",
+        "en": "arXiv:2612.04900v2 Announce Type: replace-cross \nAbstract: Critical infrastructure operators may need to combine alarms from industrial process and network monitors without knowing whether their records refer to the same events. Individual alarm rates alone cannot determine their combined false-alar"
+      },
+      "titles": {
+        "zh": "CROSS-TRACE: Adversarially Robust Security Risk Certification for Critical Infrastructure via Decomposable Verification Frontiers",
+        "ja": "CROSS-TRACE: Adversarially Robust Security Risk Certification for Critical Infrastructure via Decomposable Verification Frontiers",
+        "en": "CROSS-TRACE: Adversarially Robust Security Risk Certification for Critical Infrastructure via Decomposable Verification Frontiers"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "date": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "category": "model",
+      "published_at": "2026-12-07T23:00:00+09:00",
+      "summaries": {
+        "zh": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+        "ja": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+        "en": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+      },
+      "titles": {
+        "zh": "Cohere updates its open source transcription model, launches a nano version",
+        "ja": "Cohere updates its open source transcription model, launches a nano version",
+        "en": "Cohere updates its open source transcription model, launches a nano version"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "link": "https://arxiv.org/abs/2612.06323",
+      "summary": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg",
+        "ja": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg",
+        "en": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg"
+      },
+      "titles": {
+        "zh": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "ja": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "en": "Why Personalized LLM Agents Fail at Implicit Preference Updates"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "link": "https://arxiv.org/abs/2612.06327",
+      "summary": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation",
+        "ja": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation",
+        "en": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation"
+      },
+      "titles": {
+        "zh": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+        "ja": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+        "en": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "link": "https://arxiv.org/abs/2612.06334",
+      "summary": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "category": "industry",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows",
+        "ja": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows",
+        "en": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows"
+      },
+      "titles": {
+        "zh": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "ja": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "en": "SWO: Structured Workflow Optimization for Self-Improving AI Agents"
+      }
+    }
+  ]
+}
