@@ -31,13 +31,13 @@
       "category": "capital",
       "published_at": "2026-12-07T06:42:49+09:00",
       "summaries": {
-        "zh": "Anything is recommending that its app-building customers migrate to rival Replit.",
-        "ja": "Anything is recommending that its app-building customers migrate to rival Replit.",
-        "en": "Anything is recommending that its app-building customers migrate to rival Replit."
+        "zh": "氛围编程初创公司 Anything 在估值达到 1 亿美元约一年后关闭其 AI 应用搭建服务，并建议现有客户迁移到竞争对手 Replit。",
+        "ja": "バイブコーディングのスタートアップAnythingは、評価額1億ドルに到達してから約1年でAIアプリ構築サービスを終了し、顧客に競合Replitへの移行を勧めている。",
+        "en": "Vibe-coding startup Anything is shutting down its AI app builder about a year after reaching a $100M valuation, and is recommending customers migrate to rival Replit."
       },
       "titles": {
-        "zh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "ja": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "zh": "氛围编程初创 Anything 关闭 AI 应用搭建器，估值曾达 1 亿美元",
+        "ja": "バイブコーディングのAnything、評価額1億ドルから1年でAIアプリ構築事業を終了",
         "en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
       }
     },
@@ -50,13 +50,13 @@
       "category": "general",
       "published_at": "2026-12-07T06:03:40+09:00",
       "summaries": {
-        "zh": "This was probably inevitable.",
-        "ja": "This was probably inevitable.",
-        "en": "This was probably inevitable."
+        "zh": "《周六夜现场》拿黄仁勋的参议院听证会开涮，调侃了这场遭到两党议员轮番质询的作证。",
+        "ja": "『サタデー・ナイト・ライブ』がジェンスン・フアン氏の上院公聴会をネタにし、超党派の議員から厳しく追及された様子を風刺した。",
+        "en": "Saturday Night Live lampooned Jensen Huang's Senate hearing, mocking the bipartisan grilling he received."
       },
       "titles": {
-        "zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-        "ja": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "zh": "《周六夜现场》调侃黄仁勋听证会上的“两党痛击”",
+        "ja": "SNL、フアン氏の議会公聴会での「超党派の痛打」を風刺",
         "en": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
       }
     },
@@ -69,13 +69,13 @@
       "category": "general",
       "published_at": "2026-12-07T05:29:22+09:00",
       "summaries": {
-        "zh": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-        "ja": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-        "en": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+        "zh": "美国司法部长托德·布兰奇周日连上多档新闻节目，为英伟达辩护，称不认为该公司犯下了任何罪行。",
+        "ja": "米国のトッド・ブランシュ司法長官が日曜の複数の報道番組に出演し、NVIDIAを擁護。犯罪を犯したとは思わないと述べた。",
+        "en": "Attorney General Todd Blanche appeared on multiple Sunday news shows to defend Nvidia, saying he doesn't think the company committed any crimes."
       },
       "titles": {
-        "zh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-        "ja": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "zh": "美司法部长：不认为英伟达犯了罪",
+        "ja": "米司法長官「NVIDIAは犯罪を犯したとは思わない」",
         "en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
       }
     },
@@ -88,13 +88,13 @@
       "category": "general",
       "published_at": "2026-12-07T01:32:36+09:00",
       "summaries": {
-        "zh": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-        "ja": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-        "en": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+        "zh": "连 Pangram CEO 马克斯·斯佩罗都认为，把自家的 AI 检测工具当作“绝对可靠”是错误的。",
+        "ja": "PangramのCEOマックス・スペロ氏でさえ、自社のAI検出ツールを「絶対確実」として扱うのは誤りだと述べている。",
+        "en": "Even Pangram CEO Max Spero thinks it's a mistake to treat the startup's AI detection tool as \"infallible.\""
       },
       "titles": {
-        "zh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-        "ja": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "zh": "Pangram CEO：别把我们的 AI 检测器当成“绝对可靠”",
+        "ja": "Pangram CEO「AI検出器を“絶対”と見なすべきではない」",
         "en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
       }
     },
