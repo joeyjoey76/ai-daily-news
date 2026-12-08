@@ -175,7 +175,17 @@ def main():
             collected.append(item)
 
     collected.sort(key=lambda i: i["_score"], reverse=True)
-    top = collected[: args.max]
+    # 单一来源上限：避免 arXiv 每日批量论文淹没新闻源（2026-12-08 手动触发时 24 条里 23 条是 arXiv）
+    caps = {"arXiv cs.AI": 5, "arXiv cs.CL": 5}
+    counts, top = {}, []
+    for it in collected:
+        src = it["source"]
+        if counts.get(src, 0) >= caps.get(src, 8):
+            continue
+        counts[src] = counts.get(src, 0) + 1
+        top.append(it)
+        if len(top) >= args.max:
+            break
 
     # 三语摘要：默认用原文摘要兜底；若旧数据里同一链接已有人工/AI 生成的三语摘要则保留，不覆盖
     previous = {}
