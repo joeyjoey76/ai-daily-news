@@ -12,13 +12,13 @@
       "category": "model",
       "published_at": "2026-12-07T23:00:00+09:00",
       "summaries": {
-        "zh": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-        "ja": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-        "en": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+        "zh": "Cohere 更新了开源转录模型，新增可清理语音的模式，适合听写场景，并推出了轻量版 nano 模型。",
+        "ja": "Cohere がオープンソースの文字起こしモデルを更新し、音声をクリーンアップするモードを追加。ディクテーションに適しており、軽量版の nano バージョンも発表した。",
+        "en": "Cohere updated its open-source transcription model with a speech-cleaning mode suited to dictation, and launched a lightweight nano version."
       },
       "titles": {
-        "zh": "Cohere updates its open source transcription model, launches a nano version",
-        "ja": "Cohere updates its open source transcription model, launches a nano version",
+        "zh": "Cohere 更新开源转录模型并推出 nano 轻量版",
+        "ja": "Cohere、オープンソース文字起こしモデルを更新し nano 版を発表",
         "en": "Cohere updates its open source transcription model, launches a nano version"
       }
     },
@@ -31,13 +31,13 @@
       "category": "industry",
       "published_at": "2026-12-08T08:21:34+09:00",
       "summaries": {
-        "zh": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-        "ja": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-        "en": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+        "zh": "Instinct 与 DoorDash 合作，让 AI 智能体替用户下单送餐，外卖自动化再进一步。",
+        "ja": "Instinct と DoorDash が提携し、AI エージェントが注文から配達まで担う仕組みへ。フードデリバリーの自動化がさらに進む。",
+        "en": "Instinct and DoorDash have teamed up so AI agents can order food on users' behalf, bringing a new level of automation to food delivery."
       },
       "titles": {
-        "zh": "Instinct and DoorDash team up for agent-led deliveries",
-        "ja": "Instinct and DoorDash team up for agent-led deliveries",
+        "zh": "Instinct 与 DoorDash 合作推进 AI 智能体送餐",
+        "ja": "Instinct と DoorDash、エージェント主導の配達で提携",
         "en": "Instinct and DoorDash team up for agent-led deliveries"
       }
     },
@@ -50,13 +50,13 @@
       "category": "us_china",
       "published_at": "2026-12-08T06:23:35+09:00",
       "summaries": {
-        "zh": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-        "ja": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-        "en": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+        "zh": "DeepSeek 称曾利用受英伟达与中国政府秘密协议约束的技术，于 2024 年训练前沿大模型，该协议帮助中国 AI 实验室追赶上来。",
+        "ja": "DeepSeek は、Nvidia と中国政府の秘密合意の対象となる技術を用いて 2024 年に最先端 LLM を訓練したと説明。同合意が中国の AI 研究所の追い上げを後押ししたという。",
+        "en": "DeepSeek said it used technology covered by a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024, a deal that helped Chinese AI labs catch up."
       },
       "titles": {
-        "zh": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-        "ja": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "zh": "英伟达与北京监管部门的秘密协议助中国 AI 实验室追赶",
+        "ja": "Nvidia の北京規制当局との秘密合意、中国 AI 研究所の追い上げを後押し",
         "en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
       }
     },
@@ -69,13 +69,13 @@
       "category": "general",
       "published_at": "2026-12-08T05:00:00+09:00",
       "summaries": {
-        "zh": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-        "ja": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-        "en": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+        "zh": "Suno 推出新标签，试图重新定义何为 AI 生成音乐——该标签并不表示创作中未使用或极少使用 AI。",
+        "ja": "Suno が新ラベルを導入し、「AI 生成音楽」の定義を変えようとしている。ただし同ラベルは、AI の使用が皆無または最小限だったことを示すものではない。",
+        "en": "Suno introduced a new label aiming to redefine what counts as AI-generated music — though the label does not indicate that little or no AI was used in creation."
       },
       "titles": {
-        "zh": "Suno wants to redefine what counts as AI-generated music with new label",
-        "ja": "Suno wants to redefine what counts as AI-generated music with new label",
+        "zh": "Suno 以新标签重新定义 AI 生成音乐",
+        "ja": "Suno、新ラベルで AI 生成音楽の定義見直しへ",
         "en": "Suno wants to redefine what counts as AI-generated music with new label"
       }
     },
@@ -88,13 +88,13 @@
       "category": "general",
       "published_at": "2026-12-08T04:02:43+09:00",
       "summaries": {
-        "zh": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-        "ja": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-        "en": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
+        "zh": "伊朗称缴获一艘曾在霍尔木兹海峡附近救援 F-16 飞行员的美军无人艇，并公布了搁浅的美军 Saronic Corsair 无人艇照片与视频。",
+        "ja": "イランは、ホルムズ海峡付近で F-16 パイロットを救助した米軍の無人艇を拿捕したと主張し、座礁した米 Saronic Corsair 無人艇の写真と動画を公開した。",
+        "en": "Iran claims it captured a US drone boat that rescued an F-16 pilot near the Strait of Hormuz, posting photos and video of the beached US Saronic Corsair drone boat."
       },
       "titles": {
-        "zh": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-        "ja": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+        "zh": "伊朗称缴获救援 F-16 飞行员的美军无人艇",
+        "ja": "イラン、F-16 パイロット救助の米無人艇を拿捕と主張",
         "en": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz"
       }
     },
@@ -107,13 +107,13 @@
       "category": "general",
       "published_at": "2026-12-08T02:52:54+09:00",
       "summaries": {
-        "zh": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-        "ja": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-        "en": "Admission highlights how Steam's AI disclosure rules can be insufficient."
+        "zh": "《十字军之王 3》玩家起疑后，Paradox 承认使用了 AI 辅助写作，此事凸显 Steam 的 AI 披露规则可能不够充分。",
+        "ja": "『Crusader Kings 3』のファンが疑念を抱いたことを受け、Paradox は AI 支援による執筆を認めた。この件は Steam の AI 開示ルールが不十分になり得ることを浮き彫りにした。",
+        "en": "After Crusader Kings 3 fans grew suspicious, Paradox admitted to AI-assisted writing — an admission that highlights how Steam's AI disclosure rules can fall short."
       },
       "titles": {
-        "zh": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-        "ja": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "zh": "Paradox 承认《十字军之王 3》使用 AI 辅助写作",
+        "ja": "Paradox、『Crusader Kings 3』で AI 支援執筆を認める",
         "en": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious"
       }
     },
@@ -126,13 +126,13 @@
       "category": "general",
       "published_at": "2026-12-08T01:00:39+09:00",
       "summaries": {
-        "zh": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-        "ja": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-        "en": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+        "zh": "Ars Live 将与曾参与制定《AI 权利法案》的 Alondra Nelson 对谈，探讨如何确保 AI 造福社会。",
+        "ja": "Ars Live では、「AI 権利章典」の策定に携わった Alondra Nelson 氏と、AI が社会に確実に恩恵をもたらす方法について語り合う。",
+        "en": "Ars Live hosts a talk with Alondra Nelson, who helped develop an AI Bill of Rights, on how to make sure AI benefits society."
       },
       "titles": {
-        "zh": "Ars Live: How to make sure AI benefits society",
-        "ja": "Ars Live: How to make sure AI benefits society",
+        "zh": "Ars Live：如何确保 AI 造福社会",
+        "ja": "Ars Live：AI が社会に恩恵をもたらすために",
         "en": "Ars Live: How to make sure AI benefits society"
       }
     },
@@ -145,13 +145,13 @@
       "category": "model",
       "published_at": "2026-12-08T00:47:33+09:00",
       "summaries": {
-        "zh": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-        "ja": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-        "en": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+        "zh": "联邦法官拒绝 OpenAI 要求封存 ChatGPT 对话摘录的申请后，OpenAI 寻求驳回 Tumbler Ridge 校园枪击案相关诉讼，否认承担法律责任。",
+        "ja": "連邦判事が ChatGPT の会話記録の非公開化を求める OpenAI の申し立てを却下した数日後、OpenAI は Tumbler Ridge の学校銃撃事件をめぐる訴訟の棄却を求め、法的責任を否定した。",
+        "en": "OpenAI is seeking dismissal of the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
       },
       "titles": {
-        "zh": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-        "ja": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "zh": "OpenAI 寻求驳回校园枪击诉讼，法官拒绝封存 ChatGPT 对话",
+        "ja": "OpenAI、学校銃撃訴訟の棄却求めるも判事は ChatGPT 会話の非公開化を却下",
         "en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations"
       }
     },
@@ -164,13 +164,13 @@
       "category": "general",
       "published_at": "2026-12-07T23:27:44+09:00",
       "summaries": {
-        "zh": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-        "ja": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-        "en": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+        "zh": "每天约 8.5 万首 AI 歌曲涌入 Tidal，其中 96% 从未被播放过，Tidal 决定下架 2900 万首无人问津的 AI 歌曲。",
+        "ja": "毎日約 8 万 5,000 曲の AI 楽曲が Tidal に追加されるが、その 96% は一度も再生されない。Tidal は誰も求めなかった 2,900 万曲の AI 楽曲を削除する。",
+        "en": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen — so Tidal is removing 29 million AI songs nobody asked for."
       },
       "titles": {
-        "zh": "Tidal is getting rid of 29 million AI songs nobody asked for",
-        "ja": "Tidal is getting rid of 29 million AI songs nobody asked for",
+        "zh": "Tidal 下架 2900 万首无人问津的 AI 歌曲",
+        "ja": "Tidal、誰も求めなかった 2,900 万曲の AI 楽曲を削除へ",
         "en": "Tidal is getting rid of 29 million AI songs nobody asked for"
       }
     },
@@ -183,13 +183,13 @@
       "category": "capital",
       "published_at": "2026-12-07T23:09:15+09:00",
       "summaries": {
-        "zh": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-        "ja": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-        "en": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+        "zh": "特斯拉与 SpaceX 因估值分歧取消合并，特斯拉同时解散了为处理合并而设立的特别委员会。",
+        "ja": "Tesla と SpaceX は評価額をめぐる意見の相違から合併を断念。Tesla は合併対応のために設置した特別委員会も解散する。",
+        "en": "Tesla and SpaceX called off their merger over disagreements on valuation, and Tesla is also dissolving the special committee formed to handle the merger."
       },
       "titles": {
-        "zh": "Tesla, SpaceX call off merger over disagreements on valuation",
-        "ja": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "zh": "特斯拉与 SpaceX 因估值分歧取消合并",
+        "ja": "Tesla と SpaceX、評価額の相違で合併を断念",
         "en": "Tesla, SpaceX call off merger over disagreements on valuation"
       }
     },
@@ -202,13 +202,13 @@
       "category": "capital",
       "published_at": "2026-12-07T22:00:00+09:00",
       "summaries": {
-        "zh": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-        "ja": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-        "en": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+        "zh": "QIZ Security 完成 1900 万美元 A 轮融资，聚焦常被忽视却无处不在的在线安全环节——加密技术，承诺在网络安全焦虑加剧之际提供更好的加密方案。",
+        "ja": "QIZ Security は 1,900 万ドルのシリーズ A を調達。オンラインセキュリティで見過ごされがちな暗号化に注力し、サイバー不安が高まる中でより良い暗号化を提供するという。",
+        "en": "QIZ Security raised a $19M Series A, focusing on encryption — an omnipresent but often overlooked part of online security — and promising better encryption amid rising cyber anxiety."
       },
       "titles": {
-        "zh": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-        "ja": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+        "zh": "QIZ Security 完成 1900 万美元 A 轮融资，主打更好加密",
+        "ja": "QIZ Security、1,900 万ドルのシリーズ A 調達　暗号化強化を掲げる",
         "en": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety"
       }
     },
@@ -221,13 +221,13 @@
       "category": "general",
       "published_at": "2026-12-07T09:00:00+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Hugging Face 宣布面向所有人开放适配器（Adapters）功能。",
+        "ja": "Hugging Face がアダプター機能をすべてのユーザーに開放すると発表した。",
+        "en": "Hugging Face announced adapters for everyone."
       },
       "titles": {
-        "zh": "Harness Adapters for All, Now!",
-        "ja": "Harness Adapters for All, Now!",
+        "zh": "Hugging Face：人人可用适配器",
+        "ja": "Hugging Face、アダプターを全ユーザーに開放",
         "en": "Harness Adapters for All, Now!"
       }
     },
@@ -240,13 +240,13 @@
       "category": "capital",
       "published_at": "2026-12-07T06:42:49+09:00",
       "summaries": {
-        "zh": "Anything is recommending that its app-building customers migrate to rival Replit.",
-        "ja": "Anything is recommending that its app-building customers migrate to rival Replit.",
-        "en": "Anything is recommending that its app-building customers migrate to rival Replit."
+        "zh": "氛围编程初创公司 Anything 在估值达到 1 亿美元一年后关闭其 AI 应用构建器，并建议客户迁移至竞争对手 Replit。",
+        "ja": "バイブコーディングのスタートアップ Anything は、評価額 1 億ドル到達から 1 年で AI アプリビルダーを終了し、顧客に競合の Replit への移行を推奨している。",
+        "en": "Vibe-coding startup Anything is shutting down its AI app builder a year after reaching a $100M valuation, recommending customers migrate to rival Replit."
       },
       "titles": {
-        "zh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "ja": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "zh": "氛围编程初创 Anything 关闭 AI 应用构建器",
+        "ja": "バイブコーディングの Anything、AI アプリビルダーを終了",
         "en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
       }
     },
@@ -259,13 +259,13 @@
       "category": "general",
       "published_at": "2026-12-07T06:03:40+09:00",
       "summaries": {
-        "zh": "This was probably inevitable.",
-        "ja": "This was probably inevitable.",
-        "en": "This was probably inevitable."
+        "zh": "《周六夜现场》调侃了黄仁勋参议院听证会上的“两党痛击”。",
+        "ja": "『サタデー・ナイト・ライブ』が、ジェンスン・フアン氏の上院公聴会での「超党派の猛攻」を風刺した。",
+        "en": "\"SNL\" lampooned the \"bipartisan whoop-ass\" of Jensen Huang's Senate hearing."
       },
       "titles": {
-        "zh": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-        "ja": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+        "zh": "《SNL》调侃黄仁勋参议院听证会",
+        "ja": "『SNL』、フアン氏の上院公聴会を風刺",
         "en": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing"
       }
     },
@@ -278,13 +278,13 @@
       "category": "general",
       "published_at": "2026-12-07T05:29:22+09:00",
       "summaries": {
-        "zh": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-        "ja": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-        "en": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+        "zh": "美国司法部长 Todd Blanche 在多个周日新闻节目中为英伟达辩护，认为英伟达没有犯罪。",
+        "ja": "トッド・ブランシュ司法長官は複数の日曜ニュース番組に出演し、Nvidia を擁護。Nvidia は犯罪を犯していないとの見解を示した。",
+        "en": "Attorney General Todd Blanche appeared on multiple Sunday news shows to defend Nvidia, saying he doesn't think Nvidia committed any crimes."
       },
       "titles": {
-        "zh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-        "ja": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "zh": "司法部长 Blanche：英伟达没有犯罪",
+        "ja": "ブランチ司法長官、Nvidia に犯罪なしとの見解",
         "en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
       }
     },
@@ -297,13 +297,13 @@
       "category": "general",
       "published_at": "2026-12-07T01:32:36+09:00",
       "summaries": {
-        "zh": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-        "ja": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-        "en": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”"
+        "zh": "连 Pangram 首席执行官 Max Spero 也认为，把该公司的 AI 检测工具当作“万无一失”是错误的。",
+        "ja": "Pangram の CEO マックス・スペロ氏でさえ、同社の AI 検出ツールを「絶対確実」とみなすのは誤りだと述べている。",
+        "en": "Even Pangram CEO Max Spero says it would be a mistake to treat the startup's AI-detection tool as \"infallible.\""
       },
       "titles": {
-        "zh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-        "ja": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "zh": "Pangram CEO：别假装 AI 检测器“万无一失”",
+        "ja": "Pangram CEO、AI 検出ツールを「絶対確実」と見なすなと指摘",
         "en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
       }
     }
