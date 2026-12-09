@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T14:22:41.224888+09:00",
+  "count": 24,
+  "items": [
+    {
+      "source": "arXiv cs.AI",
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "link": "https://arxiv.org/abs/2612.11820",
+      "summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-09T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
+        "ja": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
+        "en": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t"
+      },
+      "titles": {
+        "zh": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "ja": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "en": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+      "link": "https://arxiv.org/abs/2612.11746",
+      "summary": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-09T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re",
+        "ja": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re",
+        "en": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re"
+      },
+      "titles": {
+        "zh": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+        "ja": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+        "en": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+      "link": "https://arxiv.org/abs/2612.11785",
+      "summary": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "category": "capital",
+      "published_at": "2026-12-09T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th",
+        "ja": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th",
+        "en": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th"
+      },
+      "titles": {
+        "zh": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+        "ja": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+        "en": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "link": "https://arxiv.org/abs/2612.06285",
+      "summary": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "category": "industry",
+      "published_at": "2026-12-09T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis",
+        "ja": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis",
+        "en": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis"
+      },
+      "titles": {
+        "zh": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+        "ja": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+        "en": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
+      "link": "https://arxiv.org/abs/2411.12115",
+      "summary": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "category": "general",
+      "published_at": "2026-12-09T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor",
+        "ja": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor",
+        "en": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor"
+      },
+      "titles": {
+        "zh": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
+        "ja": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
+        "en": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "date": "Tue, 08 Dec 2026 19:44:47 +0000",
+      "category": "model",
+      "published_at": "2026-12-09T04:44:47+09:00",
+      "summaries": {
+        "zh": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+        "ja": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+        "en": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+      },
+      "titles": {
+        "zh": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "ja": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "en": "Microsoft president says AI models converse using \"language\" humans don't understand"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "date": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "category": "model",
+      "published_at": "2026-12-09T03:00:00+09:00",
+      "summaries": {
+        "zh": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+        "ja": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+        "en": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+      },
+      "titles": {
+        "zh": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "ja": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "date": "Tue, 08 Dec 2026 17:14:00 +0000",
+      "category": "model",
+      "published_at": "2026-12-09T02:14:00+09:00",
+      "summaries": {
+        "zh": "The new model rolls out across Google's Gemini ecosystem today.",
+        "ja": "The new model rolls out across Google's Gemini ecosystem today.",
+        "en": "The new model rolls out across Google's Gemini ecosystem today."
+      },
+      "titles": {
+        "zh": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "ja": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "en": "Google unveils Nano Banana 3 image model supporting transparency and layers"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "date": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "category": "model",
+      "published_at": "2026-12-09T01:00:00+09:00",
+      "summaries": {
+        "zh": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+        "ja": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+        "en": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+      },
+      "titles": {
+        "zh": "Nori launches an AI agent to help families manage their everyday lives",
+        "ja": "Nori launches an AI agent to help families manage their everyday lives",
+        "en": "Nori launches an AI agent to help families manage their everyday lives"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "date": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "category": "general",
+      "published_at": "2026-12-09T01:00:00+09:00",
+      "summaries": {
+        "zh": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+        "ja": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+        "en": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+      },
+      "titles": {
+        "zh": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+        "ja": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+        "en": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "date": "Tue, 08 Dec 2026 23:54:44 +0000",
+      "category": "general",
+      "published_at": "2026-12-09T08:54:44+09:00",
+      "summaries": {
+        "zh": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+        "ja": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+        "en": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+      },
+      "titles": {
+        "zh": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "ja": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "date": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "category": "policy",
+      "published_at": "2026-12-09T08:06:51+09:00",
+      "summaries": {
+        "zh": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+        "ja": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+        "en": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+      },
+      "titles": {
+        "zh": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "ja": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "date": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "category": "capital",
+      "published_at": "2026-12-09T05:32:13+09:00",
+      "summaries": {
+        "zh": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+        "ja": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+        "en": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+      },
+      "titles": {
+        "zh": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "ja": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "en": "Concept raises $18M to teach AI agents how to be good coworkers"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "date": "Tue, 08 Dec 2026 20:08:46 +0000",
+      "category": "general",
+      "published_at": "2026-12-09T05:08:46+09:00",
+      "summaries": {
+        "zh": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+        "ja": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+        "en": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+      },
+      "titles": {
+        "zh": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+        "ja": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+        "en": "Interesting fact: Nvidia took Enron’s place on the S&P 500"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "summary": "",
+      "date": "Tue, 08 Dec 2026 20:06:21 GMT",
+      "category": "general",
+      "published_at": "2026-12-09T05:06:21+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "ja": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "en": "SPECTER3: Embeddings for scientific search and patent retrieval"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "date": "Tue, 08 Dec 2026 19:53:50 +0000",
+      "category": "industry",
+      "published_at": "2026-12-09T04:53:50+09:00",
+      "summaries": {
+        "zh": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+        "ja": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+        "en": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+      },
+      "titles": {
+        "zh": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "ja": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "en": "Amazon rolls out delivery robots again for deliveries to Texas customers"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "date": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "category": "model",
+      "published_at": "2026-12-09T04:45:07+09:00",
+      "summaries": {
+        "zh": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+        "ja": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+        "en": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+      },
+      "titles": {
+        "zh": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "ja": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "date": "Tue, 08 Dec 2026 19:22:29 +0000",
+      "category": "model",
+      "published_at": "2026-12-09T04:22:29+09:00",
+      "summaries": {
+        "zh": "NYT wants all Grok models trained on its articles destroyed.",
+        "ja": "NYT wants all Grok models trained on its articles destroyed.",
+        "en": "NYT wants all Grok models trained on its articles destroyed."
+      },
+      "titles": {
+        "zh": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+        "ja": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+        "en": "New York Times sues SpaceX to stop Grok from stealing news in real time"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "date": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-09T03:00:00+09:00",
+      "summaries": {
+        "zh": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "ja": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      "titles": {
+        "zh": "Scaling a coordinated response to critical vulnerabilities",
+        "ja": "Scaling a coordinated response to critical vulnerabilities",
+        "en": "Scaling a coordinated response to critical vulnerabilities"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "date": "Tue, 08 Dec 2026 17:53:05 +0000",
+      "category": "general",
+      "published_at": "2026-12-09T02:53:05+09:00",
+      "summaries": {
+        "zh": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+        "ja": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+        "en": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+      },
+      "titles": {
+        "zh": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+        "ja": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+        "en": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "date": "Tue, 08 Dec 2026 14:30:39 +0000",
+      "category": "general",
+      "published_at": "2026-12-08T23:30:39+09:00",
+      "summaries": {
+        "zh": "Ars Live 将与曾参与制定《AI 权利法案》的 Alondra Nelson 对谈，探讨如何确保 AI 造福社会。",
+        "ja": "Ars Live では、「AI 権利章典」の策定に携わった Alondra Nelson 氏と、AI が社会に確実に恩恵をもたらす方法について語り合う。",
+        "en": "Ars Live hosts a talk with Alondra Nelson, who helped develop an AI Bill of Rights, on how to make sure AI benefits society."
+      },
+      "titles": {
+        "zh": "Ars Live：如何确保 AI 造福社会",
+        "ja": "Ars Live：AI が社会に恩恵をもたらすために",
+        "en": "Ars Live: How to make sure AI benefits society"
+      }
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "",
+      "date": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "category": "general",
+      "published_at": "2026-12-08T23:20:38+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Nano Banana 3 brings precise creative control to your images",
+        "ja": "Nano Banana 3 brings precise creative control to your images",
+        "en": "Nano Banana 3 brings precise creative control to your images"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-08T17:00:00+09:00",
+      "summaries": {
+        "zh": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "ja": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+      },
+      "titles": {
+        "zh": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "ja": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "en": "Perplexity builds and secures AI search with Codex and Daybreak"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "date": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-08T14:00:00+09:00",
+      "summaries": {
+        "zh": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "ja": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "en": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+      },
+      "titles": {
+        "zh": "Millennium expands access to OpenAI models and expertise",
+        "ja": "Millennium expands access to OpenAI models and expertise",
+        "en": "Millennium expands access to OpenAI models and expertise"
+      }
+    }
+  ]
+}
