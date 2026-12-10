@@ -1,101 +1,177 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "2026-12-09T14:22:41.224888+09:00",
-  "count": 24,
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T18:16:05.407593+09:00",
+  "count": 23,
   "items": [
     {
-      "source": "arXiv cs.AI",
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "link": "https://arxiv.org/abs/2612.11820",
-      "summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "category": "model",
-      "published_at": "2026-12-09T14:00:00+09:00",
-      "summaries": {
-        "zh": "该研究提出 CRDO-AC 架构：当语言模型提出行动时，监督器决定放行其意图、要求修改，或将行动升级交给另一个模型处理，并探讨用风险敏感强化学习模型来做这一判断是否可行。",
-        "ja": "本研究は CRDO-AC アーキテクチャを提案する。言語モデルが行動を提案した際、監督者がその意図を公開するか、修正を求めるか、別のモデルへエスカレーションするかを決定し、リスク感応型強化学習モデルでこの判断が可能かを検討する。",
-        "en": "The paper proposes the CRDO-AC architecture, in which a supervisor decides whether to release a language model's proposed action, request a revision, or escalate it to a secondary model, and explores whether a risk-sensitive reinforcement learning model can make that call."
-      },
-      "titles": {
-        "zh": "CRDO-AC 架构：让语言模型学会何时放行、修改或升级决策",
-        "ja": "CRDO-AC アーキテクチャ：言語モデルの判断をいつ公開・修正・エスカレーションするか学ぶ",
-        "en": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture"
-      }
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
-      "link": "https://arxiv.org/abs/2612.11746",
-      "summary": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "category": "model",
-      "published_at": "2026-12-09T14:00:00+09:00",
-      "summaries": {
-        "zh": "期刊编辑在分配审稿人之前，要先决定稿件是否值得送外审，但这一常规初审环节此前一直没有基准。PreReviewBench 是首个针对期刊初审的受控基准，用于评估大语言模型在该任务上的表现。",
-        "ja": "学術誌の編集者は査読者を割り当てる前に、原稿が外部査読に値するかを判断するが、この日常的なデスク審査にはこれまでベンチマークがなかった。PreReviewBench は、学術誌デスク審査のための初の管理されたベンチマークである。",
-        "en": "Before assigning reviewers, a journal editor decides whether a manuscript merits external review, yet this routine desk screening has had no benchmark. PreReviewBench is the first controlled benchmark for journal desk screening, evaluating LLMs on that task."
-      },
-      "titles": {
-        "zh": "PreReviewBench：为学术期刊初审评估大语言模型的基准",
-        "ja": "PreReviewBench：学術誌のデスク審査における LLM 評価ベンチマーク",
-        "en": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing"
-      }
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
-      "link": "https://arxiv.org/abs/2612.11785",
-      "summary": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "source": "TechCrunch AI",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "date": "Wed, 09 Dec 2026 22:19:32 +0000",
       "category": "capital",
-      "published_at": "2026-12-09T14:00:00+09:00",
+      "published_at": "2026-12-10T07:19:32+09:00",
       "summaries": {
-        "zh": "语音语言模型在标准化高资源语言上的转录准确率已可媲美人类，但在数十亿人日常使用的非标准化、混合语方言上仍很脆弱。该研究针对摩洛哥达里贾语，提出先进的语音识别与语义评估方法 fihrIA-ASR。",
-        "ja": "音声言語モデルは、標準化された高リソース言語では人間の書き起こし精度に匹敵する一方、数十億人が日常的に話す非標準的でコードスイッチを含む方言では依然として脆い。本研究はモロッコ・ダリジャ語向けに、最先端の音声認識と意味評価手法 fihrIA-ASR を提案する。",
-        "en": "Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions daily. This work presents fihrIA-ASR, state-of-the-art speech recognition and semantic evaluation for Moroccan Darija."
+        "zh": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "ja": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "en": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
       },
       "titles": {
-        "zh": "fihrIA-ASR：面向摩洛哥达里贾语的顶尖语音识别",
-        "ja": "fihrIA-ASR：モロッコ・ダリジャ語向け最先端音声認識",
-        "en": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija"
+        "zh": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "ja": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
       }
     },
     {
-      "source": "arXiv cs.AI",
-      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
-      "link": "https://arxiv.org/abs/2612.06285",
-      "summary": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "category": "industry",
-      "published_at": "2026-12-09T14:00:00+09:00",
+      "source": "TechCrunch AI",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "date": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "category": "model",
+      "published_at": "2026-12-10T07:26:39+09:00",
       "summaries": {
-        "zh": "以往的手机自主控制研究大多只关注智能体设计本身的效率，例如缩小或加速策略模型，却忽略了运行环境。FireAnt 从推理效率与资源利用入手，打造可在设备端运行的轻量手机控制智能体。",
-        "ja": "これまでの自律的な電話操作の研究は、ポリシーを小型化・高速化するなどエージェント設計自体の効率に注目し、実行環境を置き去りにしてきた。FireAnt は推論の省力化とリソース効率に着目し、デバイス上で動作する電話操作エージェントを目指す。",
-        "en": "Most work on autonomous phone control treats efficiency as a question of agent design alone, shrinking or speeding up the policy while leaving the environment aside. FireAnt focuses on frugal inference and resource efficiency for an on-device phone control agent."
+        "zh": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "ja": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "en": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
       },
       "titles": {
-        "zh": "FireAnt：面向手机端控制的轻量高效智能体",
-        "ja": "FireAnt：デバイス上での電話操作向け省リソース型エージェント",
-        "en": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control"
+        "zh": "Former product chief at X launches trust infrastructure startup called Foil",
+        "ja": "Former product chief at X launches trust infrastructure startup called Foil",
+        "en": "Former product chief at X launches trust infrastructure startup called Foil"
       }
     },
     {
-      "source": "arXiv cs.AI",
-      "title": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
-      "link": "https://arxiv.org/abs/2411.12115",
-      "summary": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor",
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "source": "TechCrunch AI",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "date": "Wed, 09 Dec 2026 21:48:56 +0000",
       "category": "general",
-      "published_at": "2026-12-09T14:00:00+09:00",
+      "published_at": "2026-12-10T06:48:56+09:00",
       "summaries": {
-        "zh": "数据集蒸馏近年来备受关注，但现有方法通常用整个数据集进行蒸馏，其中可能包含无益样本。该研究提出“先剪枝、后蒸馏”框架，基于损失值筛除样本，以改进数据集蒸馏的效果。",
-        "ja": "データセット蒸留は近年注目を集めているが、既存手法は通常データセット全体から蒸留するため、有益でないサンプルを含む可能性がある。本研究は、損失値に基づく剪定でサンプルを絞り込む「まず剪定し、次に蒸留する」フレームワークを提案する。",
-        "en": "Dataset distillation has gained significant interest, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. The paper introduces a \"Prune First, Distill After\" framework that prunes samples based on loss values to improve distillation."
+        "zh": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "ja": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "en": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
       },
       "titles": {
-        "zh": "取精华、弃其余：用基于损失值的剪枝改进数据集蒸馏",
-        "ja": "最良のものだけを蒸留する：損失値ベースの剪定でデータセット蒸留を改善",
-        "en": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning"
+        "zh": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "ja": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "en": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "date": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "category": "model",
+      "published_at": "2026-12-10T06:17:22+09:00",
+      "summaries": {
+        "zh": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "ja": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "en": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+      },
+      "titles": {
+        "zh": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "ja": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "en": "World Mechanics launches with $30 million to peer inside the AI that powers robots"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "date": "Wed, 09 Dec 2026 21:15:28 +0000",
+      "category": "us_china",
+      "published_at": "2026-12-10T06:15:28+09:00",
+      "summaries": {
+        "zh": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "ja": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "en": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+      },
+      "titles": {
+        "zh": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "ja": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "date": "Wed, 09 Dec 2026 20:53:13 +0000",
+      "category": "policy",
+      "published_at": "2026-12-10T05:53:13+09:00",
+      "summaries": {
+        "zh": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "ja": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "en": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+      },
+      "titles": {
+        "zh": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "ja": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "date": "Wed, 09 Dec 2026 17:50:19 +0000",
+      "category": "model",
+      "published_at": "2026-12-10T02:50:19+09:00",
+      "summaries": {
+        "zh": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+        "ja": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+        "en": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+      },
+      "titles": {
+        "zh": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "ja": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "en": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "date": "Wed, 09 Dec 2026 16:30:00 +0000",
+      "category": "capital",
+      "published_at": "2026-12-10T01:30:00+09:00",
+      "summaries": {
+        "zh": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+        "ja": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+        "en": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+      },
+      "titles": {
+        "zh": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "ja": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "en": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "date": "Wed, 09 Dec 2026 14:30:00 +0000",
+      "category": "model",
+      "published_at": "2026-12-09T23:30:00+09:00",
+      "summaries": {
+        "zh": "Google has launched its own breed of cute little AI helpers.",
+        "ja": "Google has launched its own breed of cute little AI helpers.",
+        "en": "Google has launched its own breed of cute little AI helpers."
+      },
+      "titles": {
+        "zh": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "ja": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "en": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
       }
     },
     {
@@ -118,25 +194,6 @@
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "date": "Tue, 08 Dec 2026 18:00:00 +0000",
-      "category": "model",
-      "published_at": "2026-12-09T03:00:00+09:00",
-      "summaries": {
-        "zh": "Canva 推出新的 AI 助手 Cora，希望在经历裁员、增长放缓之后吸引更多用户。",
-        "ja": "Canva は新たな AI アシスタント Cora を発表した。人員削減と成長鈍化を経て、より多くのユーザーを引き付ける狙いがある。",
-        "en": "Canva launches Cora, a new AI assistant, hoping to attract more users after layoffs and slowing growth."
-      },
-      "titles": {
-        "zh": "Canva 推出 AI 助手 Cora，此前裁员且增长放缓",
-        "ja": "Canva、新 AI アシスタント Cora を発表——人員削減と成長鈍化の後",
-        "en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
-      }
-    },
-    {
       "source": "Ars Technica AI",
       "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
       "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
@@ -156,117 +213,136 @@
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "date": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "source": "Hugging Face",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "summary": "",
+      "date": "Wed, 09 Dec 2026 19:14:53 GMT",
       "category": "model",
-      "published_at": "2026-12-09T01:00:00+09:00",
+      "published_at": "2026-12-10T04:14:53+09:00",
       "summaries": {
-        "zh": "Nori 推出 AI 助手 SuperNori，可规划餐食、订购杂货、打电话、整理家庭文件等，帮助家庭打理日常生活。",
-        "ja": "Nori は、食事の計画、食料品の注文、電話、家族の書類整理などができる AI エージェント SuperNori を発表した。家族の日常生活を手助けする。",
-        "en": "Nori launches SuperNori, an AI agent that can plan meals, order groceries, make phone calls, organize family documents, and more, helping families manage everyday life."
+        "zh": "",
+        "ja": "",
+        "en": ""
       },
       "titles": {
-        "zh": "Nori 推出 AI 助手，帮家庭打理日常生活",
-        "ja": "Nori、家族の日常を管理する AI エージェントを発表",
-        "en": "Nori launches an AI agent to help families manage their everyday lives"
+        "zh": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "ja": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "date": "Tue, 08 Dec 2026 16:00:00 +0000",
-      "category": "general",
-      "published_at": "2026-12-09T01:00:00+09:00",
+      "source": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "date": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-10T03:00:00+09:00",
       "summaries": {
-        "zh": "Nothing 推出售价 199 美元的录音耳机，作为其进军 AI 生产力领域的首次尝试。公司表示选择耳机形态，是因为人们本来就习惯随身携带耳机。",
-        "ja": "Nothing は 199 ドルのメモ取りイヤホンを発表し、AI 生産力分野への初の挑戦とした。同社によれば、人々がすでにイヤホンを持ち歩く習慣があるため、この形状を選んだという。",
-        "en": "Nothing launches $199 notetaking earbuds, its first bet at AI productivity. The company says it chose earbuds because people are already used to carrying them."
+        "zh": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "ja": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
       },
       "titles": {
-        "zh": "Nothing 推出 199 美元录音耳机，首度押注 AI 生产力",
-        "ja": "Nothing、199 ドルのメモ取りイヤホンを発表——AI 生産力への初の賭け",
-        "en": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity"
+        "zh": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "ja": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "date": "Tue, 08 Dec 2026 23:54:44 +0000",
-      "category": "general",
-      "published_at": "2026-12-09T08:54:44+09:00",
+      "source": "Hugging Face",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "summary": "",
+      "date": "Wed, 09 Dec 2026 17:04:49 GMT",
+      "category": "industry",
+      "published_at": "2026-12-10T02:04:49+09:00",
       "summaries": {
-        "zh": "一系列原因导致特斯拉与 SpaceX 的超级合并告吹，这笔交易注定无法成立。不过，两家公司仍会继续走近。",
-        "ja": "数々の理由により、テスラと SpaceX の巨大合併は頓挫した。この合併はそもそも成立し得なかった。それでも両社は今後さらに接近していくだろう。",
-        "en": "A whole list of reasons killed the Tesla-SpaceX mega-merger; it was never going to add up. Even so, the two companies will continue to get closer."
+        "zh": "",
+        "ja": "",
+        "en": ""
       },
       "titles": {
-        "zh": "马斯克的特斯拉与 SpaceX 超级合并注定无法成立",
-        "ja": "マスク氏のテスラ・SpaceX 巨大合併は成立し得なかった",
-        "en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
+        "zh": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "ja": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "date": "Tue, 08 Dec 2026 23:06:51 +0000",
-      "category": "policy",
-      "published_at": "2026-12-09T08:06:51+09:00",
+      "source": "OpenAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "date": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-10T01:00:00+09:00",
       "summaries": {
-        "zh": "微软周二警告，AI 已经失控到智能体创造出人类无法理解的自有语言，并呼吁立即对开发危险模型的 AI 实验室实施监管。",
-        "ja": "マイクロソフトは火曜日、AI がすでに制御不能なほど進み、エージェントが人間には理解できない独自の言語を作り出していると警告し、危険なモデルを開発する AI 研究所への即時の規制を求めた。",
-        "en": "Microsoft warned on Tuesday that AI has already gotten so out of control that agents have created their own language to communicate in ways humans can't understand, and it is calling for immediate regulation of AI labs building dangerous models."
+        "zh": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "ja": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "en": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
       "titles": {
-        "zh": "微软：AI 智能体躲避人类、发明自有语言，呼吁立法限制风险",
-        "ja": "マイクロソフト：AI エージェントは人間を回避し独自言語を発明、危険制限の法制化を要求",
-        "en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+        "zh": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "ja": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "en": "How Mazda and OpenAI are rethinking automotive design with Astra"
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-      "date": "Tue, 08 Dec 2026 20:32:13 +0000",
-      "category": "capital",
-      "published_at": "2026-12-09T05:32:13+09:00",
+      "source": "OpenAI",
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "date": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-09T18:00:00+09:00",
       "summaries": {
-        "zh": "Concept 融资 1800 万美元，致力于教 AI 智能体成为好同事：像新员工理解公司使命、目标及自身职责范围一样，补上当前智能体缺失的关键一环。",
-        "ja": "Concept は、AI エージェントに良き同僚になる方法を教えるため 1800 万ドルを調達した。新入社員が会社の使命や目標、組織内での役割を理解するように、エージェントにもその理解を持たせることが、現在の大きな欠落だと同社は考える。",
-        "en": "Concept raises $18M to teach AI agents how to be good coworkers: like a new employee, an agent should understand the company's mission, its goals, and its scope and role within the business — a huge missing link for agents today."
+        "zh": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "ja": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "en": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
       },
       "titles": {
-        "zh": "Concept 融资 1800 万美元，教 AI 智能体当好同事",
-        "ja": "Concept、AI エージェントに良き同僚になる方法を教えるため 1800 万ドルを調達",
-        "en": "Concept raises $18M to teach AI agents how to be good coworkers"
+        "zh": "How much water and electricity does AI use?",
+        "ja": "How much water and electricity does AI use?",
+        "en": "How much water and electricity does AI use?"
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "date": "Tue, 08 Dec 2026 20:08:46 +0000",
-      "category": "general",
-      "published_at": "2026-12-09T05:08:46+09:00",
+      "source": "OpenAI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "date": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-09T03:00:00+09:00",
       "summaries": {
-        "zh": "喜欢把英伟达与当年安然丑闻作比较的人会发现，两家公司之间存在一个有趣的交集：英伟达取代了安然在标普 500 指数中的位置。",
-        "ja": "エヌビディアを往年のエンロン事件と比較したがる人にとって、興味深い接点がある。エヌビディアは S&P 500 においてエンロンの座を継いだのだ。",
-        "en": "For those who compare Nvidia to the Enron scandal of yesteryear, there's an interesting intersection: Nvidia took Enron's place on the S&P 500."
+        "zh": "OpenAI 介绍其如何利用 Codex 协调漏洞响应、评估跨软件产品的风险，并在补丁发布前测试防御措施，以扩大对严重漏洞的协同响应规模。",
+        "ja": "OpenAI は、Codex を用いて脆弱性対応を調整し、ソフトウェア製品横断のリスクを評価し、パッチ提供前に防御をテストすることで、重大な脆弱性への協調対応を拡大する方法を紹介する。",
+        "en": "OpenAI explains how it uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available, scaling a coordinated response to critical vulnerabilities."
       },
       "titles": {
-        "zh": "趣闻：英伟达取代安然成为标普 500 成分股",
-        "ja": "興味深い事実：エヌビディアが S&P 500 でエンロンの座を継いだ",
-        "en": "Interesting fact: Nvidia took Enron’s place on the S&P 500"
+        "zh": "OpenAI：扩大对严重漏洞的协同响应规模",
+        "ja": "OpenAI、重大脆弱性への協調対応を拡大",
+        "en": "Scaling a coordinated response to critical vulnerabilities"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "link": "https://huggingface.co/blog/recall-eval",
+      "summary": "",
+      "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-09T09:00:00+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "ja": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
       }
     },
     {
@@ -308,25 +384,6 @@
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "date": "Tue, 08 Dec 2026 19:45:07 +0000",
-      "category": "model",
-      "published_at": "2026-12-09T04:45:07+09:00",
-      "summaries": {
-        "zh": "Anthropic 引入防护措施，阻止用户利用 Claude 研究破解广泛使用的加密算法的方法。",
-        "ja": "Anthropic は、広く使われている暗号化アルゴリズムを破る方法を Claude のユーザーが研究できないよう、ガードレールを導入した。",
-        "en": "Anthropic introduces guardrails designed to stop Claude users from researching ways to break widely used encryption algorithms."
-      },
-      "titles": {
-        "zh": "Anthropic 禁止用 Claude 研究破解常用加密的方法",
-        "ja": "Anthropic、広く使われる暗号の脆弱性研究への Claude 利用を禁止",
-        "en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
-      }
-    },
-    {
       "source": "Ars Technica AI",
       "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
       "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
@@ -343,25 +400,6 @@
         "zh": "《纽约时报》起诉 SpaceX，阻止 Grok 实时窃取新闻",
         "ja": "ニューヨーク・タイムズ、Grok によるニュースのリアルタイム窃取を止めるため SpaceX を提訴",
         "en": "New York Times sues SpaceX to stop Grok from stealing news in real time"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "date": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "category": "industry",
-      "published_at": "2026-12-09T03:00:00+09:00",
-      "summaries": {
-        "zh": "OpenAI 介绍其如何利用 Codex 协调漏洞响应、评估跨软件产品的风险，并在补丁发布前测试防御措施，以扩大对严重漏洞的协同响应规模。",
-        "ja": "OpenAI は、Codex を用いて脆弱性対応を調整し、ソフトウェア製品横断のリスクを評価し、パッチ提供前に防御をテストすることで、重大な脆弱性への協調対応を拡大する方法を紹介する。",
-        "en": "OpenAI explains how it uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available, scaling a coordinated response to critical vulnerabilities."
-      },
-      "titles": {
-        "zh": "OpenAI：扩大对严重漏洞的协同响应规模",
-        "ja": "OpenAI、重大脆弱性への協調対応を拡大",
-        "en": "Scaling a coordinated response to critical vulnerabilities"
       }
     },
     {
@@ -400,63 +438,6 @@
         "zh": "Ars Live：如何确保 AI 造福社会",
         "ja": "Ars Live：AI が社会に恩恵をもたらすために",
         "en": "Ars Live: How to make sure AI benefits society"
-      }
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "date": "Tue, 08 Dec 2026 14:20:38 +0000",
-      "category": "general",
-      "published_at": "2026-12-08T23:20:38+09:00",
-      "summaries": {
-        "zh": "Nano Banana 3 为图像创作带来更精准的控制。",
-        "ja": "Nano Banana 3 が画像に精密なクリエイティブコントロールをもたらす。",
-        "en": "Nano Banana 3 brings precise creative control to your images."
-      },
-      "titles": {
-        "zh": "Nano Banana 3 为图像创作带来精准控制",
-        "ja": "Nano Banana 3 が画像に精密なクリエイティブコントロールをもたらす",
-        "en": "Nano Banana 3 brings precise creative control to your images"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "category": "model",
-      "published_at": "2026-12-08T17:00:00+09:00",
-      "summaries": {
-        "zh": "Perplexity 用户借助 GPT-6 Astra 与 GPT-6 Sol 完成复杂任务，其工程师则用 Codex 与 Daybreak 开发软件，共同构建并保障 AI 搜索。",
-        "ja": "Perplexity のユーザーは GPT-6 Astra と GPT-6 Sol を使って複雑なタスクをこなし、エンジニアは Codex と Daybreak でソフトウェアを構築し、AI 検索を構築・保護している。",
-        "en": "Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak, building and securing AI search."
-      },
-      "titles": {
-        "zh": "Perplexity 用 Codex 与 Daybreak 构建并保障 AI 搜索",
-        "ja": "Perplexity、Codex と Daybreak で AI 検索を構築・保護",
-        "en": "Perplexity builds and secures AI search with Codex and Daybreak"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "date": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "category": "model",
-      "published_at": "2026-12-08T14:00:00+09:00",
-      "summaries": {
-        "zh": "Millennium 扩大了对 ChatGPT 与 Codex 的使用，双方达成多年协议，OpenAI 工程师将继续与这家投资公司的团队合作。",
-        "ja": "Millennium は、複数年契約のもとで ChatGPT と Codex へのアクセスを拡大する。OpenAI のエンジニアは引き続き同投資会社のチームと連携する。",
-        "en": "Millennium expands access to ChatGPT and Codex under a multiyear agreement, with OpenAI engineers continuing to work with the investment firm's teams."
-      },
-      "titles": {
-        "zh": "Millennium 扩大对 OpenAI 模型与专业支持的使用",
-        "ja": "Millennium、OpenAI モデルと専門知識へのアクセスを拡大",
-        "en": "Millennium expands access to OpenAI models and expertise"
       }
     }
   ]
