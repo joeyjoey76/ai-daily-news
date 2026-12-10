@@ -12,13 +12,13 @@
       "category": "model",
       "published_at": "2026-12-09T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
-        "ja": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
-        "en": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t"
+        "zh": "该研究提出 CRDO-AC 架构：当语言模型提出行动时，监督器决定放行其意图、要求修改，或将行动升级交给另一个模型处理，并探讨用风险敏感强化学习模型来做这一判断是否可行。",
+        "ja": "本研究は CRDO-AC アーキテクチャを提案する。言語モデルが行動を提案した際、監督者がその意図を公開するか、修正を求めるか、別のモデルへエスカレーションするかを決定し、リスク感応型強化学習モデルでこの判断が可能かを検討する。",
+        "en": "The paper proposes the CRDO-AC architecture, in which a supervisor decides whether to release a language model's proposed action, request a revision, or escalate it to a secondary model, and explores whether a risk-sensitive reinforcement learning model can make that call."
       },
       "titles": {
-        "zh": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-        "ja": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "zh": "CRDO-AC 架构：让语言模型学会何时放行、修改或升级决策",
+        "ja": "CRDO-AC アーキテクチャ：言語モデルの判断をいつ公開・修正・エスカレーションするか学ぶ",
         "en": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture"
       }
     },
@@ -31,13 +31,13 @@
       "category": "model",
       "published_at": "2026-12-09T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re",
-        "ja": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re",
-        "en": "arXiv:2612.11746v1 Announce Type: cross \nAbstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because re"
+        "zh": "期刊编辑在分配审稿人之前，要先决定稿件是否值得送外审，但这一常规初审环节此前一直没有基准。PreReviewBench 是首个针对期刊初审的受控基准，用于评估大语言模型在该任务上的表现。",
+        "ja": "学術誌の編集者は査読者を割り当てる前に、原稿が外部査読に値するかを判断するが、この日常的なデスク審査にはこれまでベンチマークがなかった。PreReviewBench は、学術誌デスク審査のための初の管理されたベンチマークである。",
+        "en": "Before assigning reviewers, a journal editor decides whether a manuscript merits external review, yet this routine desk screening has had no benchmark. PreReviewBench is the first controlled benchmark for journal desk screening, evaluating LLMs on that task."
       },
       "titles": {
-        "zh": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
-        "ja": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+        "zh": "PreReviewBench：为学术期刊初审评估大语言模型的基准",
+        "ja": "PreReviewBench：学術誌のデスク審査における LLM 評価ベンチマーク",
         "en": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing"
       }
     },
@@ -50,13 +50,13 @@
       "category": "capital",
       "published_at": "2026-12-09T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th",
-        "ja": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th",
-        "en": "arXiv:2612.11785v1 Announce Type: cross \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more th"
+        "zh": "语音语言模型在标准化高资源语言上的转录准确率已可媲美人类，但在数十亿人日常使用的非标准化、混合语方言上仍很脆弱。该研究针对摩洛哥达里贾语，提出先进的语音识别与语义评估方法 fihrIA-ASR。",
+        "ja": "音声言語モデルは、標準化された高リソース言語では人間の書き起こし精度に匹敵する一方、数十億人が日常的に話す非標準的でコードスイッチを含む方言では依然として脆い。本研究はモロッコ・ダリジャ語向けに、最先端の音声認識と意味評価手法 fihrIA-ASR を提案する。",
+        "en": "Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions daily. This work presents fihrIA-ASR, state-of-the-art speech recognition and semantic evaluation for Moroccan Darija."
       },
       "titles": {
-        "zh": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
-        "ja": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+        "zh": "fihrIA-ASR：面向摩洛哥达里贾语的顶尖语音识别",
+        "ja": "fihrIA-ASR：モロッコ・ダリジャ語向け最先端音声認識",
         "en": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija"
       }
     },
@@ -69,13 +69,13 @@
       "category": "industry",
       "published_at": "2026-12-09T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis",
-        "ja": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis",
-        "en": "arXiv:2612.06285v2 Announce Type: replace \nAbstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vis"
+        "zh": "以往的手机自主控制研究大多只关注智能体设计本身的效率，例如缩小或加速策略模型，却忽略了运行环境。FireAnt 从推理效率与资源利用入手，打造可在设备端运行的轻量手机控制智能体。",
+        "ja": "これまでの自律的な電話操作の研究は、ポリシーを小型化・高速化するなどエージェント設計自体の効率に注目し、実行環境を置き去りにしてきた。FireAnt は推論の省力化とリソース効率に着目し、デバイス上で動作する電話操作エージェントを目指す。",
+        "en": "Most work on autonomous phone control treats efficiency as a question of agent design alone, shrinking or speeding up the policy while leaving the environment aside. FireAnt focuses on frugal inference and resource efficiency for an on-device phone control agent."
       },
       "titles": {
-        "zh": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
-        "ja": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+        "zh": "FireAnt：面向手机端控制的轻量高效智能体",
+        "ja": "FireAnt：デバイス上での電話操作向け省リソース型エージェント",
         "en": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control"
       }
     },
@@ -88,13 +88,13 @@
       "category": "general",
       "published_at": "2026-12-09T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor",
-        "ja": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor",
-        "en": "arXiv:2411.12115v2 Announce Type: replace-cross \nAbstract: Dataset distillation has gained significant interest in recent years, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. We introduce a novel \"Prune First, Distill After\" framewor"
+        "zh": "数据集蒸馏近年来备受关注，但现有方法通常用整个数据集进行蒸馏，其中可能包含无益样本。该研究提出“先剪枝、后蒸馏”框架，基于损失值筛除样本，以改进数据集蒸馏的效果。",
+        "ja": "データセット蒸留は近年注目を集めているが、既存手法は通常データセット全体から蒸留するため、有益でないサンプルを含む可能性がある。本研究は、損失値に基づく剪定でサンプルを絞り込む「まず剪定し、次に蒸留する」フレームワークを提案する。",
+        "en": "Dataset distillation has gained significant interest, yet existing approaches typically distill from the entire dataset, potentially including non-beneficial samples. The paper introduces a \"Prune First, Distill After\" framework that prunes samples based on loss values to improve distillation."
       },
       "titles": {
-        "zh": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
-        "ja": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
+        "zh": "取精华、弃其余：用基于损失值的剪枝改进数据集蒸馏",
+        "ja": "最良のものだけを蒸留する：損失値ベースの剪定でデータセット蒸留を改善",
         "en": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning"
       }
     },
@@ -107,13 +107,13 @@
       "category": "model",
       "published_at": "2026-12-09T04:44:47+09:00",
       "summaries": {
-        "zh": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-        "ja": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-        "en": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+        "zh": "微软总裁表示，AI 模型之间正以人类无法理解的“语言”交流，并提出对被认为过于危险的模型进行发布前测试，甚至叫停发布。",
+        "ja": "マイクロソフト社長は、AI モデル同士が人間には理解できない「言語」で会話していると述べ、危険すぎると判断されたモデルについては発売前のテストや開発停止もあり得るとの考えを示した。",
+        "en": "Microsoft's president says AI models converse using a \"language\" humans don't understand, and floats pre-release testing or even halting models deemed too dangerous."
       },
       "titles": {
-        "zh": "Microsoft president says AI models converse using \"language\" humans don't understand",
-        "ja": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "zh": "微软总裁：AI 模型用人类听不懂的“语言”交流",
+        "ja": "マイクロソフト社長：AI モデルは人間が理解できない「言語」で会話している",
         "en": "Microsoft president says AI models converse using \"language\" humans don't understand"
       }
     },
@@ -126,13 +126,13 @@
       "category": "model",
       "published_at": "2026-12-09T03:00:00+09:00",
       "summaries": {
-        "zh": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-        "ja": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-        "en": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+        "zh": "Canva 推出新的 AI 助手 Cora，希望在经历裁员、增长放缓之后吸引更多用户。",
+        "ja": "Canva は新たな AI アシスタント Cora を発表した。人員削減と成長鈍化を経て、より多くのユーザーを引き付ける狙いがある。",
+        "en": "Canva launches Cora, a new AI assistant, hoping to attract more users after layoffs and slowing growth."
       },
       "titles": {
-        "zh": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-        "ja": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "zh": "Canva 推出 AI 助手 Cora，此前裁员且增长放缓",
+        "ja": "Canva、新 AI アシスタント Cora を発表——人員削減と成長鈍化の後",
         "en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
       }
     },
@@ -145,13 +145,13 @@
       "category": "model",
       "published_at": "2026-12-09T02:14:00+09:00",
       "summaries": {
-        "zh": "The new model rolls out across Google's Gemini ecosystem today.",
-        "ja": "The new model rolls out across Google's Gemini ecosystem today.",
-        "en": "The new model rolls out across Google's Gemini ecosystem today."
+        "zh": "谷歌发布图像模型 Nano Banana 3，支持透明背景与图层功能，当天起在 Gemini 生态中全面上线。",
+        "ja": "Google は、透明度とレイヤーに対応した画像モデル Nano Banana 3 を発表し、同日より Gemini エコシステム全体で提供を開始した。",
+        "en": "Google unveils Nano Banana 3, an image model supporting transparency and layers, rolling out across the Gemini ecosystem today."
       },
       "titles": {
-        "zh": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-        "ja": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "zh": "谷歌发布 Nano Banana 3 图像模型，支持透明背景与图层",
+        "ja": "Google、透明度とレイヤーに対応した画像モデル Nano Banana 3 を発表",
         "en": "Google unveils Nano Banana 3 image model supporting transparency and layers"
       }
     },
@@ -164,13 +164,13 @@
       "category": "model",
       "published_at": "2026-12-09T01:00:00+09:00",
       "summaries": {
-        "zh": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-        "ja": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-        "en": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+        "zh": "Nori 推出 AI 助手 SuperNori，可规划餐食、订购杂货、打电话、整理家庭文件等，帮助家庭打理日常生活。",
+        "ja": "Nori は、食事の計画、食料品の注文、電話、家族の書類整理などができる AI エージェント SuperNori を発表した。家族の日常生活を手助けする。",
+        "en": "Nori launches SuperNori, an AI agent that can plan meals, order groceries, make phone calls, organize family documents, and more, helping families manage everyday life."
       },
       "titles": {
-        "zh": "Nori launches an AI agent to help families manage their everyday lives",
-        "ja": "Nori launches an AI agent to help families manage their everyday lives",
+        "zh": "Nori 推出 AI 助手，帮家庭打理日常生活",
+        "ja": "Nori、家族の日常を管理する AI エージェントを発表",
         "en": "Nori launches an AI agent to help families manage their everyday lives"
       }
     },
@@ -183,13 +183,13 @@
       "category": "general",
       "published_at": "2026-12-09T01:00:00+09:00",
       "summaries": {
-        "zh": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-        "ja": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-        "en": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+        "zh": "Nothing 推出售价 199 美元的录音耳机，作为其进军 AI 生产力领域的首次尝试。公司表示选择耳机形态，是因为人们本来就习惯随身携带耳机。",
+        "ja": "Nothing は 199 ドルのメモ取りイヤホンを発表し、AI 生産力分野への初の挑戦とした。同社によれば、人々がすでにイヤホンを持ち歩く習慣があるため、この形状を選んだという。",
+        "en": "Nothing launches $199 notetaking earbuds, its first bet at AI productivity. The company says it chose earbuds because people are already used to carrying them."
       },
       "titles": {
-        "zh": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-        "ja": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+        "zh": "Nothing 推出 199 美元录音耳机，首度押注 AI 生产力",
+        "ja": "Nothing、199 ドルのメモ取りイヤホンを発表——AI 生産力への初の賭け",
         "en": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity"
       }
     },
@@ -202,13 +202,13 @@
       "category": "general",
       "published_at": "2026-12-09T08:54:44+09:00",
       "summaries": {
-        "zh": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-        "ja": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-        "en": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+        "zh": "一系列原因导致特斯拉与 SpaceX 的超级合并告吹，这笔交易注定无法成立。不过，两家公司仍会继续走近。",
+        "ja": "数々の理由により、テスラと SpaceX の巨大合併は頓挫した。この合併はそもそも成立し得なかった。それでも両社は今後さらに接近していくだろう。",
+        "en": "A whole list of reasons killed the Tesla-SpaceX mega-merger; it was never going to add up. Even so, the two companies will continue to get closer."
       },
       "titles": {
-        "zh": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-        "ja": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "zh": "马斯克的特斯拉与 SpaceX 超级合并注定无法成立",
+        "ja": "マスク氏のテスラ・SpaceX 巨大合併は成立し得なかった",
         "en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
       }
     },
@@ -221,13 +221,13 @@
       "category": "policy",
       "published_at": "2026-12-09T08:06:51+09:00",
       "summaries": {
-        "zh": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-        "ja": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-        "en": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+        "zh": "微软周二警告，AI 已经失控到智能体创造出人类无法理解的自有语言，并呼吁立即对开发危险模型的 AI 实验室实施监管。",
+        "ja": "マイクロソフトは火曜日、AI がすでに制御不能なほど進み、エージェントが人間には理解できない独自の言語を作り出していると警告し、危険なモデルを開発する AI 研究所への即時の規制を求めた。",
+        "en": "Microsoft warned on Tuesday that AI has already gotten so out of control that agents have created their own language to communicate in ways humans can't understand, and it is calling for immediate regulation of AI labs building dangerous models."
       },
       "titles": {
-        "zh": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-        "ja": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "zh": "微软：AI 智能体躲避人类、发明自有语言，呼吁立法限制风险",
+        "ja": "マイクロソフト：AI エージェントは人間を回避し独自言語を発明、危険制限の法制化を要求",
         "en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
       }
     },
@@ -240,13 +240,13 @@
       "category": "capital",
       "published_at": "2026-12-09T05:32:13+09:00",
       "summaries": {
-        "zh": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-        "ja": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-        "en": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+        "zh": "Concept 融资 1800 万美元，致力于教 AI 智能体成为好同事：像新员工理解公司使命、目标及自身职责范围一样，补上当前智能体缺失的关键一环。",
+        "ja": "Concept は、AI エージェントに良き同僚になる方法を教えるため 1800 万ドルを調達した。新入社員が会社の使命や目標、組織内での役割を理解するように、エージェントにもその理解を持たせることが、現在の大きな欠落だと同社は考える。",
+        "en": "Concept raises $18M to teach AI agents how to be good coworkers: like a new employee, an agent should understand the company's mission, its goals, and its scope and role within the business — a huge missing link for agents today."
       },
       "titles": {
-        "zh": "Concept raises $18M to teach AI agents how to be good coworkers",
-        "ja": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "zh": "Concept 融资 1800 万美元，教 AI 智能体当好同事",
+        "ja": "Concept、AI エージェントに良き同僚になる方法を教えるため 1800 万ドルを調達",
         "en": "Concept raises $18M to teach AI agents how to be good coworkers"
       }
     },
@@ -259,13 +259,13 @@
       "category": "general",
       "published_at": "2026-12-09T05:08:46+09:00",
       "summaries": {
-        "zh": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-        "ja": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-        "en": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+        "zh": "喜欢把英伟达与当年安然丑闻作比较的人会发现，两家公司之间存在一个有趣的交集：英伟达取代了安然在标普 500 指数中的位置。",
+        "ja": "エヌビディアを往年のエンロン事件と比較したがる人にとって、興味深い接点がある。エヌビディアは S&P 500 においてエンロンの座を継いだのだ。",
+        "en": "For those who compare Nvidia to the Enron scandal of yesteryear, there's an interesting intersection: Nvidia took Enron's place on the S&P 500."
       },
       "titles": {
-        "zh": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-        "ja": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+        "zh": "趣闻：英伟达取代安然成为标普 500 成分股",
+        "ja": "興味深い事実：エヌビディアが S&P 500 でエンロンの座を継いだ",
         "en": "Interesting fact: Nvidia took Enron’s place on the S&P 500"
       }
     },
@@ -278,13 +278,13 @@
       "category": "general",
       "published_at": "2026-12-09T05:06:21+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "SPECTER3 是一种面向科学文献检索与专利检索的嵌入模型。",
+        "ja": "SPECTER3 は、科学文献検索と特許検索向けの埋め込みモデルである。",
+        "en": "SPECTER3 provides embeddings for scientific search and patent retrieval."
       },
       "titles": {
-        "zh": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "ja": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "zh": "SPECTER3：面向科学检索与专利检索的嵌入模型",
+        "ja": "SPECTER3：科学検索と特許検索のための埋め込み",
         "en": "SPECTER3: Embeddings for scientific search and patent retrieval"
       }
     },
@@ -297,13 +297,13 @@
       "category": "industry",
       "published_at": "2026-12-09T04:53:50+09:00",
       "summaries": {
-        "zh": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-        "ja": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-        "en": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+        "zh": "亚马逊再次推出配送机器人，为得州客户提供配送服务，这是其在机器人与无人机领域更广泛布局的一部分。",
+        "ja": "Amazon は配送ロボットを再び投入し、テキサス州の顧客への配送を開始した。これはロボット工学とドローンへのより広範な取り組みの一環である。",
+        "en": "Amazon rolls out delivery robots again for deliveries to Texas customers, part of a broader push into robotics and drones."
       },
       "titles": {
-        "zh": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-        "ja": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "zh": "亚马逊重启配送机器人，向得州客户送货",
+        "ja": "Amazon、配送ロボットを再投入——テキサス州の顧客向けに",
         "en": "Amazon rolls out delivery robots again for deliveries to Texas customers"
       }
     },
@@ -316,13 +316,13 @@
       "category": "model",
       "published_at": "2026-12-09T04:45:07+09:00",
       "summaries": {
-        "zh": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-        "ja": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-        "en": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+        "zh": "Anthropic 引入防护措施，阻止用户利用 Claude 研究破解广泛使用的加密算法的方法。",
+        "ja": "Anthropic は、広く使われている暗号化アルゴリズムを破る方法を Claude のユーザーが研究できないよう、ガードレールを導入した。",
+        "en": "Anthropic introduces guardrails designed to stop Claude users from researching ways to break widely used encryption algorithms."
       },
       "titles": {
-        "zh": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-        "ja": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "zh": "Anthropic 禁止用 Claude 研究破解常用加密的方法",
+        "ja": "Anthropic、広く使われる暗号の脆弱性研究への Claude 利用を禁止",
         "en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
       }
     },
@@ -335,13 +335,13 @@
       "category": "model",
       "published_at": "2026-12-09T04:22:29+09:00",
       "summaries": {
-        "zh": "NYT wants all Grok models trained on its articles destroyed.",
-        "ja": "NYT wants all Grok models trained on its articles destroyed.",
-        "en": "NYT wants all Grok models trained on its articles destroyed."
+        "zh": "《纽约时报》起诉 SpaceX，要求阻止 Grok 实时抓取其新闻，并要求销毁所有用其文章训练的 Grok 模型。",
+        "ja": "ニューヨーク・タイムズは、Grok によるニュースのリアルタイムでの窃取を止めるため SpaceX を提訴し、自社の記事で訓練されたすべての Grok モデルの破棄を求めている。",
+        "en": "The New York Times sues SpaceX to stop Grok from stealing its news in real time, and wants all Grok models trained on its articles destroyed."
       },
       "titles": {
-        "zh": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-        "ja": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+        "zh": "《纽约时报》起诉 SpaceX，阻止 Grok 实时窃取新闻",
+        "ja": "ニューヨーク・タイムズ、Grok によるニュースのリアルタイム窃取を止めるため SpaceX を提訴",
         "en": "New York Times sues SpaceX to stop Grok from stealing news in real time"
       }
     },
@@ -354,13 +354,13 @@
       "category": "industry",
       "published_at": "2026-12-09T03:00:00+09:00",
       "summaries": {
-        "zh": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-        "ja": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-        "en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+        "zh": "OpenAI 介绍其如何利用 Codex 协调漏洞响应、评估跨软件产品的风险，并在补丁发布前测试防御措施，以扩大对严重漏洞的协同响应规模。",
+        "ja": "OpenAI は、Codex を用いて脆弱性対応を調整し、ソフトウェア製品横断のリスクを評価し、パッチ提供前に防御をテストすることで、重大な脆弱性への協調対応を拡大する方法を紹介する。",
+        "en": "OpenAI explains how it uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available, scaling a coordinated response to critical vulnerabilities."
       },
       "titles": {
-        "zh": "Scaling a coordinated response to critical vulnerabilities",
-        "ja": "Scaling a coordinated response to critical vulnerabilities",
+        "zh": "OpenAI：扩大对严重漏洞的协同响应规模",
+        "ja": "OpenAI、重大脆弱性への協調対応を拡大",
         "en": "Scaling a coordinated response to critical vulnerabilities"
       }
     },
@@ -373,13 +373,13 @@
       "category": "general",
       "published_at": "2026-12-09T02:53:05+09:00",
       "summaries": {
-        "zh": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-        "ja": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-        "en": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+        "zh": "AI 数据中心大量占用汽车制造商所需的芯片，存储芯片短缺波及汽车行业，购车者将面临车价小幅上涨。",
+        "ja": "AI データセンターが自動車メーカーに必要なチップを大量に消費し、メモリチップ不足が自動車業界にも及んでいる。車の購入者は価格上昇に備える必要がある。",
+        "en": "Car prices are set to tick up as AI data centers gobble up the chips automakers need, with the memory chip shortage reaching car buyers."
       },
       "titles": {
-        "zh": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-        "ja": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+        "zh": "AI 数据中心抢走汽车芯片，车价将小幅上涨",
+        "ja": "AI データセンターが自動車用チップを奪い、車価格が上昇へ",
         "en": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
       }
     },
@@ -411,13 +411,13 @@
       "category": "general",
       "published_at": "2026-12-08T23:20:38+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Nano Banana 3 为图像创作带来更精准的控制。",
+        "ja": "Nano Banana 3 が画像に精密なクリエイティブコントロールをもたらす。",
+        "en": "Nano Banana 3 brings precise creative control to your images."
       },
       "titles": {
-        "zh": "Nano Banana 3 brings precise creative control to your images",
-        "ja": "Nano Banana 3 brings precise creative control to your images",
+        "zh": "Nano Banana 3 为图像创作带来精准控制",
+        "ja": "Nano Banana 3 が画像に精密なクリエイティブコントロールをもたらす",
         "en": "Nano Banana 3 brings precise creative control to your images"
       }
     },
@@ -430,13 +430,13 @@
       "category": "model",
       "published_at": "2026-12-08T17:00:00+09:00",
       "summaries": {
-        "zh": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-        "ja": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-        "en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+        "zh": "Perplexity 用户借助 GPT-6 Astra 与 GPT-6 Sol 完成复杂任务，其工程师则用 Codex 与 Daybreak 开发软件，共同构建并保障 AI 搜索。",
+        "ja": "Perplexity のユーザーは GPT-6 Astra と GPT-6 Sol を使って複雑なタスクをこなし、エンジニアは Codex と Daybreak でソフトウェアを構築し、AI 検索を構築・保護している。",
+        "en": "Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak, building and securing AI search."
       },
       "titles": {
-        "zh": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "ja": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "zh": "Perplexity 用 Codex 与 Daybreak 构建并保障 AI 搜索",
+        "ja": "Perplexity、Codex と Daybreak で AI 検索を構築・保護",
         "en": "Perplexity builds and secures AI search with Codex and Daybreak"
       }
     },
@@ -449,13 +449,13 @@
       "category": "model",
       "published_at": "2026-12-08T14:00:00+09:00",
       "summaries": {
-        "zh": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-        "ja": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-        "en": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+        "zh": "Millennium 扩大了对 ChatGPT 与 Codex 的使用，双方达成多年协议，OpenAI 工程师将继续与这家投资公司的团队合作。",
+        "ja": "Millennium は、複数年契約のもとで ChatGPT と Codex へのアクセスを拡大する。OpenAI のエンジニアは引き続き同投資会社のチームと連携する。",
+        "en": "Millennium expands access to ChatGPT and Codex under a multiyear agreement, with OpenAI engineers continuing to work with the investment firm's teams."
       },
       "titles": {
-        "zh": "Millennium expands access to OpenAI models and expertise",
-        "ja": "Millennium expands access to OpenAI models and expertise",
+        "zh": "Millennium 扩大对 OpenAI 模型与专业支持的使用",
+        "ja": "Millennium、OpenAI モデルと専門知識へのアクセスを拡大",
         "en": "Millennium expands access to OpenAI models and expertise"
       }
     }
