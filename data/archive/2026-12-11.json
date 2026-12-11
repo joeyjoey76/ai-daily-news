@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T19:49:15.472356+09:00",
+  "count": 24,
+  "items": [
+    {
+      "source": "arXiv cs.AI",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "link": "https://arxiv.org/abs/2612.15631",
+      "summary": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "open_source",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal",
+        "ja": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal",
+        "en": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal"
+      },
+      "titles": {
+        "zh": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "ja": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "en": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+      "link": "https://arxiv.org/abs/2612.16090",
+      "summary": "arXiv:2612.16090v1 Announce Type: new \nAbstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.16090v1 Announce Type: new \nAbstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second",
+        "ja": "arXiv:2612.16090v1 Announce Type: new \nAbstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second",
+        "en": "arXiv:2612.16090v1 Announce Type: new \nAbstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second"
+      },
+      "titles": {
+        "zh": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+        "ja": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+        "en": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+      "link": "https://arxiv.org/abs/2612.16149",
+      "summary": "arXiv:2612.16149v1 Announce Type: new \nAbstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search retu",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "capital",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.16149v1 Announce Type: new \nAbstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search retu",
+        "ja": "arXiv:2612.16149v1 Announce Type: new \nAbstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search retu",
+        "en": "arXiv:2612.16149v1 Announce Type: new \nAbstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search retu"
+      },
+      "titles": {
+        "zh": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+        "ja": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+        "en": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns",
+      "link": "https://arxiv.org/abs/2612.16910",
+      "summary": "arXiv:2612.16910v1 Announce Type: new \nAbstract: Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $\\e",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.16910v1 Announce Type: new \nAbstract: Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $\\e",
+        "ja": "arXiv:2612.16910v1 Announce Type: new \nAbstract: Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $\\e",
+        "en": "arXiv:2612.16910v1 Announce Type: new \nAbstract: Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $\\e"
+      },
+      "titles": {
+        "zh": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns",
+        "ja": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns",
+        "en": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
+      "link": "https://arxiv.org/abs/2612.17023",
+      "summary": "arXiv:2612.17023v1 Announce Type: new \nAbstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release f",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.17023v1 Announce Type: new \nAbstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release f",
+        "ja": "arXiv:2612.17023v1 Announce Type: new \nAbstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release f",
+        "en": "arXiv:2612.17023v1 Announce Type: new \nAbstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release f"
+      },
+      "titles": {
+        "zh": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
+        "ja": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
+        "en": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries"
+      }
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+      "link": "https://arxiv.org/abs/2612.16437",
+      "summary": "arXiv:2612.16437v1 Announce Type: new \nAbstract: Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasingly severe degeneration in open-",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.16437v1 Announce Type: new \nAbstract: Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasingly severe degeneration in open-",
+        "ja": "arXiv:2612.16437v1 Announce Type: new \nAbstract: Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasingly severe degeneration in open-",
+        "en": "arXiv:2612.16437v1 Announce Type: new \nAbstract: Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasingly severe degeneration in open-"
+      },
+      "titles": {
+        "zh": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+        "ja": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+        "en": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models"
+      }
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models",
+      "link": "https://arxiv.org/abs/2612.15884",
+      "summary": "arXiv:2612.15884v1 Announce Type: cross \nAbstract: Experts often predict an outcome from a record by judging whether its details make sense together, such as whether a name, email address and postal address plausibly belong to one person. Such judgments are hard to encode as features for a conventio",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.15884v1 Announce Type: cross \nAbstract: Experts often predict an outcome from a record by judging whether its details make sense together, such as whether a name, email address and postal address plausibly belong to one person. Such judgments are hard to encode as features for a conventio",
+        "ja": "arXiv:2612.15884v1 Announce Type: cross \nAbstract: Experts often predict an outcome from a record by judging whether its details make sense together, such as whether a name, email address and postal address plausibly belong to one person. Such judgments are hard to encode as features for a conventio",
+        "en": "arXiv:2612.15884v1 Announce Type: cross \nAbstract: Experts often predict an outcome from a record by judging whether its details make sense together, such as whether a name, email address and postal address plausibly belong to one person. Such judgments are hard to encode as features for a conventio"
+      },
+      "titles": {
+        "zh": "Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models",
+        "ja": "Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models",
+        "en": "Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models"
+      }
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+      "link": "https://arxiv.org/abs/2612.16213",
+      "summary": "arXiv:2612.16213v1 Announce Type: cross \nAbstract: Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs importa",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "capital",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.16213v1 Announce Type: cross \nAbstract: Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs importa",
+        "ja": "arXiv:2612.16213v1 Announce Type: cross \nAbstract: Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs importa",
+        "en": "arXiv:2612.16213v1 Announce Type: cross \nAbstract: Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs importa"
+      },
+      "titles": {
+        "zh": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+        "ja": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+        "en": "Early Hallucination Detection in Small Language Models via Confidence Trajectories"
+      }
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
+      "link": "https://arxiv.org/abs/2612.00074",
+      "summary": "arXiv:2612.00074v3 Announce Type: replace-cross \nAbstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflo",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.00074v3 Announce Type: replace-cross \nAbstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflo",
+        "ja": "arXiv:2612.00074v3 Announce Type: replace-cross \nAbstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflo",
+        "en": "arXiv:2612.00074v3 Announce Type: replace-cross \nAbstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflo"
+      },
+      "titles": {
+        "zh": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
+        "ja": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
+        "en": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "date": "Wed, 09 Dec 2026 22:19:32 +0000",
+      "category": "capital",
+      "published_at": "2026-12-10T07:19:32+09:00",
+      "summaries": {
+        "zh": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "ja": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "en": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+      },
+      "titles": {
+        "zh": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "ja": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
+      }
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "link": "https://arxiv.org/abs/2612.15506",
+      "summary": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag",
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag",
+        "ja": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag",
+        "en": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag"
+      },
+      "titles": {
+        "zh": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+        "ja": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+        "en": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "date": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "category": "model",
+      "published_at": "2026-12-11T04:48:22+09:00",
+      "summaries": {
+        "zh": "Panos Panay hints at smart glasses and various form factors.",
+        "ja": "Panos Panay hints at smart glasses and various form factors.",
+        "en": "Panos Panay hints at smart glasses and various form factors."
+      },
+      "titles": {
+        "zh": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "ja": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "date": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "category": "model",
+      "published_at": "2026-12-10T07:26:39+09:00",
+      "summaries": {
+        "zh": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "ja": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "en": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+      },
+      "titles": {
+        "zh": "Former product chief at X launches trust infrastructure startup called Foil",
+        "ja": "Former product chief at X launches trust infrastructure startup called Foil",
+        "en": "Former product chief at X launches trust infrastructure startup called Foil"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "date": "Wed, 09 Dec 2026 21:48:56 +0000",
+      "category": "general",
+      "published_at": "2026-12-10T06:48:56+09:00",
+      "summaries": {
+        "zh": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "ja": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "en": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+      },
+      "titles": {
+        "zh": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "ja": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "en": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "date": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "category": "model",
+      "published_at": "2026-12-10T06:17:22+09:00",
+      "summaries": {
+        "zh": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "ja": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "en": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+      },
+      "titles": {
+        "zh": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "ja": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "en": "World Mechanics launches with $30 million to peer inside the AI that powers robots"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "date": "Wed, 09 Dec 2026 20:53:13 +0000",
+      "category": "policy",
+      "published_at": "2026-12-10T05:53:13+09:00",
+      "summaries": {
+        "zh": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "ja": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "en": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+      },
+      "titles": {
+        "zh": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "ja": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "date": "Wed, 09 Dec 2026 17:50:19 +0000",
+      "category": "model",
+      "published_at": "2026-12-10T02:50:19+09:00",
+      "summaries": {
+        "zh": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+        "ja": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+        "en": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+      },
+      "titles": {
+        "zh": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "ja": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "en": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "date": "Wed, 09 Dec 2026 21:15:28 +0000",
+      "category": "us_china",
+      "published_at": "2026-12-10T06:15:28+09:00",
+      "summaries": {
+        "zh": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "ja": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "en": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+      },
+      "titles": {
+        "zh": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "ja": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "date": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "category": "industry",
+      "published_at": "2026-12-11T16:41:20+09:00",
+      "summaries": {
+        "zh": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "ja": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "en": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+      },
+      "titles": {
+        "zh": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "ja": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "date": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "category": "capital",
+      "published_at": "2026-12-11T09:55:42+09:00",
+      "summaries": {
+        "zh": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "ja": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "en": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+      },
+      "titles": {
+        "zh": "Nvidia’s stock gives back its Huang bump entirely",
+        "ja": "Nvidia’s stock gives back its Huang bump entirely",
+        "en": "Nvidia’s stock gives back its Huang bump entirely"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "summary": "",
+      "date": "Thu, 10 Dec 2026 19:15:09 GMT",
+      "category": "model",
+      "published_at": "2026-12-11T04:15:09+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "The Open Data Behind Nemotron Models",
+        "ja": "The Open Data Behind Nemotron Models",
+        "en": "The Open Data Behind Nemotron Models"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "date": "Thu, 10 Dec 2026 17:25:57 +0000",
+      "category": "model",
+      "published_at": "2026-12-11T02:25:57+09:00",
+      "summaries": {
+        "zh": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+        "ja": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+        "en": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+      },
+      "titles": {
+        "zh": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "ja": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "en": "Gemini Notebook upgrade promises 93% fewer hallucinations"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "summary": "",
+      "date": "Thu, 10 Dec 2026 15:05:52 GMT",
+      "category": "general",
+      "published_at": "2026-12-11T00:05:52+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Training the next Olmo with Google Cloud TPUs",
+        "ja": "Training the next Olmo with Google Cloud TPUs",
+        "en": "Training the next Olmo with Google Cloud TPUs"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "summaries": {
+        "zh": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "ja": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+      },
+      "titles": {
+        "zh": "Investing in San Francisco",
+        "ja": "Investing in San Francisco",
+        "en": "Investing in San Francisco"
+      }
+    }
+  ]
+}
