@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T19:54:35.187066+09:00",
+  "count": 19,
+  "items": [
+    {
+      "source": "Ars Technica AI",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "date": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "category": "model",
+      "published_at": "2026-12-11T04:48:22+09:00",
+      "summaries": {
+        "zh": "Panos Panay hints at smart glasses and various form factors.",
+        "ja": "Panos Panay hints at smart glasses and various form factors.",
+        "en": "Panos Panay hints at smart glasses and various form factors."
+      },
+      "titles": {
+        "zh": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "ja": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "date": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "category": "model",
+      "published_at": "2026-12-12T09:11:21+09:00",
+      "summaries": {
+        "zh": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+        "ja": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+        "en": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+      },
+      "titles": {
+        "zh": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "ja": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "en": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "date": "Fri, 11 Dec 2026 20:57:05 +0000",
+      "category": "policy",
+      "published_at": "2026-12-12T05:57:05+09:00",
+      "summaries": {
+        "zh": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "ja": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "en": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+      },
+      "titles": {
+        "zh": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "ja": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-12T04:00:00+09:00",
+      "summaries": {
+        "zh": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "ja": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+      },
+      "titles": {
+        "zh": "Introducing GPT‑6.3 Astra",
+        "ja": "Introducing GPT‑6.3 Astra",
+        "en": "Introducing GPT‑6.3 Astra"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "date": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "category": "capital",
+      "published_at": "2026-12-12T01:10:27+09:00",
+      "summaries": {
+        "zh": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+        "ja": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+        "en": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+      },
+      "titles": {
+        "zh": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "ja": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "en": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "date": "Fri, 11 Dec 2026 16:05:06 +0000",
+      "category": "general",
+      "published_at": "2026-12-12T01:05:06+09:00",
+      "summaries": {
+        "zh": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "ja": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "en": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+      },
+      "titles": {
+        "zh": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "ja": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "en": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "date": "Fri, 11 Dec 2026 15:59:27 +0000",
+      "category": "policy",
+      "published_at": "2026-12-12T00:59:27+09:00",
+      "summaries": {
+        "zh": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+        "ja": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+        "en": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+      },
+      "titles": {
+        "zh": "Jensen Huang had another bad day in Congress",
+        "ja": "Jensen Huang had another bad day in Congress",
+        "en": "Jensen Huang had another bad day in Congress"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "summaries": {
+        "zh": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "ja": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+      },
+      "titles": {
+        "zh": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "ja": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "summaries": {
+        "zh": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "ja": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+      },
+      "titles": {
+        "zh": "Investing in San Francisco",
+        "ja": "Investing in San Francisco",
+        "en": "Investing in San Francisco"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "category": "capital",
+      "published_at": "2026-12-10T23:00:00+09:00",
+      "summaries": {
+        "zh": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "ja": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "en": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+      },
+      "titles": {
+        "zh": "Honoring human rights defenders",
+        "ja": "Honoring human rights defenders",
+        "en": "Honoring human rights defenders"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-10T21:00:00+09:00",
+      "summaries": {
+        "zh": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "ja": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "en": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+      },
+      "titles": {
+        "zh": "Additional privacy information for Australian users",
+        "ja": "Additional privacy information for Australian users",
+        "en": "Additional privacy information for Australian users"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "ja": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "category": "open_source",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "ja": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "summary": "",
+      "date": "Thu, 10 Dec 2026 19:15:09 GMT",
+      "category": "model",
+      "published_at": "2026-12-11T04:15:09+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "The Open Data Behind Nemotron Models",
+        "ja": "The Open Data Behind Nemotron Models",
+        "en": "The Open Data Behind Nemotron Models"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "summary": "",
+      "date": "Thu, 10 Dec 2026 15:05:52 GMT",
+      "category": "general",
+      "published_at": "2026-12-11T00:05:52+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Training the next Olmo with Google Cloud TPUs",
+        "ja": "Training the next Olmo with Google Cloud TPUs",
+        "en": "Training the next Olmo with Google Cloud TPUs"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "date": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "category": "industry",
+      "published_at": "2026-12-11T16:41:20+09:00",
+      "summaries": {
+        "zh": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "ja": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "en": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+      },
+      "titles": {
+        "zh": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "ja": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "date": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "category": "capital",
+      "published_at": "2026-12-11T09:55:42+09:00",
+      "summaries": {
+        "zh": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "ja": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "en": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+      },
+      "titles": {
+        "zh": "Nvidia’s stock gives back its Huang bump entirely",
+        "ja": "Nvidia’s stock gives back its Huang bump entirely",
+        "en": "Nvidia’s stock gives back its Huang bump entirely"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "date": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "category": "policy",
+      "published_at": "2026-12-11T06:20:03+09:00",
+      "summaries": {
+        "zh": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "ja": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "en": "The embattled Nvidia CEO testified in Congress for the third time this month."
+      },
+      "titles": {
+        "zh": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "ja": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "date": "Thu, 10 Dec 2026 17:25:57 +0000",
+      "category": "model",
+      "published_at": "2026-12-11T02:25:57+09:00",
+      "summaries": {
+        "zh": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+        "ja": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+        "en": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+      },
+      "titles": {
+        "zh": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "ja": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "en": "Gemini Notebook upgrade promises 93% fewer hallucinations"
+      }
+    }
+  ]
+}
