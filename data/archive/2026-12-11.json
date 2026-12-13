@@ -12,13 +12,13 @@
       "category": "open_source",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal",
-        "ja": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal",
-        "en": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal"
+        "zh": "论文指出，语言、图像/视频与音频分别以字符、像素和波形表示，只有语言在词和短语层面具有明确语义。该工作以纯代码表示探索统一的视觉、语言与音频生成。",
+        "ja": "言語は文字、画像・動画はピクセル、音声は波形で表され、単語やフレーズのレベルで明確な意味を持つのは言語だけだと論文は指摘する。本研究は純粋なコード表現で視覚・言語・音声生成の統合を探る。",
+        "en": "The paper notes that language, images/video, and audio are represented as characters, pixels, and waveforms, with only language carrying explicit semantics at the word and phrase level. It explores unified vision-language-audio generation through pure code representation."
       },
       "titles": {
-        "zh": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-        "ja": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "zh": "Qwen-SVG：用纯代码表示统一视觉-语言-音频生成",
+        "ja": "Qwen-SVG：純粋なコード表現による視覚・言語・音声生成の統合",
         "en": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
       }
     },
@@ -31,13 +31,13 @@
       "category": "model",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.16090v1 Announce Type: new \nAbstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second",
-        "ja": "arXiv:2612.16090v1 Announce Type: new \nAbstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second",
-        "en": "arXiv:2612.16090v1 Announce Type: new \nAbstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second"
+        "zh": "语言智能体被期待通过复用记录的经验适应本地流程，而非重新训练。论文关注智能体出错时是缺乏合适经验还是未能运用经验，并研究后者。",
+        "ja": "言語エージェントは再訓練ではなく、記録された経験の再利用で地域の手順に適応することが期待される。論文は、エラー時に適切な経験がなかったのか活用できなかったのかを切り分け、後者を研究する。",
+        "en": "Language agents are expected to adapt to local procedures by reusing recorded experience rather than being retrained. The paper studies cases where an agent errs not for lack of the right experience, but because it failed to use it."
       },
       "titles": {
-        "zh": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
-        "ja": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+        "zh": "ExperienceReaderBench：诊断语言模型能否运用所给经验",
+        "ja": "ExperienceReaderBench：言語モデルが与えられた経験を活用できるかを診断",
         "en": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience"
       }
     },
@@ -50,13 +50,13 @@
       "category": "capital",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.16149v1 Announce Type: new \nAbstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search retu",
-        "ja": "arXiv:2612.16149v1 Announce Type: new \nAbstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search retu",
-        "en": "arXiv:2612.16149v1 Announce Type: new \nAbstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search retu"
+        "zh": "沉积学解释具有论证性：论文提出相组合记录了某种过程，并以野外、岩芯或实验证据支持，常与早期工作不一致。研究以受控实验评估图尔敏知识图谱框架处理这类问题。",
+        "ja": "堆積学的解釈は論証的であり、相の組み合わせが特定の過程を記録すると主張し、野外・コア・実験の証拠で裏付け、しばしば先行研究と対立する。本研究は統制実験でトゥールミン知識グラフの枠組みを評価する。",
+        "en": "Sedimentological interpretations are argumentative, asserting that a facies association records a process and supporting it with field, core, or experimental evidence, often disagreeing with earlier work. The study evaluates a Toulmin knowledge graph framework for such problems in controlled experiments."
       },
       "titles": {
-        "zh": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
-        "ja": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+        "zh": "用新颖的图尔敏知识图谱框架处理地质学病态问题：受控实验评估",
+        "ja": "地質学の不良設定問題に取り組む新しいトゥールミン知識グラフの枠組み：統制実験による評価",
         "en": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation"
       }
     },
@@ -69,13 +69,13 @@
       "category": "model",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.16910v1 Announce Type: new \nAbstract: Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $\\e",
-        "ja": "arXiv:2612.16910v1 Announce Type: new \nAbstract: Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $\\e",
-        "en": "arXiv:2612.16910v1 Announce Type: new \nAbstract: Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $\\e"
+        "zh": "预训练造就EEG基础模型，却没有指标衡量它学到了什么，预文本损失和基准各有局限。论文提出从第一性原理度量预训练所学内容。",
+        "ja": "事前学習がEEG基盤モデルを作るが、それが何を学んだかを測る指標はなく、事前課題の損失やベンチマークには限界がある。論文は第一原理に基づく尺度を定義する。",
+        "en": "Pretraining makes an EEG foundation model, yet nothing measures what it learns, and pretext losses and benchmarks each have limits. The paper defines a first-principles measure of what pretraining learns."
       },
       "titles": {
-        "zh": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns",
-        "ja": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns",
+        "zh": "EEG基础模型里有多少EEG？预训练所学内容的第一性原理度量",
+        "ja": "EEG基盤モデルにはどれだけEEGが含まれるか？事前学習が学ぶものへの第一原理的尺度",
         "en": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns"
       }
     },
@@ -88,13 +88,13 @@
       "category": "model",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.17023v1 Announce Type: new \nAbstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release f",
-        "ja": "arXiv:2612.17023v1 Announce Type: new \nAbstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release f",
-        "en": "arXiv:2612.17023v1 Announce Type: new \nAbstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release f"
+        "zh": "游戏智能体基准日益关注模型能否从自身游玩中学习，这要求每个数字可追溯到对局、版本和角色。论文发布开放数据RSIGames-PlayBench。",
+        "ja": "ゲームプレイエージェントのベンチマークでは、モデルが自らのプレイから学べるかが問われ、各数値をエピソード、バージョン、役割まで追跡できる必要がある。論文はオープンデータRSIGames-PlayBenchを提示する。",
+        "en": "Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play, requiring every number to be traceable to an episode, version, and role. The paper presents RSIGames-PlayBench, an open data release."
       },
       "titles": {
-        "zh": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
-        "ja": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
+        "zh": "RSIGames-PlayBench：版本化实时游戏评估数据、分数重算与证据边界",
+        "ja": "RSIGames-PlayBench：バージョン管理されたリアルタイムゲーム評価データ、スコア再計算と証拠の境界",
         "en": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries"
       }
     },
@@ -107,13 +107,13 @@
       "category": "model",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.16437v1 Announce Type: new \nAbstract: Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasingly severe degeneration in open-",
-        "ja": "arXiv:2612.16437v1 Announce Type: new \nAbstract: Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasingly severe degeneration in open-",
-        "en": "arXiv:2612.16437v1 Announce Type: new \nAbstract: Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasingly severe degeneration in open-"
+        "zh": "扩散语言模型通过迭代去噪掩码序列生成文本，并提交置信度超阈值的词元。论文发现置信度解码下模型退化加剧，并提出抑制-释放解码。",
+        "ja": "拡散言語モデルはマスクされた系列を反復的にノイズ除去し、信頼度が閾値を超えたトークンを確定してテキストを生成する。信頼度ベースのデコーディングでは劣化が進むことを示し、抑制・解放デコーディングを提案する。",
+        "en": "Diffusion language models generate text by iteratively denoising a masked sequence and committing tokens above a confidence threshold. The paper finds increasingly severe degeneration under confidence-based decoding and proposes suppress-release decoding."
       },
       "titles": {
-        "zh": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
-        "ja": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+        "zh": "迷失于画布：针对扩散语言模型长度致退化的抑制-释放解码",
+        "ja": "キャンバスで迷う：拡散言語モデルの長さ起因の劣化に対する抑制・解放デコーディング",
         "en": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models"
       }
     },
@@ -126,13 +126,13 @@
       "category": "model",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.15884v1 Announce Type: cross \nAbstract: Experts often predict an outcome from a record by judging whether its details make sense together, such as whether a name, email address and postal address plausibly belong to one person. Such judgments are hard to encode as features for a conventio",
-        "ja": "arXiv:2612.15884v1 Announce Type: cross \nAbstract: Experts often predict an outcome from a record by judging whether its details make sense together, such as whether a name, email address and postal address plausibly belong to one person. Such judgments are hard to encode as features for a conventio",
-        "en": "arXiv:2612.15884v1 Announce Type: cross \nAbstract: Experts often predict an outcome from a record by judging whether its details make sense together, such as whether a name, email address and postal address plausibly belong to one person. Such judgments are hard to encode as features for a conventio"
+        "zh": "专家常通过判断记录细节是否相互契合来预测结果，例如姓名、邮箱和地址是否可能属于同一人。这类判断难以编码为常规模型特征，论文将其分解为问题进行评分。",
+        "ja": "専門家は、名前・メール・住所が同一人物のものらしいかなど、記録の詳細が整合するかで結果を予測することが多い。こうした判断は従来モデルの特徴量にしにくく、論文は質問に分解してスコアリングする。",
+        "en": "Experts often predict outcomes by judging whether details in a record fit together, such as whether a name, email, and postal address plausibly belong to one person. The paper decomposes such judgments, which are hard to encode as conventional features, into questions for scoring."
       },
       "titles": {
-        "zh": "Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models",
-        "ja": "Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models",
+        "zh": "问题瓶颈评分：将专家判断分解为决策模型的问题",
+        "ja": "質問ボトルネック・スコアリング：専門家の判断を意思決定モデルの質問に分解",
         "en": "Question-Bottleneck Scoring: Decomposing Expert Judgment into Questions for Decision Models"
       }
     },
@@ -145,13 +145,13 @@
       "category": "capital",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.16213v1 Announce Type: cross \nAbstract: Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs importa",
-        "ja": "arXiv:2612.16213v1 Announce Type: cross \nAbstract: Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs importa",
-        "en": "arXiv:2612.16213v1 Announce Type: cross \nAbstract: Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs importa"
+        "zh": "70亿参数以下的小型语言模型适合低延迟、成本敏感应用，但幻觉倾向是其缺点。论文研究利用置信度轨迹早期检测幻觉。",
+        "ja": "70億パラメータ未満の小規模言語モデルは低遅延・低コスト用途に適するが、幻覚傾向が欠点となる。論文は信頼度の軌跡を用いた幻覚の早期検出を扱う。",
+        "en": "Small language models under 7 billion parameters suit low-latency, cost-sensitive uses, but their tendency to hallucinate is a drawback. The paper studies early hallucination detection via confidence trajectories."
       },
       "titles": {
-        "zh": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
-        "ja": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+        "zh": "通过置信度轨迹早期检测小型语言模型的幻觉",
+        "ja": "信頼度の軌跡による小規模言語モデルの幻覚の早期検出",
         "en": "Early Hallucination Detection in Small Language Models via Confidence Trajectories"
       }
     },
@@ -164,13 +164,13 @@
       "category": "model",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.00074v3 Announce Type: replace-cross \nAbstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflo",
-        "ja": "arXiv:2612.00074v3 Announce Type: replace-cross \nAbstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflo",
-        "en": "arXiv:2612.00074v3 Announce Type: replace-cross \nAbstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflo"
+        "zh": "工程、法务和财务团队日益把内部代码日志、合同和客户记录发送给外部云LLM与工具智能体。Polaris-Mist旨在不扰乱日常工作流地防止数据泄漏。",
+        "ja": "エンジニアリング、法務、財務チームは内部のコードログ、契約、顧客記録を外部クラウドLLMやツール利用エージェントへ送ることが増えている。Polaris-Mistは日常業務を妨げずにデータ漏洩を防ぐことを目指す。",
+        "en": "Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud LLMs and tool-using agents. Polaris-Mist aims to prevent data leakage without disrupting routine workflows."
       },
       "titles": {
-        "zh": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
-        "ja": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
+        "zh": "Polaris-Mist：面向企业云LLM与智能体工作流的快速可逆隐私网关",
+        "ja": "Polaris-Mist：企業クラウドLLMとエージェントワークフロー向け高速可逆プライバシーゲートウェイ",
         "en": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows"
       }
     },
@@ -183,13 +183,13 @@
       "category": "capital",
       "published_at": "2026-12-10T07:19:32+09:00",
       "summaries": {
-        "zh": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-        "ja": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-        "en": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+        "zh": "由29岁Vignesh Rajendran领导的Valkai周三宣布B轮融资，这家成立近两年的公司估值达15亿美元。",
+        "ja": "29歳のVignesh Rajendranが率いるValkaiは水曜日にシリーズBを発表し、創業約2年の同社の評価額は15億ドルとなった。",
+        "en": "Valkai, run by 29-year-old Vignesh Rajendran, announced a Series B round on Wednesday valuing the nearly two-year-old company at $1.5 billion."
       },
       "titles": {
-        "zh": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-        "ja": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "zh": "AI药物发现初创Valkai获Sequoia、Index、a16z投资，估值达15亿美元",
+        "ja": "AI創薬スタートアップValkai、Sequoia・Index・a16zの出資で評価額15億ドルに",
         "en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
       }
     },
@@ -202,13 +202,13 @@
       "category": "model",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag",
-        "ja": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag",
-        "en": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag"
+        "zh": "已发布基准在单一语域的干净输入上评估LLM，如纯达里贾语、现代标准阿拉伯语或拉丁字母Arabizi。论文关注真实摩洛哥信息中的语码转换。",
+        "ja": "公開ベンチマークはダリジャのみ、現代標準アラビア語のみ、ラテン文字Arabiziのみといった単一レジスターの入力でLLMを評価する。論文は実際のモロッコのメッセージにおけるコードスイッチに注目する。",
+        "en": "Published benchmarks evaluate LLMs on clean, single-register Moroccan Arabic input, wholly in Darija, Modern Standard Arabic, or Latin-script Arabizi. The paper focuses on code-switched real Moroccan messages."
       },
       "titles": {
-        "zh": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
-        "ja": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+        "zh": "答案正确、语域错误：评估前沿LLM处理语码转换的摩洛哥达里贾语",
+        "ja": "正解でもレジスターが違う：コードスイッチしたモロッコ・ダリジャにおけるフロンティアLLMの評価",
         "en": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija"
       }
     },
@@ -221,13 +221,13 @@
       "category": "model",
       "published_at": "2026-12-11T04:48:22+09:00",
       "summaries": {
-        "zh": "Panos Panay hints at smart glasses and various form factors.",
-        "ja": "Panos Panay hints at smart glasses and various form factors.",
-        "en": "Panos Panay hints at smart glasses and various form factors."
+        "zh": "Panos Panay暗示智能眼镜和多种形态的移动AI设备将于2027年推出。",
+        "ja": "Panos Panay氏は、2027年発売予定のモバイルAIガジェットとしてスマートグラスやさまざまな形状のデバイスを示唆した。",
+        "en": "Panos Panay hints at smart glasses and various form factors for Amazon's mobile AI gadgets planned for 2027."
       },
       "titles": {
-        "zh": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-        "ja": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "zh": "Amazon将于2027年推出移动AI设备，Panay称客户“想要它”",
+        "ja": "Amazon、2027年にモバイルAIガジェット発売へ。Panay氏「顧客が求めている」",
         "en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
       }
     },
@@ -240,13 +240,13 @@
       "category": "model",
       "published_at": "2026-12-10T07:26:39+09:00",
       "summaries": {
-        "zh": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-        "ja": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-        "en": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+        "zh": "这家新初创公司希望帮助企业区分好机器人与坏机器人，此时智能体正日益融入数字生活流程。",
+        "ja": "新スタートアップは、エージェントがデジタル生活の流れに組み込まれる中、企業が良いボットと悪いボットを見分けられるよう支援を目指す。",
+        "en": "The new startup seeks to help companies tell good bots from bad bots as agents become increasingly integrated into digital life."
       },
       "titles": {
-        "zh": "Former product chief at X launches trust infrastructure startup called Foil",
-        "ja": "Former product chief at X launches trust infrastructure startup called Foil",
+        "zh": "X前产品负责人创办信任基础设施初创公司Foil",
+        "ja": "Xの元プロダクト責任者、信頼インフラのスタートアップFoilを設立",
         "en": "Former product chief at X launches trust infrastructure startup called Foil"
       }
     },
@@ -259,13 +259,13 @@
       "category": "general",
       "published_at": "2026-12-10T06:48:56+09:00",
       "summaries": {
-        "zh": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-        "ja": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-        "en": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+        "zh": "公司在周三收盘后提交的8-K通知中宣布，CEO黄仁勋的薪资将降至1美元，直至本财年结束。",
+        "ja": "同社は水曜日の取引終了後に提出した8-Kで、CEOジェンスン・フアン氏の給与を当会計年度末まで1ドルに引き下げると発表した。",
+        "en": "In an 8-K filed after Wednesday's close, Nvidia announced CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
       },
       "titles": {
-        "zh": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-        "ja": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "zh": "Nvidia将CEO黄仁勋的薪资降至1美元",
+        "ja": "Nvidia、CEOジェンスン・フアン氏の給与を1ドルに引き下げ",
         "en": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
       }
     },
@@ -278,13 +278,13 @@
       "category": "model",
       "published_at": "2026-12-10T06:17:22+09:00",
       "summaries": {
-        "zh": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-        "ja": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-        "en": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+        "zh": "这家新实验室表示将深入神经网络内部，理解生成式AI如何理解物理世界。",
+        "ja": "この新研究所はニューラルネットワークの深部に入り、生成AIが物理世界をどう理解するかを解明するとしている。",
+        "en": "The neolab, launching with $30 million, says it will go deep inside neural networks to understand how generative AI understands the physical world."
       },
       "titles": {
-        "zh": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-        "ja": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "zh": "World Mechanics以3000万美元启动，深入探查驱动机器人的AI",
+        "ja": "World Mechanics、3000万ドルで始動しロボットを動かすAIの内部を探る",
         "en": "World Mechanics launches with $30 million to peer inside the AI that powers robots"
       }
     },
@@ -297,13 +297,13 @@
       "category": "policy",
       "published_at": "2026-12-10T05:53:13+09:00",
       "summaries": {
-        "zh": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "ja": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "en": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+        "zh": "中期选举后数据中心不受选民欢迎，共和党议员可能面临更多选民压力，Hawley提出了共和党首个此类暂停法案。",
+        "ja": "中間選挙でデータセンターの不人気が示された後、共和党議員は有権者からより大きな圧力に直面する可能性があり、Hawley氏は共和党初のモラトリアム法案を提出した。",
+        "en": "Republican lawmakers may face more constituent pressure after the midterms proved how unpopular data centers are among voters; Senator Hawley introduced the first such moratorium bill from a Republican."
       },
       "titles": {
-        "zh": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-        "ja": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "zh": "参议员Hawley提出数据中心暂停建设法案，为共和党首个此类法案",
+        "ja": "Hawley上院議員、データセンター建設モラトリアム法案を提出。共和党から初",
         "en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
       }
     },
@@ -316,13 +316,13 @@
       "category": "model",
       "published_at": "2026-12-10T02:50:19+09:00",
       "summaries": {
-        "zh": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-        "ja": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-        "en": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+        "zh": "此次扩展将让更多人在熟悉的消息应用中接触Muse，无需为运行AI助手单独下载应用。",
+        "ja": "この展開により、AIアシスタント用に別アプリをダウンロードせず、慣れたメッセージングアプリでMuseに触れる人が増える。",
+        "en": "The expansion will put Muse in front of more people in a familiar messaging app, rather than requiring a separate download to run the AI assistant."
       },
       "titles": {
-        "zh": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-        "ja": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "zh": "Google推出AI智能体“minis”之际，Meta的Muse登陆Messenger",
+        "ja": "GoogleがAIエージェント「minis」を投入する中、MetaのMuseがMessengerに登場",
         "en": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
       }
     },
@@ -335,13 +335,13 @@
       "category": "us_china",
       "published_at": "2026-12-10T06:15:28+09:00",
       "summaries": {
-        "zh": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-        "ja": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-        "en": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+        "zh": "美国首批Nvidia芯片走私指控绕开了黄仁勋的失误，解封短信显示Alice Huang涉嫌参与其中。",
+        "ja": "Nvidiaチップ密輸に関する米国初の起訴はジェンスン・フアン氏の失策には触れておらず、開示されたテキストはAlice Huang氏の関与疑惑を示す。",
+        "en": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China, in the first US charges of Nvidia chip smugglers."
       },
       "titles": {
-        "zh": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-        "ja": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "zh": "解封短信显示Alice Huang涉嫌参与向中国走私Nvidia芯片",
+        "ja": "開示されたテキストが示す、Alice Huang氏のNvidiaチップ中国密輸への関与疑惑",
         "en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
       }
     },
@@ -354,13 +354,13 @@
       "category": "industry",
       "published_at": "2026-12-11T16:41:20+09:00",
       "summaries": {
-        "zh": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-        "ja": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-        "en": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+        "zh": "Instinct并非唯一被WhatsApp推离的AI智能体，Twin等初创公司也面临同样情况。",
+        "ja": "WhatsAppから押し出されているAIエージェントはInstinctだけではなく、Twinなどのスタートアップも同様だ。",
+        "en": "Instinct is rolling out its own app ahead of removal from WhatsApp; it is not the only AI agent being pushed off, as startups such as Twin are too."
       },
       "titles": {
-        "zh": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "ja": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "zh": "AI智能体Instinct在被WhatsApp移除前推出自有应用",
+        "ja": "AIエージェントInstinct、WhatsAppからの排除を前に自社アプリを投入",
         "en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
       }
     },
@@ -373,13 +373,13 @@
       "category": "capital",
       "published_at": "2026-12-11T09:55:42+09:00",
       "summaries": {
-        "zh": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-        "ja": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-        "en": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+        "zh": "黄仁勋11月23日受到英雄般欢迎，不到三周后，Nvidia股价已回吐当时几乎全部涨幅。",
+        "ja": "ジェンスン・フアン氏は11月23日に英雄のような歓迎を受けたが、3週間足らずでNvidia株はその上昇分をほぼすべて失った。",
+        "en": "Jensen Huang received a hero's welcome on Nov. 23; less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
       },
       "titles": {
-        "zh": "Nvidia’s stock gives back its Huang bump entirely",
-        "ja": "Nvidia’s stock gives back its Huang bump entirely",
+        "zh": "Nvidia股价完全回吐“黄仁勋涨幅”",
+        "ja": "Nvidia株、「フアン効果」による上昇分をすべて失う",
         "en": "Nvidia’s stock gives back its Huang bump entirely"
       }
     },
@@ -392,13 +392,13 @@
       "category": "model",
       "published_at": "2026-12-11T04:15:09+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "文章介绍Nemotron模型背后的开放数据。",
+        "ja": "Nemotronモデルの背後にあるオープンデータを紹介する記事。",
+        "en": "An article on the open data behind the Nemotron models."
       },
       "titles": {
-        "zh": "The Open Data Behind Nemotron Models",
-        "ja": "The Open Data Behind Nemotron Models",
+        "zh": "Nemotron模型背后的开放数据",
+        "ja": "Nemotronモデルの背後にあるオープンデータ",
         "en": "The Open Data Behind Nemotron Models"
       }
     },
@@ -411,13 +411,13 @@
       "category": "model",
       "published_at": "2026-12-11T02:25:57+09:00",
       "summaries": {
-        "zh": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-        "ja": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-        "en": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+        "zh": "Google的模型升级承诺在Gemini Notebook中提供更快、更好的答案，并将幻觉减少93%。",
+        "ja": "Googleのモデルアップグレードは、Gemini Notebookでより速く良い回答と幻覚93%削減をうたう。",
+        "en": "Google's model upgrade promises faster, better answers in Gemini Notebook with 93% fewer hallucinations."
       },
       "titles": {
-        "zh": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-        "ja": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "zh": "Gemini Notebook升级承诺幻觉减少93%",
+        "ja": "Gemini Notebookのアップグレード、幻覚93%削減をうたう",
         "en": "Gemini Notebook upgrade promises 93% fewer hallucinations"
       }
     },
@@ -430,13 +430,13 @@
       "category": "general",
       "published_at": "2026-12-11T00:05:52+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "文章介绍使用Google Cloud TPU训练下一代Olmo。",
+        "ja": "Google Cloud TPUを使って次世代Olmoを訓練することについての記事。",
+        "en": "An article on training the next Olmo with Google Cloud TPUs."
       },
       "titles": {
-        "zh": "Training the next Olmo with Google Cloud TPUs",
-        "ja": "Training the next Olmo with Google Cloud TPUs",
+        "zh": "用Google Cloud TPU训练下一代Olmo",
+        "ja": "Google Cloud TPUで次世代Olmoを訓練",
         "en": "Training the next Olmo with Google Cloud TPUs"
       }
     },
@@ -449,13 +449,13 @@
       "category": "general",
       "published_at": "2026-12-11T00:00:00+09:00",
       "summaries": {
-        "zh": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-        "ja": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-        "en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+        "zh": "OpenAI承诺向Housing Accelerator Fund提供最高1亿美元贷款，帮助旧金山停滞的住房项目开工。",
+        "ja": "OpenAIはHousing Accelerator Fundに最大1億ドルの融資を約束し、サンフランシスコで停滞する住宅プロジェクトの着工を支援する。",
+        "en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund to help stalled housing projects in San Francisco break ground."
       },
       "titles": {
-        "zh": "Investing in San Francisco",
-        "ja": "Investing in San Francisco",
+        "zh": "投资旧金山",
+        "ja": "サンフランシスコへの投資",
         "en": "Investing in San Francisco"
       }
     }
