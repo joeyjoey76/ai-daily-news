@@ -145,6 +145,51 @@ def score(item, when):
     return s + max(0.0, 24 - age_h) / 24  # 时效加分
 
 
+def source_group(source: str) -> str:
+    # arXiv 两个频道合并计数：2026-12-11 每频道各 5 条、合计 10/24，
+    # 按频道限额挡不住论文占比过高，改为 arXiv 合计最多 5 条。
+    return "arXiv" if source.startswith("arXiv") else source
+
+
+def select_top(collected, max_items, previous_links=frozenset()):
+    """按分数选条目：arXiv 合计上限 5、其他单一来源上限 8；
+    昨天已出现过的链接降到队尾，只在新条目不够时才补位（48 小时窗口
+    会让同一条新闻连续两天入选，2026-12-11 有 6 条与前一天重复）。"""
+    ordered = sorted(
+        collected,
+        key=lambda i: (i["link"] in previous_links, -i["_score"]),
+    )
+    caps = {"arXiv": 5}
+    counts, top = {}, []
+    for it in ordered:
+        group = source_group(it["source"])
+        if counts.get(group, 0) >= caps.get(group, 8):
+            continue
+        counts[group] = counts.get(group, 0) + 1
+        top.append(it)
+        if len(top) >= max_items:
+            break
+    return top
+
+
+def load_previous(latest_path, today: str):
+    """读旧 latest.json：返回 (三语保留表, 昨天链接集合)。
+    旧数据是今天的（同日重跑）时不降权，避免把今天已选条目洗掉。"""
+    previous, previous_links = {}, set()
+    if latest_path.exists():
+        try:
+            old_payload = json.loads(latest_path.read_text(encoding="utf-8"))
+            for old in old_payload.get("items", []):
+                if old.get("summaries") or old.get("titles"):
+                    previous[old.get("link", "")] = {
+                        "summaries": old.get("summaries"), "titles": old.get("titles")}
+                if old_payload.get("date") != today and old.get("link"):
+                    previous_links.add(old["link"])
+        except Exception:
+            pass
+    return previous, previous_links
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=24)
@@ -174,30 +219,10 @@ def main():
             item["_score"] = score(item, when)
             collected.append(item)
 
-    collected.sort(key=lambda i: i["_score"], reverse=True)
-    # 单一来源上限：避免 arXiv 每日批量论文淹没新闻源（2026-12-08 手动触发时 24 条里 23 条是 arXiv）
-    caps = {"arXiv cs.AI": 5, "arXiv cs.CL": 5}
-    counts, top = {}, []
-    for it in collected:
-        src = it["source"]
-        if counts.get(src, 0) >= caps.get(src, 8):
-            continue
-        counts[src] = counts.get(src, 0) + 1
-        top.append(it)
-        if len(top) >= args.max:
-            break
-
     # 三语摘要：默认用原文摘要兜底；若旧数据里同一链接已有人工/AI 生成的三语摘要则保留，不覆盖
-    previous = {}
-    latest_path = ROOT / "data" / "latest.json"
-    if latest_path.exists():
-        try:
-            for old in json.loads(latest_path.read_text(encoding="utf-8")).get("items", []):
-                if old.get("summaries") or old.get("titles"):
-                    previous[old.get("link", "")] = {
-                        "summaries": old.get("summaries"), "titles": old.get("titles")}
-        except Exception:
-            pass
+    previous, previous_links = load_previous(
+        ROOT / "data" / "latest.json", now.strftime("%Y-%m-%d"))
+    top = select_top(collected, args.max, previous_links)
     for i in top:
         i.pop("_score", None)
         prev = previous.get(i["link"]) or {}
