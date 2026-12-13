@@ -12,13 +12,13 @@
       "category": "capital",
       "published_at": "2026-12-10T07:19:32+09:00",
       "summaries": {
-        "zh": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-        "ja": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-        "en": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+        "zh": "由29岁 Vignesh Rajendran 经营的 Valkai 周三宣布完成 B 轮融资，这家成立近两年的公司估值达到15亿美元。",
+        "ja": "29歳のVignesh Rajendran氏が率いるValkaiは水曜日にシリーズB資金調達を発表し、設立から約2年の同社の評価額は15億ドルとなった。",
+        "en": "Valkai, led by 29-year-old Vignesh Rajendran, announced a Series B round on Wednesday valuing the nearly two-year-old company at $1.5 billion."
       },
       "titles": {
-        "zh": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-        "ja": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "zh": "AI 药物发现初创 Valkai 获 Sequoia、Index、a16z 投资，估值达 15 亿美元",
+        "ja": "AI創薬スタートアップValkai、Sequoia・Index・a16zの出資で評価額15億ドルに",
         "en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
       }
     },
@@ -31,13 +31,13 @@
       "category": "model",
       "published_at": "2026-12-10T07:26:39+09:00",
       "summaries": {
-        "zh": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-        "ja": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-        "en": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+        "zh": "这家新初创公司希望帮助企业区分善意与恶意机器人，此时智能体正日益融入数字生活的流程。",
+        "ja": "新スタートアップは、エージェントがデジタル生活の流れに組み込まれつつある中、企業が良いボットと悪いボットを見分けられるよう支援を目指す。",
+        "en": "The new startup aims to help companies distinguish good bots from bad bots as agents become increasingly integrated into digital life."
       },
       "titles": {
-        "zh": "Former product chief at X launches trust infrastructure startup called Foil",
-        "ja": "Former product chief at X launches trust infrastructure startup called Foil",
+        "zh": "X 前产品负责人创办信任基础设施初创公司 Foil",
+        "ja": "Xの元プロダクト責任者、信頼インフラのスタートアップFoilを立ち上げ",
         "en": "Former product chief at X launches trust infrastructure startup called Foil"
       }
     },
@@ -50,13 +50,13 @@
       "category": "general",
       "published_at": "2026-12-10T06:48:56+09:00",
       "summaries": {
-        "zh": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-        "ja": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-        "en": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+        "zh": "Nvidia 周三收盘后提交的 8-K 文件宣布，CEO 黄仁勋的薪资将在本财年结束前降至1美元。",
+        "ja": "Nvidiaは水曜日の取引終了後に提出した8-Kで、CEOジェンスン・フアンの給与を今会計年度末まで1ドルに引き下げると発表した。",
+        "en": "In an 8-K filed after Wednesday's close, Nvidia said CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
       },
       "titles": {
-        "zh": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-        "ja": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "zh": "Nvidia 将 CEO 黄仁勋薪资降至 1 美元",
+        "ja": "Nvidia、CEOジェンスン・フアンの給与を1ドルに引き下げ",
         "en": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
       }
     },
@@ -69,13 +69,13 @@
       "category": "model",
       "published_at": "2026-12-10T06:17:22+09:00",
       "summaries": {
-        "zh": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-        "ja": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-        "en": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+        "zh": "这家新实验室表示，将深入神经网络内部，理解生成式 AI 如何认识物理世界。",
+        "ja": "この新しい研究所は、ニューラルネットワークの内部を深く探り、生成AIが物理世界をどう理解しているかを明らかにするとしている。",
+        "en": "The new lab says it will go deep inside neural networks to understand how generative AI understands the physical world."
       },
       "titles": {
-        "zh": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-        "ja": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "zh": "World Mechanics 以 3000 万美元启动，深入探查驱动机器人的 AI",
+        "ja": "World Mechanics、3000万ドルで発足しロボットを動かすAIの内部を探る",
         "en": "World Mechanics launches with $30 million to peer inside the AI that powers robots"
       }
     },
@@ -88,13 +88,13 @@
       "category": "us_china",
       "published_at": "2026-12-10T06:15:28+09:00",
       "summaries": {
-        "zh": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-        "ja": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-        "en": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+        "zh": "美国首次起诉 Nvidia 芯片走私者，案件对黄仁勋的失误有所回避。",
+        "ja": "Nvidiaチップ密輸者をめぐる米国初の起訴は、ジェンスン・フアン氏の失策には慎重に触れている。",
+        "en": "The first U.S. charges against Nvidia chip smugglers tiptoe around Jensen Huang's missteps."
       },
       "titles": {
-        "zh": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-        "ja": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "zh": "已公开短信显示 Alice Huang 据称参与向中国走私 Nvidia 芯片",
+        "ja": "公開されたテキストが、Alice Huang氏のNvidiaチップ中国密輸への関与疑惑を示す",
         "en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
       }
     },
@@ -107,13 +107,13 @@
       "category": "policy",
       "published_at": "2026-12-10T05:53:13+09:00",
       "summaries": {
-        "zh": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "ja": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "en": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+        "zh": "中期选举显示数据中心在选民中多不受欢迎后，共和党议员可能面临更多来自选民的压力。",
+        "ja": "中間選挙でデータセンターが有権者にいかに不人気かが示された後、共和党議員は有権者からさらなる圧力に直面する可能性がある。",
+        "en": "Republican lawmakers may face more constituent pressure after the midterm elections showed how unpopular data centers are among voters."
       },
       "titles": {
-        "zh": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-        "ja": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "zh": "参议员 Hawley 提出数据中心暂停建设法案，为共和党人首例",
+        "ja": "Hawley上院議員、共和党として初となるデータセンター建設停止法案を提出",
         "en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
       }
     },
@@ -126,13 +126,13 @@
       "category": "model",
       "published_at": "2026-12-10T02:50:19+09:00",
       "summaries": {
-        "zh": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-        "ja": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-        "en": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+        "zh": "此次扩展将让更多人在熟悉的消息应用中接触 Muse，无需为运行该 AI 助手单独下载应用。",
+        "ja": "この展開により、AIアシスタント用に別アプリをダウンロードしなくても、馴染みのあるメッセージアプリでより多くの人がMuseに触れられるようになる。",
+        "en": "The expansion puts Muse in front of more people in a familiar messaging app, without requiring a separate download to run the AI assistant."
       },
       "titles": {
-        "zh": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-        "ja": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "zh": "Google 推出 AI 智能体“minis”之际，Meta 的 Muse 登陆 Messenger",
+        "ja": "GoogleがAIエージェント「minis」を投入する中、MetaのMuseがMessengerに登場",
         "en": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
       }
     },
@@ -145,13 +145,13 @@
       "category": "capital",
       "published_at": "2026-12-10T01:30:00+09:00",
       "summaries": {
-        "zh": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-        "ja": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-        "en": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+        "zh": "Chamath Palihapitiya 与 Anita Verma-Lallian 正投入数亿美元，押注亚利桑那成为下一个 AI 基础设施枢纽；与此同时，电力限制和社区反对正威胁全国数据中心建设。",
+        "ja": "Chamath Palihapitiya氏とAnita Verma-Lallian氏は、電力制約と地域の反対が全国のデータセンター開発を脅かす中、アリゾナが次のAIインフラ拠点になるとして数億ドルを投じている。",
+        "en": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development nationwide."
       },
       "titles": {
-        "zh": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-        "ja": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "zh": "亿万富翁投资者 Chamath Palihapitiya 押注亚利桑那成为下一个 AI 数据中心热点",
+        "ja": "億万長者投資家Chamath Palihapitiya氏、アリゾナが次のAIデータセンター拠点になると賭ける",
         "en": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot"
       }
     },
@@ -164,13 +164,13 @@
       "category": "model",
       "published_at": "2026-12-09T23:30:00+09:00",
       "summaries": {
-        "zh": "Google has launched its own breed of cute little AI helpers.",
-        "ja": "Google has launched its own breed of cute little AI helpers.",
+        "zh": "Google 已推出其自有的一类小巧可爱的 AI 助手。",
+        "ja": "Googleは、自社版の小さくて可愛いAIヘルパーを投入した。",
         "en": "Google has launched its own breed of cute little AI helpers."
       },
       "titles": {
-        "zh": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-        "ja": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "zh": "Google 推出 Gemini minis，类似 Dots 和 Muse 的可爱工作助手",
+        "ja": "Google、DotsやMuseのような仕事を手伝う可愛いアシスタント「Gemini minis」を投入",
         "en": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
       }
     },
@@ -221,13 +221,13 @@
       "category": "model",
       "published_at": "2026-12-10T04:14:53+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍在 Lenovo ThinkStation PGX（NVIDIA GB10）上使用小型语言模型时，24小时内可以构建的内容。",
+        "ja": "Lenovo ThinkStation PGX（NVIDIA GB10）上で小型言語モデルを使い、24時間で何を構築できるかを紹介する。",
+        "en": "This piece explores what can be built in 24 hours with small language models on a Lenovo ThinkStation PGX (NVIDIA GB10)."
       },
       "titles": {
-        "zh": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "ja": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "zh": "在 Lenovo ThinkStation PGX（NVIDIA GB10）上用小型语言模型 24 小时能构建什么",
+        "ja": "Lenovo ThinkStation PGX（NVIDIA GB10）で小型言語モデルを使い24時間で何が作れるか",
         "en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
       }
     },
@@ -240,13 +240,13 @@
       "category": "model",
       "published_at": "2026-12-10T03:00:00+09:00",
       "summaries": {
-        "zh": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-        "ja": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-        "en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+        "zh": "OpenAI 与 Moonshot 正通过聊天内警告和临时暂停账户，加强 ChatGPT 的安全防护，以帮助预防暴力相关伤害。",
+        "ja": "OpenAIとMoonshotは、チャット内の警告とアカウントの一時停止によりChatGPTの安全対策を強化し、暴力関連の危害の防止を図っている。",
+        "en": "OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
       },
       "titles": {
-        "zh": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "ja": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "zh": "OpenAI 与 Moonshot 合作，引入更早干预以预防暴力相关伤害",
+        "ja": "OpenAIとMoonshot、暴力関連の危害を防ぐ早期介入の導入で提携",
         "en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
       }
     },
@@ -259,13 +259,13 @@
       "category": "industry",
       "published_at": "2026-12-10T02:04:49+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍 CUGA 如何倾听、采取行动并汇报结果。",
+        "ja": "CUGAがどのように聞き、行動し、結果を報告するかを紹介する。",
+        "en": "This piece looks at how CUGA listens, acts, and reports back."
       },
       "titles": {
-        "zh": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "ja": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "zh": "会醒来的智能体：CUGA 如何倾听、行动并汇报",
+        "ja": "目覚めるエージェント：CUGAが聞き、行動し、報告する仕組み",
         "en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
       }
     },
@@ -278,13 +278,13 @@
       "category": "industry",
       "published_at": "2026-12-10T01:00:00+09:00",
       "summaries": {
-        "zh": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-        "ja": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-        "en": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+        "zh": "Mazda 与 OpenAI 探索将 AI 智能体用于汽车设计，利用模拟测试碰撞部件、改善空气动力学，并为未来研究提供参考。",
+        "ja": "MazdaとOpenAIは自動車デザインへのAIエージェント活用を探り、シミュレーションで衝突部品を試験し、空力性能を改善し、今後の研究に生かしている。",
+        "en": "Mazda and OpenAI are exploring AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
       },
       "titles": {
-        "zh": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "ja": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "zh": "Mazda 与 OpenAI 如何用 Astra 重新思考汽车设计",
+        "ja": "MazdaとOpenAI、Astraで自動車デザインをどう再考しているか",
         "en": "How Mazda and OpenAI are rethinking automotive design with Astra"
       }
     },
@@ -297,13 +297,13 @@
       "category": "model",
       "published_at": "2026-12-09T18:00:00+09:00",
       "summaries": {
-        "zh": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-        "ja": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-        "en": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+        "zh": "新研究估算了回答 ChatGPT 和 Codex 查询所用的能源、水和排放，并介绍研究结果、方法与局限。",
+        "ja": "新たな研究が、ChatGPTとCodexのクエリに答える際に使うエネルギー、水、排出量を推定し、結果と手法、限界を紹介している。",
+        "en": "New research estimates the energy, water, and emissions used to answer ChatGPT and Codex queries, and explores the findings, methodology, and limits."
       },
       "titles": {
-        "zh": "How much water and electricity does AI use?",
-        "ja": "How much water and electricity does AI use?",
+        "zh": "AI 使用多少水和电？",
+        "ja": "AIは水と電気をどれだけ使うのか？",
         "en": "How much water and electricity does AI use?"
       }
     },
@@ -335,13 +335,13 @@
       "category": "industry",
       "published_at": "2026-12-09T09:00:00+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍 recall-eval，用于检验智能体的记忆能否找到答案。",
+        "ja": "エージェントのメモリが答えを見つけられるかを検証するrecall-evalを紹介する。",
+        "en": "This piece introduces recall-eval, for testing whether an agent's memory can find the answer."
       },
       "titles": {
-        "zh": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-        "ja": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "zh": "你的智能体记忆能找到答案吗？介绍 recall-eval",
+        "ja": "エージェントのメモリは答えを見つけられるか？recall-evalの紹介",
         "en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
       }
     },
