@@ -1,25 +1,82 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T19:54:35.187066+09:00",
-  "count": 19,
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T18:00:11.346424+09:00",
+  "count": 9,
   "items": [
     {
-      "source": "Ars Technica AI",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "date": "Thu, 10 Dec 2026 19:48:22 +0000",
-      "category": "model",
-      "published_at": "2026-12-11T04:48:22+09:00",
+      "source": "TechCrunch AI",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "date": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "category": "us_china",
+      "published_at": "2026-12-13T05:50:56+09:00",
       "summaries": {
-        "zh": "Amazon 计划于 2027 年推出移动 AI 设备，Panos Panay 称客户对此有需求。他暗示产品可能包括智能眼镜和多种不同形态。",
-        "ja": "Amazon は2027年にモバイルAIガジェットを発売する計画で、Panos Panay 氏は顧客がそれを求めていると述べました。スマートグラスやさまざまな形状の製品が示唆されています。",
-        "en": "Amazon plans to release mobile AI gadgets in 2027, with Panos Panay saying customers want them. He hints at smart glasses and various form factors."
+        "zh": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "ja": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "en": "The news is ostensibly unrelated to accusations about Mercor's business in China."
       },
       "titles": {
-        "zh": "Amazon 将于 2027 年推出移动 AI 设备，Panay 称客户“想要它”",
-        "ja": "Amazon、2027年にモバイルAIガジェットを発売へ　Panay氏が「顧客が求めている」と発言",
-        "en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+        "zh": "Google may have paused its work with data labeling startup Mercor",
+        "ja": "Google may have paused its work with data labeling startup Mercor",
+        "en": "Google may have paused its work with data labeling startup Mercor"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "date": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "category": "policy",
+      "published_at": "2026-12-13T03:00:00+09:00",
+      "summaries": {
+        "zh": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "ja": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+      },
+      "titles": {
+        "zh": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "ja": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "date": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "category": "general",
+      "published_at": "2026-12-13T02:27:55+09:00",
+      "summaries": {
+        "zh": "OpenAI reportedly missed most of its revenue targets in November.",
+        "ja": "OpenAI reportedly missed most of its revenue targets in November.",
+        "en": "OpenAI reportedly missed most of its revenue targets in November."
+      },
+      "titles": {
+        "zh": "OpenAI reportedly sees major revenue slowdown",
+        "ja": "OpenAI reportedly sees major revenue slowdown",
+        "en": "OpenAI reportedly sees major revenue slowdown"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-12T04:00:00+09:00",
+      "summaries": {
+        "zh": "OpenAI 发布 GPT‑6.3 Astra，称其为面向最艰巨工作的新一代旗舰模型。",
+        "ja": "OpenAI は、最も困難な作業向けの新たなフラッグシップモデルとして GPT‑6.3 Astra を発表しました。",
+        "en": "OpenAI is introducing GPT‑6.3 Astra, its new flagship model for the hardest work."
+      },
+      "titles": {
+        "zh": "OpenAI 发布 GPT‑6.3 Astra",
+        "ja": "GPT‑6.3 Astra を発表",
+        "en": "Introducing GPT‑6.3 Astra"
       }
     },
     {
@@ -58,25 +115,6 @@
         "zh": "SpaceX 在数据中心周围修建 64 英尺高墙，能否平息投诉？",
         "ja": "SpaceX、データセンター周囲に64フィートの壁を建設　苦情は収まるか",
         "en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "category": "model",
-      "published_at": "2026-12-12T04:00:00+09:00",
-      "summaries": {
-        "zh": "OpenAI 发布 GPT‑6.3 Astra，称其为面向最艰巨工作的新一代旗舰模型。",
-        "ja": "OpenAI は、最も困難な作業向けの新たなフラッグシップモデルとして GPT‑6.3 Astra を発表しました。",
-        "en": "OpenAI is introducing GPT‑6.3 Astra, its new flagship model for the hardest work."
-      },
-      "titles": {
-        "zh": "OpenAI 发布 GPT‑6.3 Astra",
-        "ja": "GPT‑6.3 Astra を発表",
-        "en": "Introducing GPT‑6.3 Astra"
       }
     },
     {
@@ -134,234 +172,6 @@
         "zh": "Jensen Huang 在国会又度过艰难一天",
         "ja": "Jensen Huang氏、議会で再び厳しい一日",
         "en": "Jensen Huang had another bad day in Congress"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "category": "model",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "summaries": {
-        "zh": "Mozilla 报告称，使用 GPT-6 Cyber 测试约三周便发现了 146 个 Firefox 漏洞。其浏览器工程师会在修复到达用户之前评估这些发现并审查修复方案。",
-        "ja": "Mozilla は、GPT-6 Cyber による約3週間のテストで Firefox のバグを146件発見したと報告しました。ブラウザのエンジニアが、修正がユーザーに届く前に発見内容を評価し、修正をレビューします。",
-        "en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-      },
-      "titles": {
-        "zh": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
-        "ja": "Mozilla、GPT-6 Cyber で Firefox のバグ146件を発見",
-        "en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "category": "general",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "summaries": {
-        "zh": "OpenAI 承诺向 Housing Accelerator Fund 提供最高 1 亿美元贷款。其目标是帮助旧金山停滞的住房项目破土动工。",
-        "ja": "OpenAI は Housing Accelerator Fund に最大1億ドルの融資を約束しました。サンフランシスコで停滞している住宅プロジェクトの着工を支援することが目的です。",
-        "en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-      },
-      "titles": {
-        "zh": "OpenAI 投资旧金山",
-        "ja": "サンフランシスコへの投資",
-        "en": "Investing in San Francisco"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "date": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "category": "capital",
-      "published_at": "2026-12-10T23:00:00+09:00",
-      "summaries": {
-        "zh": "在人权日之际，OpenAI 为使用 AI 的人权捍卫者分享资源，内容包括如何保护账户安全、管理数据和报告问题。",
-        "ja": "人権デーに合わせ、OpenAI はAIを利用する人権擁護者向けのリソースを共有しました。アカウントの安全確保、データ管理、懸念の報告方法などが紹介されています。",
-        "en": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI, including how to secure accounts, manage data, and report concerns."
-      },
-      "titles": {
-        "zh": "致敬人权捍卫者",
-        "ja": "人権擁護者への敬意",
-        "en": "Honoring human rights defenders"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "date": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "category": "general",
-      "published_at": "2026-12-10T21:00:00+09:00",
-      "summaries": {
-        "zh": "OpenAI 发布面向澳大利亚用户的补充隐私信息，说明其计算机程序可能使用哪些个人信息来管理账户并为澳大利亚用户提供个性化服务。",
-        "ja": "OpenAI はオーストラリアのユーザー向けの追加プライバシー情報を公開しました。同社のコンピュータプログラムが、アカウント管理やサービスの個別化のためにどのような個人情報を利用する可能性があるかを説明しています。",
-        "en": "OpenAI provides additional privacy information for Australian users, explaining what personal information its computer programs may use to manage accounts and personalise services."
-      },
-      "titles": {
-        "zh": "面向澳大利亚用户的补充隐私信息",
-        "ja": "オーストラリアのユーザー向け追加プライバシー情報",
-        "en": "Additional privacy information for Australian users"
-      }
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
-      "summary": "",
-      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "category": "general",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "summaries": {
-        "zh": "Hugging Face 探讨多智能体“群体”、单智能体、留言板与 Artifactory 等协作方式，讨论让群体相互交流何时才真正有帮助。",
-        "ja": "Hugging Face は、スウォーム、ソロ、メッセージボード、Artifactory といった協調の仕組みを取り上げ、スウォーム同士に会話させることがいつ役立つのかを論じています。",
-        "en": "Hugging Face explores swarms, solos, messageboards, and Artifactory, asking when it actually helps to let a swarm talk."
-      },
-      "titles": {
-        "zh": "群体、单体、留言板与 Artifactory：让群体交流何时有帮助？",
-        "ja": "スウォーム、ソロ、メッセージボード、Artifactory：スウォームに会話させるのはいつ役立つか",
-        "en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
-      }
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "summary": "",
-      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "category": "open_source",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "summaries": {
-        "zh": "Hugging Face 介绍如何将 PB 级数据从 Amazon S3 以流式方式复制到 Hugging Face Buckets。",
-        "ja": "Hugging Face は、Amazon S3 から Hugging Face Buckets へペタバイト規模のデータをストリーミングコピーする方法を紹介しています。",
-        "en": "Hugging Face describes petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets."
-      },
-      "titles": {
-        "zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
-        "ja": "Amazon S3 から Hugging Face Buckets へのペタバイト規模ストリーミングコピー",
-        "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
-      }
-    },
-    {
-      "source": "Hugging Face",
-      "title": "The Open Data Behind Nemotron Models",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "summary": "",
-      "date": "Thu, 10 Dec 2026 19:15:09 GMT",
-      "category": "model",
-      "published_at": "2026-12-11T04:15:09+09:00",
-      "summaries": {
-        "zh": "Hugging Face 介绍 Nemotron 模型背后的开放数据。",
-        "ja": "Hugging Face は、Nemotron モデルの背後にあるオープンデータを紹介しています。",
-        "en": "Hugging Face looks at the open data behind Nemotron models."
-      },
-      "titles": {
-        "zh": "Nemotron 模型背后的开放数据",
-        "ja": "Nemotronモデルの背後にあるオープンデータ",
-        "en": "The Open Data Behind Nemotron Models"
-      }
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "summary": "",
-      "date": "Thu, 10 Dec 2026 15:05:52 GMT",
-      "category": "general",
-      "published_at": "2026-12-11T00:05:52+09:00",
-      "summaries": {
-        "zh": "Hugging Face 介绍使用 Google Cloud TPU 训练下一代 Olmo 模型。",
-        "ja": "Hugging Face は、Google Cloud TPU を使って次世代の Olmo を学習させる取り組みを紹介しています。",
-        "en": "Hugging Face covers training the next Olmo with Google Cloud TPUs."
-      },
-      "titles": {
-        "zh": "使用 Google Cloud TPU 训练下一代 Olmo",
-        "ja": "Google Cloud TPU で次世代 Olmo を学習",
-        "en": "Training the next Olmo with Google Cloud TPUs"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "date": "Fri, 11 Dec 2026 07:41:20 +0000",
-      "category": "industry",
-      "published_at": "2026-12-11T16:41:20+09:00",
-      "summaries": {
-        "zh": "AI 智能体 Instinct 在被 WhatsApp 移除之前推出了自己的应用。Instinct 并非唯一被 WhatsApp 挤出的 AI 智能体，Twin 等初创公司也面临同样情况。",
-        "ja": "AIエージェント Instinct は、WhatsApp から削除される前に独自のアプリを公開しました。WhatsApp から押し出されているAIエージェントは Instinct だけではなく、Twin などのスタートアップも同様です。",
-        "en": "AI agent Instinct has rolled out its own app ahead of its removal from WhatsApp. Instinct is not the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
-      },
-      "titles": {
-        "zh": "AI 智能体 Instinct 在被 WhatsApp 移除前推出自有应用",
-        "ja": "AIエージェント Instinct、WhatsApp削除を前に独自アプリを公開",
-        "en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "date": "Fri, 11 Dec 2026 00:55:42 +0000",
-      "category": "capital",
-      "published_at": "2026-12-11T09:55:42+09:00",
-      "summaries": {
-        "zh": "Jensen Huang 于 11 月 23 日受到英雄般欢迎，但不到三周后，Nvidia 股价已几乎完全回吐了随之而来的涨幅。",
-        "ja": "Jensen Huang 氏は11月23日に英雄のような歓迎を受けましたが、3週間も経たないうちに Nvidia の株価はその際に得た上昇分をほぼすべて失いました。",
-        "en": "Jensen Huang received a hero’s welcome on November 23. Less than three weeks later, Nvidia’s stock has given back virtually all of the gains that came with it."
-      },
-      "titles": {
-        "zh": "Nvidia 股价完全回吐“Huang 涨幅”",
-        "ja": "Nvidia株、「Huang効果」の上昇分をすべて失う",
-        "en": "Nvidia’s stock gives back its Huang bump entirely"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "date": "Thu, 10 Dec 2026 21:20:03 +0000",
-      "category": "policy",
-      "published_at": "2026-12-11T06:20:03+09:00",
-      "summaries": {
-        "zh": "备受压力的 Nvidia 首席执行官 Jensen Huang 本月第三次在国会作证，阐述其阻止 Nvidia 芯片被转运的计划。",
-        "ja": "苦境にある Nvidia の Jensen Huang CEO は今月3度目となる議会証言を行い、Nvidia チップの転用を防ぐ計画を示しました。",
-        "en": "Embattled Nvidia CEO Jensen Huang testified in Congress for the third time this month, presenting his plan to stop Nvidia chip diversion."
-      },
-      "titles": {
-        "zh": "Jensen Huang 阻止 Nvidia 芯片被转运的计划",
-        "ja": "Nvidiaチップ転用を防ぐ Jensen Huang氏の計画",
-        "en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
-      }
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "date": "Thu, 10 Dec 2026 17:25:57 +0000",
-      "category": "model",
-      "published_at": "2026-12-11T02:25:57+09:00",
-      "summaries": {
-        "zh": "Google 升级 Gemini Notebook，承诺幻觉减少 93%。该模型升级还承诺提供更快、更好的回答。",
-        "ja": "Google は Gemini Notebook をアップグレードし、幻覚を93%削減すると約束しています。モデルのアップグレードにより、より速く質の高い回答も期待されています。",
-        "en": "Google’s Gemini Notebook upgrade promises 93% fewer hallucinations. The model upgrade also promises faster and better answers."
-      },
-      "titles": {
-        "zh": "Gemini Notebook 升级承诺幻觉减少 93%",
-        "ja": "Gemini Notebook のアップグレード、幻覚93%削減を約束",
-        "en": "Gemini Notebook upgrade promises 93% fewer hallucinations"
       }
     }
   ]
