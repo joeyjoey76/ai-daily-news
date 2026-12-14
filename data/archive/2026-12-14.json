@@ -12,13 +12,13 @@
       "category": "model",
       "published_at": "2026-12-14T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh",
-        "ja": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh",
-        "en": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh"
+        "zh": "智能体轨迹虽为顺序记录，其程序可能允许不同的动作顺序、重复与修复。研究提出可复用偏序技能（RPOS）概率模型，联合推断技能边界、分配等。",
+        "ja": "エージェントの軌跡は逐次的だが、記録された手順には異なる行動順序や反復、修復が許容されうる。再利用可能な偏順序スキル（RPOS）という確率モデルを提案し、スキルの境界や割り当てなどを共同で推論する。",
+        "en": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. The work introduces Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries and assignments."
       },
       "titles": {
-        "zh": "Learning Reusable Partial-Order Skills from Agent Traces",
-        "ja": "Learning Reusable Partial-Order Skills from Agent Traces",
+        "zh": "从智能体轨迹学习可复用的偏序技能",
+        "ja": "エージェント軌跡から再利用可能な偏順序スキルを学習",
         "en": "Learning Reusable Partial-Order Skills from Agent Traces"
       }
     },
@@ -31,13 +31,13 @@
       "category": "model",
       "published_at": "2026-12-14T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin",
-        "ja": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin",
-        "en": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin"
+        "zh": "研究提出 SwingState，一个面向 AI 预测智能体的能力与安全基准。它以预测市场价格反映的集体判断评估预测准确性，并支持人类监督与控制。",
+        "ja": "AI予測エージェント向けの能力・安全性ベンチマーク「SwingState」を提案する。予測市場の価格に反映される集合知に対して予測精度を評価し、人間による監督と制御を可能にする。",
+        "en": "SwingState is introduced as a capability and safety benchmark for AI forecasting agents. It evaluates forecast accuracy against the collective judgment reflected in prediction market prices and enables human oversight and control."
       },
       "titles": {
-        "zh": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-        "ja": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "zh": "SwingState：基准测试 AI 预测者如何搜索、修订与做出决策",
+        "ja": "SwingState：AI予測者が探索・修正・決定する過程を評価するベンチマーク",
         "en": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
       }
     },
@@ -50,13 +50,13 @@
       "category": "model",
       "published_at": "2026-12-14T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai",
-        "ja": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai",
-        "en": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai"
+        "zh": "多智能体电子病历系统常将病历阅读、下单与审核分给不同智能体，使执行写入策略的智能体可能缺乏所需证据。研究使用 MedAgentBench 评估一个多智能体流水线。",
+        "ja": "マルチエージェント電子カルテ（EHR）システムではカルテ閲覧・オーダー・レビューが分担され、書き込みポリシーを適用するエージェントが必要な証拠を欠く場合がある。MedAgentBenchを用いてマルチエージェント・パイプラインを評価する。",
+        "en": "Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the needed evidence. Using MedAgentBench, the study evaluates a multi-agent pipeline."
       },
       "titles": {
-        "zh": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
-        "ja": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+        "zh": "多智能体电子病历工作流中的策略放置与证据访问",
+        "ja": "マルチエージェントEHRワークフローにおけるポリシー配置と証拠アクセス",
         "en": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows"
       }
     },
@@ -69,13 +69,13 @@
       "category": "model",
       "published_at": "2026-12-14T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat",
-        "ja": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat",
-        "en": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat"
+        "zh": "面向工业资产运营的大语言模型智能体需联合推理设备层级、高频传感器遥测、故障模式映射与维护历史，而运营记录常碎片化分布。研究围绕本体驱动的智能体展开。",
+        "ja": "産業資産運用向けの大規模言語モデル・エージェントは、設備階層、高頻度センサーテレメトリ、故障モードの対応付け、保守履歴を共同で推論する必要があるが、運用記録は断片化しがちである。オントロジー駆動エージェントを扱う。",
+        "en": "Large language model agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories, while operational records remain fragmented. The work focuses on ontology-driven agents."
       },
       "titles": {
-        "zh": "Ontology-Driven Agents for Industrial Asset Operations",
-        "ja": "Ontology-Driven Agents for Industrial Asset Operations",
+        "zh": "面向工业资产运营的本体驱动智能体",
+        "ja": "産業資産運用のためのオントロジー駆動エージェント",
         "en": "Ontology-Driven Agents for Industrial Asset Operations"
       }
     },
@@ -88,13 +88,13 @@
       "category": "general",
       "published_at": "2026-12-14T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a",
-        "ja": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a",
-        "en": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a"
+        "zh": "研究提出一种用于实际因果关系推理的认知一阶模态逻辑。与此前在语言中使用二阶逻辑构造的方法不同，该方法建立在一阶模态逻辑 ES 之上。",
+        "ja": "実際の因果関係を推論するための認識的一階モーダル論理を提案する。二階論理の構成を用いた従来の試みとは異なり、一階モーダル論理ESを基盤とする。",
+        "en": "The paper introduces an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions, the approach builds on the first-order modal logic ES."
       },
       "titles": {
-        "zh": "An Epistemic First-Order Modal Logic for Actual Causality",
-        "ja": "An Epistemic First-Order Modal Logic for Actual Causality",
+        "zh": "一种用于实际因果关系的认知一阶模态逻辑",
+        "ja": "実際の因果関係のための認識的一階モーダル論理",
         "en": "An Epistemic First-Order Modal Logic for Actual Causality"
       }
     },
@@ -107,13 +107,13 @@
       "category": "model",
       "published_at": "2026-12-14T06:51:05+09:00",
       "summaries": {
-        "zh": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-        "ja": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-        "en": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+        "zh": "Apple 将以一连串新产品迎接 iPhone 20 周年，2027 年可能推出智能眼镜和众多 iPhone。",
+        "ja": "AppleはiPhoneの20周年を一連の新製品で迎え、2027年にスマートグラスと多くのiPhoneを発売する可能性がある。",
+        "en": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, and in 2027 could launch smart glasses and many iPhones."
       },
       "titles": {
-        "zh": "In 2027, Apple could launch smart glasses and so many iPhones",
-        "ja": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "zh": "2027 年，Apple 可能推出智能眼镜和众多 iPhone",
+        "ja": "2027年、Appleはスマートグラスと多くのiPhoneを発売する可能性",
         "en": "In 2027, Apple could launch smart glasses and so many iPhones"
       }
     },
@@ -126,13 +126,13 @@
       "category": "model",
       "published_at": "2026-12-14T04:33:17+09:00",
       "summaries": {
-        "zh": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-        "ja": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-        "en": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+        "zh": "Anthropic 向 490,074 名 Claude 与 Claude Code 用户询问 AI 如何影响他们的生活以及他们对公司的期望，用户最大的诉求是 AI 安全。",
+        "ja": "Anthropicは490,074人のClaudeおよびClaude Codeユーザーに、AIが生活にどう影響したかと同社への要望を尋ねた。ユーザーの最大の要望はAI安全性だった。",
+        "en": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company, and users' biggest request is AI safety."
       },
       "titles": {
-        "zh": "Claude users’ biggest request is AI safety",
-        "ja": "Claude users’ biggest request is AI safety",
+        "zh": "Claude 用户最大的诉求是 AI 安全",
+        "ja": "Claudeユーザーの最大の要望はAI安全性",
         "en": "Claude users’ biggest request is AI safety"
       }
     },
@@ -145,13 +145,13 @@
       "category": "general",
       "published_at": "2026-12-14T01:00:00+09:00",
       "summaries": {
-        "zh": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-        "ja": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-        "en": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+        "zh": "这些视频呼应了在极右政治运动周围挥之不去的维京风格意象，网上流传的 AI 维京低质内容背后还有更多值得关注之处。",
+        "ja": "これらの動画は、極右政治運動の周辺に残るバイキング風のイメージと響き合っており、ネットに広がるAIバイキング系低品質コンテンツにはさらなる背景がある。",
+        "en": "These videos echo Viking-inspired imagery that lingers around far-right political movements, and there is more to the AI viking slop circulating the internet."
       },
       "titles": {
-        "zh": "There’s more to the AI viking slop that’s circulating the internet",
-        "ja": "There’s more to the AI viking slop that’s circulating the internet",
+        "zh": "网上流传的 AI 维京低质内容背后还有更多",
+        "ja": "ネットに広がるAIバイキング系低品質コンテンツの背景",
         "en": "There’s more to the AI viking slop that’s circulating the internet"
       }
     },
@@ -164,13 +164,13 @@
       "category": "general",
       "published_at": "2026-12-14T00:00:00+09:00",
       "summaries": {
-        "zh": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-        "ja": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-        "en": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+        "zh": "研究人员发现了一种不寻常的工具，可能有助于对抗日益增长的 AI 驱动网络攻击威胁，《俄罗斯方块》等电子游戏可阻碍此类攻击。",
+        "ja": "研究者は、AIを活用したサイバー攻撃の増大する脅威に対抗するのに役立ちうる意外な手段を特定した。テトリスのようなビデオゲームがそうした攻撃を妨げうるという。",
+        "en": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks, finding that video games like Tetris can hinder such attacks."
       },
       "titles": {
-        "zh": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-        "ja": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "zh": "研究发现《俄罗斯方块》等电子游戏可阻碍 AI 网络攻击",
+        "ja": "テトリスのようなゲームがAIサイバー攻撃を妨げうると研究者が発見",
         "en": "Researchers found that video games like Tetris can hinder AI cyberattacks"
       }
     },
@@ -183,13 +183,13 @@
       "category": "us_china",
       "published_at": "2026-12-13T05:50:56+09:00",
       "summaries": {
-        "zh": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "ja": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "en": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+        "zh": "Google 可能已暂停与数据标注初创公司 Mercor 的合作。该消息表面上与有关 Mercor 在华业务的指控无关。",
+        "ja": "GoogleはデータラベリングのスタートアップMercorとの協業を一時停止した可能性がある。この報道は、Mercorの中国事業に関する非難とは表向き無関係とされる。",
+        "en": "Google may have paused its work with data labeling startup Mercor. The news is ostensibly unrelated to accusations about Mercor's business in China."
       },
       "titles": {
-        "zh": "Google may have paused its work with data labeling startup Mercor",
-        "ja": "Google may have paused its work with data labeling startup Mercor",
+        "zh": "Google 可能已暂停与数据标注初创公司 Mercor 的合作",
+        "ja": "Google、データラベリング企業Mercorとの協業を一時停止した可能性",
         "en": "Google may have paused its work with data labeling startup Mercor"
       }
     },
@@ -202,13 +202,13 @@
       "category": "policy",
       "published_at": "2026-12-13T03:00:00+09:00",
       "summaries": {
-        "zh": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-        "ja": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "zh": "OpenAI 与 Anthropic 的前安全员工正推动立法以放缓前沿 AI 开发，理由是实验室内部的竞争压力削弱了确保 AI 安全的努力。",
+        "ja": "OpenAIとAnthropicの元安全性担当従業員は、最先端AI開発を減速させる立法を推進している。研究所内部の競争圧力がAI安全性確保の取り組みを損なってきたと指摘する。",
         "en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
       },
       "titles": {
-        "zh": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "ja": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "zh": "OpenAI 与 Anthropic 前安全人员转向立法者以约束前雇主",
+        "ja": "OpenAIとAnthropicの元安全性担当者、元雇用主を抑えるため立法者に働きかけ",
         "en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
       }
     },
@@ -221,13 +221,13 @@
       "category": "general",
       "published_at": "2026-12-13T02:27:55+09:00",
       "summaries": {
-        "zh": "OpenAI reportedly missed most of its revenue targets in November.",
-        "ja": "OpenAI reportedly missed most of its revenue targets in November.",
-        "en": "OpenAI reportedly missed most of its revenue targets in November."
+        "zh": "据报 OpenAI 营收大幅放缓，未能达成 11 月的大多数营收目标。",
+        "ja": "OpenAIは売上高が大幅に減速し、11月の売上目標の大部分を達成できなかったと報じられている。",
+        "en": "OpenAI reportedly sees a major revenue slowdown and missed most of its revenue targets in November."
       },
       "titles": {
-        "zh": "OpenAI reportedly sees major revenue slowdown",
-        "ja": "OpenAI reportedly sees major revenue slowdown",
+        "zh": "据报 OpenAI 营收大幅放缓",
+        "ja": "OpenAI、売上高の大幅な減速が報じられる",
         "en": "OpenAI reportedly sees major revenue slowdown"
       }
     }
