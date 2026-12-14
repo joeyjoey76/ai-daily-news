@@ -1,8 +1,179 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T18:00:11.346424+09:00",
-  "count": 9,
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T18:25:29.542450+09:00",
+  "count": 12,
   "items": [
+    {
+      "source": "arXiv cs.AI",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "link": "https://arxiv.org/abs/2612.17451",
+      "summary": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh",
+      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh",
+        "ja": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh",
+        "en": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh"
+      },
+      "titles": {
+        "zh": "Learning Reusable Partial-Order Skills from Agent Traces",
+        "ja": "Learning Reusable Partial-Order Skills from Agent Traces",
+        "en": "Learning Reusable Partial-Order Skills from Agent Traces"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "link": "https://arxiv.org/abs/2612.17741",
+      "summary": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin",
+      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin",
+        "ja": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin",
+        "en": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin"
+      },
+      "titles": {
+        "zh": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "ja": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "en": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+      "link": "https://arxiv.org/abs/2612.17996",
+      "summary": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai",
+      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai",
+        "ja": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai",
+        "en": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai"
+      },
+      "titles": {
+        "zh": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+        "ja": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+        "en": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Ontology-Driven Agents for Industrial Asset Operations",
+      "link": "https://arxiv.org/abs/2612.18004",
+      "summary": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat",
+      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat",
+        "ja": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat",
+        "en": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat"
+      },
+      "titles": {
+        "zh": "Ontology-Driven Agents for Industrial Asset Operations",
+        "ja": "Ontology-Driven Agents for Industrial Asset Operations",
+        "en": "Ontology-Driven Agents for Industrial Asset Operations"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "An Epistemic First-Order Modal Logic for Actual Causality",
+      "link": "https://arxiv.org/abs/2612.18425",
+      "summary": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a",
+      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "general",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a",
+        "ja": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a",
+        "en": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a"
+      },
+      "titles": {
+        "zh": "An Epistemic First-Order Modal Logic for Actual Causality",
+        "ja": "An Epistemic First-Order Modal Logic for Actual Causality",
+        "en": "An Epistemic First-Order Modal Logic for Actual Causality"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "date": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "category": "model",
+      "published_at": "2026-12-14T06:51:05+09:00",
+      "summaries": {
+        "zh": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "ja": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "en": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+      },
+      "titles": {
+        "zh": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "ja": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "en": "In 2027, Apple could launch smart glasses and so many iPhones"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "date": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "category": "model",
+      "published_at": "2026-12-14T04:33:17+09:00",
+      "summaries": {
+        "zh": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "ja": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "en": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+      },
+      "titles": {
+        "zh": "Claude users’ biggest request is AI safety",
+        "ja": "Claude users’ biggest request is AI safety",
+        "en": "Claude users’ biggest request is AI safety"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "date": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "category": "general",
+      "published_at": "2026-12-14T01:00:00+09:00",
+      "summaries": {
+        "zh": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "ja": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "en": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      },
+      "titles": {
+        "zh": "There’s more to the AI viking slop that’s circulating the internet",
+        "ja": "There’s more to the AI viking slop that’s circulating the internet",
+        "en": "There’s more to the AI viking slop that’s circulating the internet"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "category": "general",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "summaries": {
+        "zh": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "ja": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "en": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+      },
+      "titles": {
+        "zh": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "ja": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "en": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+      }
+    },
     {
       "source": "TechCrunch AI",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -58,120 +229,6 @@
         "zh": "OpenAI reportedly sees major revenue slowdown",
         "ja": "OpenAI reportedly sees major revenue slowdown",
         "en": "OpenAI reportedly sees major revenue slowdown"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "category": "model",
-      "published_at": "2026-12-12T04:00:00+09:00",
-      "summaries": {
-        "zh": "OpenAI 发布 GPT‑6.3 Astra，称其为面向最艰巨工作的新一代旗舰模型。",
-        "ja": "OpenAI は、最も困難な作業向けの新たなフラッグシップモデルとして GPT‑6.3 Astra を発表しました。",
-        "en": "OpenAI is introducing GPT‑6.3 Astra, its new flagship model for the hardest work."
-      },
-      "titles": {
-        "zh": "OpenAI 发布 GPT‑6.3 Astra",
-        "ja": "GPT‑6.3 Astra を発表",
-        "en": "Introducing GPT‑6.3 Astra"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "date": "Sat, 12 Dec 2026 00:11:21 +0000",
-      "category": "model",
-      "published_at": "2026-12-12T09:11:21+09:00",
-      "summaries": {
-        "zh": "Zoox 联合创始人 Tim Kentley-Klay 共同创办的 Hyprlabs 推出可变形配送机器人。该公司表示，其商业模式旨在为客户免除配送费。",
-        "ja": "Zoox の共同創設者 Tim Kentley-Klay 氏が共同設立した Hyprlabs が、形状を変える配送ロボットを発表しました。同社は、顧客の配送料金をなくすビジネスモデルを目指すとしています。",
-        "en": "Hyprlabs, co-founded by Zoox co-founder Tim Kentley-Klay, is working on a shape-shifting delivery robot. The company says its business model aims to eliminate delivery fees for customers."
-      },
-      "titles": {
-        "zh": "Zoox 联合创始人的新项目是可变形配送机器人",
-        "ja": "Zoox共同創設者の新プロジェクトは形状を変える配送ロボット",
-        "en": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "date": "Fri, 11 Dec 2026 20:57:05 +0000",
-      "category": "policy",
-      "published_at": "2026-12-12T05:57:05+09:00",
-      "summaries": {
-        "zh": "SpaceX 正在其数据中心周围修建一堵 64 英尺高的墙。其 Colossus 数据中心此前因被指造成噪音滋扰而遭到诉讼，围墙能否平息投诉仍待观察。",
-        "ja": "SpaceX はデータセンターの周囲に64フィートの壁を建設しています。同社の Colossus データセンターは騒音被害を主張する訴訟の対象となっており、壁が苦情を収めるか注目されています。",
-        "en": "SpaceX is building a 64-foot wall around its data center. Its Colossus data centers have faced lawsuits alleging noise nuisance, raising the question of whether a wall will stop the complaints."
-      },
-      "titles": {
-        "zh": "SpaceX 在数据中心周围修建 64 英尺高墙，能否平息投诉？",
-        "ja": "SpaceX、データセンター周囲に64フィートの壁を建設　苦情は収まるか",
-        "en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "date": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "category": "capital",
-      "published_at": "2026-12-12T01:10:27+09:00",
-      "summaries": {
-        "zh": "受 SpaceX 启发的热泵初创公司 Karman 融资 3.2 亿美元，用于数据中心冷却。该公司称，其可转移 10 兆瓦热量的 HPU 能替代五台传统冷却机组，同时耗电减少 10%。",
-        "ja": "SpaceX に着想を得たヒートポンプのスタートアップ Karman が、データセンター冷却向けに3億2000万ドルを調達しました。同社は、10メガワットの熱を移動できる HPU が従来のチラー5台を置き換え、消費電力を10%削減できると主張しています。",
-        "en": "Karman, a SpaceX-inspired heat pump startup, has raised $320 million to cool data centers. It claims its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-      },
-      "titles": {
-        "zh": "受 SpaceX 启发的热泵初创公司融资 3.2 亿美元冷却数据中心",
-        "ja": "SpaceX着想のヒートポンプ企業、データセンター冷却で3億2000万ドル調達",
-        "en": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "date": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "category": "general",
-      "published_at": "2026-12-12T01:05:06+09:00",
-      "summaries": {
-        "zh": "美国官员正在探索对 AI 实行“软国有化”，但外国公民身份、吸毒和非常规生活方式可能使硅谷部分最受追捧的前沿 AI 研究人员的安全审查变得复杂。",
-        "ja": "米国当局はAIの「ソフトな国有化」を検討していますが、外国籍、薬物使用、型破りなライフスタイルが、シリコンバレーで最も求められるフロンティアAI研究者の一部について、セキュリティクリアランスを複雑にする可能性があります。",
-        "en": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
-      },
-      "titles": {
-        "zh": "性、毒品与安全审查：AI 国有化的麻烦",
-        "ja": "性、薬物、セキュリティクリアランス：AI国有化の難しさ",
-        "en": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Jensen Huang had another bad day in Congress",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "date": "Fri, 11 Dec 2026 15:59:27 +0000",
-      "category": "policy",
-      "published_at": "2026-12-12T00:59:27+09:00",
-      "summaries": {
-        "zh": "Nvidia 首席执行官 Jensen Huang 在国会再次遭遇艰难一天。众议员 Pat Fallon 对记者表示，他不确定这是犯罪活动还是令人难以置信的疏忽，并称“这毫无好处”。",
-        "ja": "Nvidia の Jensen Huang CEO は議会で再び厳しい一日を過ごしました。Pat Fallon 下院議員は記者団に、犯罪行為なのか信じがたい過失なのか分からないとし、「何も良いことはない」と述べました。",
-        "en": "Jensen Huang had another bad day in Congress. Rep. Pat Fallon told reporters he did not know whether it was criminal activity or incredible negligence, adding that it was “just nothing good.”"
-      },
-      "titles": {
-        "zh": "Jensen Huang 在国会又度过艰难一天",
-        "ja": "Jensen Huang氏、議会で再び厳しい一日",
-        "en": "Jensen Huang had another bad day in Congress"
       }
     }
   ]
