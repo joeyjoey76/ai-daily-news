@@ -12,13 +12,13 @@
       "category": "us_china",
       "published_at": "2026-12-13T05:50:56+09:00",
       "summaries": {
-        "zh": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "ja": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "en": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+        "zh": "据报道，Google 可能已暂停与数据标注初创公司 Mercor 的合作。该消息据称与针对 Mercor 在华业务的指控无关。",
+        "ja": "Google は、データラベリングのスタートアップ Mercor との提携を一時停止した可能性があります。この動きは、Mercor の中国事業に関する指摘とは表向き無関係とされています。",
+        "en": "Google may have paused its work with data labeling startup Mercor. The move is ostensibly unrelated to accusations about Mercor's business in China."
       },
       "titles": {
-        "zh": "Google may have paused its work with data labeling startup Mercor",
-        "ja": "Google may have paused its work with data labeling startup Mercor",
+        "zh": "Google 可能已暂停与数据标注初创公司 Mercor 的合作",
+        "ja": "Google、データラベリング企業 Mercor との提携を一時停止か",
         "en": "Google may have paused its work with data labeling startup Mercor"
       }
     },
@@ -31,13 +31,13 @@
       "category": "policy",
       "published_at": "2026-12-13T03:00:00+09:00",
       "summaries": {
-        "zh": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-        "ja": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-        "en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+        "zh": "前 OpenAI 和 Anthropic 安全员工正推动立法，以放缓前沿 AI 的发展。他们担忧实验室内部的竞争压力已削弱确保 AI 安全的努力。",
+        "ja": "OpenAI と Anthropic の元安全担当従業員らが、フロンティアAIの開発を遅らせる法制化を求めています。研究所内部の競争圧力がAIの安全性確保への取り組みを損なっていると懸念しています。",
+        "en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development. They cite concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
       },
       "titles": {
-        "zh": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "ja": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "zh": "前 OpenAI 与 Anthropic 安全人员转向立法者，要求约束前雇主",
+        "ja": "OpenAI・Anthropic の元安全担当者ら、元雇用主の規制を立法者に訴え",
         "en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
       }
     },
@@ -50,13 +50,13 @@
       "category": "general",
       "published_at": "2026-12-13T02:27:55+09:00",
       "summaries": {
-        "zh": "OpenAI reportedly missed most of its revenue targets in November.",
-        "ja": "OpenAI reportedly missed most of its revenue targets in November.",
-        "en": "OpenAI reportedly missed most of its revenue targets in November."
+        "zh": "据报道，OpenAI 收入出现大幅放缓，未能实现 11 月的大部分收入目标。",
+        "ja": "OpenAI の売上高が大幅に鈍化したと報じられています。同社は11月の売上目標の大半を達成できなかったとされています。",
+        "en": "OpenAI reportedly sees a major revenue slowdown. It reportedly missed most of its revenue targets in November."
       },
       "titles": {
-        "zh": "OpenAI reportedly sees major revenue slowdown",
-        "ja": "OpenAI reportedly sees major revenue slowdown",
+        "zh": "据报道 OpenAI 收入大幅放缓",
+        "ja": "OpenAI、売上高が大幅に鈍化と報道",
         "en": "OpenAI reportedly sees major revenue slowdown"
       }
     },
