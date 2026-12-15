@@ -1,234 +1,462 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T18:25:29.542450+09:00",
-  "count": 12,
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T00:19:14.358875+09:00",
+  "count": 24,
   "items": [
     {
       "source": "arXiv cs.AI",
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "link": "https://arxiv.org/abs/2612.17451",
-      "summary": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "model",
-      "published_at": "2026-12-14T14:00:00+09:00",
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "link": "https://arxiv.org/abs/2612.19228",
+      "summary": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "category": "capital",
+      "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "智能体轨迹虽为顺序记录，其程序可能允许不同的动作顺序、重复与修复。研究提出可复用偏序技能（RPOS）概率模型，联合推断技能边界、分配等。",
-        "ja": "エージェントの軌跡は逐次的だが、記録された手順には異なる行動順序や反復、修復が許容されうる。再利用可能な偏順序スキル（RPOS）という確率モデルを提案し、スキルの境界や割り当てなどを共同で推論する。",
-        "en": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. The work introduces Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries and assignments."
+        "zh": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p",
+        "ja": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p",
+        "en": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p"
       },
       "titles": {
-        "zh": "从智能体轨迹学习可复用的偏序技能",
-        "ja": "エージェント軌跡から再利用可能な偏順序スキルを学習",
-        "en": "Learning Reusable Partial-Order Skills from Agent Traces"
+        "zh": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "ja": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "en": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale"
       }
     },
     {
       "source": "arXiv cs.AI",
-      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-      "link": "https://arxiv.org/abs/2612.17741",
-      "summary": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracin",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching",
+      "link": "https://arxiv.org/abs/2603.11051",
+      "summary": "arXiv:2603.11051v3 Announce Type: replace-cross \nAbstract: We release OpenSanctions Pairs, the first large-scale public benchmark for entity matching on sanctions and OSINT data. The dataset includes 755,540 expert-labeled pairs over 1 million entities, aggregated from 293 source datasets across 45",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
       "category": "model",
-      "published_at": "2026-12-14T14:00:00+09:00",
+      "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "研究提出 SwingState，一个面向 AI 预测智能体的能力与安全基准。它以预测市场价格反映的集体判断评估预测准确性，并支持人类监督与控制。",
-        "ja": "AI予測エージェント向けの能力・安全性ベンチマーク「SwingState」を提案する。予測市場の価格に反映される集合知に対して予測精度を評価し、人間による監督と制御を可能にする。",
-        "en": "SwingState is introduced as a capability and safety benchmark for AI forecasting agents. It evaluates forecast accuracy against the collective judgment reflected in prediction market prices and enables human oversight and control."
+        "zh": "arXiv:2603.11051v3 Announce Type: replace-cross \nAbstract: We release OpenSanctions Pairs, the first large-scale public benchmark for entity matching on sanctions and OSINT data. The dataset includes 755,540 expert-labeled pairs over 1 million entities, aggregated from 293 source datasets across 45",
+        "ja": "arXiv:2603.11051v3 Announce Type: replace-cross \nAbstract: We release OpenSanctions Pairs, the first large-scale public benchmark for entity matching on sanctions and OSINT data. The dataset includes 755,540 expert-labeled pairs over 1 million entities, aggregated from 293 source datasets across 45",
+        "en": "arXiv:2603.11051v3 Announce Type: replace-cross \nAbstract: We release OpenSanctions Pairs, the first large-scale public benchmark for entity matching on sanctions and OSINT data. The dataset includes 755,540 expert-labeled pairs over 1 million entities, aggregated from 293 source datasets across 45"
       },
       "titles": {
-        "zh": "SwingState：基准测试 AI 预测者如何搜索、修订与做出决策",
-        "ja": "SwingState：AI予測者が探索・修正・決定する過程を評価するベンチマーク",
-        "en": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
+        "zh": "OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching",
+        "ja": "OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching",
+        "en": "OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching"
       }
     },
     {
       "source": "arXiv cs.AI",
-      "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
-      "link": "https://arxiv.org/abs/2612.17996",
-      "summary": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Hai",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "link": "https://arxiv.org/abs/2612.19215",
+      "summary": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
       "category": "model",
-      "published_at": "2026-12-14T14:00:00+09:00",
+      "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "多智能体电子病历系统常将病历阅读、下单与审核分给不同智能体，使执行写入策略的智能体可能缺乏所需证据。研究使用 MedAgentBench 评估一个多智能体流水线。",
-        "ja": "マルチエージェント電子カルテ（EHR）システムではカルテ閲覧・オーダー・レビューが分担され、書き込みポリシーを適用するエージェントが必要な証拠を欠く場合がある。MedAgentBenchを用いてマルチエージェント・パイプラインを評価する。",
-        "en": "Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the needed evidence. Using MedAgentBench, the study evaluates a multi-agent pipeline."
+        "zh": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi",
+        "ja": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi",
+        "en": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi"
       },
       "titles": {
-        "zh": "多智能体电子病历工作流中的策略放置与证据访问",
-        "ja": "マルチエージェントEHRワークフローにおけるポリシー配置と証拠アクセス",
-        "en": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows"
+        "zh": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+        "ja": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+        "en": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations"
       }
     },
     {
       "source": "arXiv cs.AI",
-      "title": "Ontology-Driven Agents for Industrial Asset Operations",
-      "link": "https://arxiv.org/abs/2612.18004",
-      "summary": "arXiv:2612.18004v1 Announce Type: new \nAbstract: Large language model (LLM) agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories. When operational records remain fragmented behind flat",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+      "link": "https://arxiv.org/abs/2612.19445",
+      "summary": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yi",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
       "category": "model",
-      "published_at": "2026-12-14T14:00:00+09:00",
+      "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "面向工业资产运营的大语言模型智能体需联合推理设备层级、高频传感器遥测、故障模式映射与维护历史，而运营记录常碎片化分布。研究围绕本体驱动的智能体展开。",
-        "ja": "産業資産運用向けの大規模言語モデル・エージェントは、設備階層、高頻度センサーテレメトリ、故障モードの対応付け、保守履歴を共同で推論する必要があるが、運用記録は断片化しがちである。オントロジー駆動エージェントを扱う。",
-        "en": "Large language model agents for industrial asset operations must reason jointly over equipment hierarchies, high-frequency sensor telemetry, failure-mode mappings, and maintenance histories, while operational records remain fragmented. The work focuses on ontology-driven agents."
+        "zh": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yi",
+        "ja": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yi",
+        "en": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yi"
       },
       "titles": {
-        "zh": "面向工业资产运营的本体驱动智能体",
-        "ja": "産業資産運用のためのオントロジー駆動エージェント",
-        "en": "Ontology-Driven Agents for Industrial Asset Operations"
+        "zh": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+        "ja": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+        "en": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why"
       }
     },
     {
       "source": "arXiv cs.AI",
-      "title": "An Epistemic First-Order Modal Logic for Actual Causality",
-      "link": "https://arxiv.org/abs/2612.18425",
-      "summary": "arXiv:2612.18425v1 Announce Type: new \nAbstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a",
-      "date": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "general",
-      "published_at": "2026-12-14T14:00:00+09:00",
-      "summaries": {
-        "zh": "研究提出一种用于实际因果关系推理的认知一阶模态逻辑。与此前在语言中使用二阶逻辑构造的方法不同，该方法建立在一阶模态逻辑 ES 之上。",
-        "ja": "実際の因果関係を推論するための認識的一階モーダル論理を提案する。二階論理の構成を用いた従来の試みとは異なり、一階モーダル論理ESを基盤とする。",
-        "en": "The paper introduces an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions, the approach builds on the first-order modal logic ES."
-      },
-      "titles": {
-        "zh": "一种用于实际因果关系的认知一阶模态逻辑",
-        "ja": "実際の因果関係のための認識的一階モーダル論理",
-        "en": "An Epistemic First-Order Modal Logic for Actual Causality"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "date": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+      "link": "https://arxiv.org/abs/2612.19557",
+      "summary": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atom",
+      "date": "Tue, 15 Dec 2026 00:00:00 -0500",
       "category": "model",
-      "published_at": "2026-12-14T06:51:05+09:00",
+      "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "Apple 将以一连串新产品迎接 iPhone 20 周年，2027 年可能推出智能眼镜和众多 iPhone。",
-        "ja": "AppleはiPhoneの20周年を一連の新製品で迎え、2027年にスマートグラスと多くのiPhoneを発売する可能性がある。",
-        "en": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, and in 2027 could launch smart glasses and many iPhones."
+        "zh": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atom",
+        "ja": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atom",
+        "en": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atom"
       },
       "titles": {
-        "zh": "2027 年，Apple 可能推出智能眼镜和众多 iPhone",
-        "ja": "2027年、Appleはスマートグラスと多くのiPhoneを発売する可能性",
-        "en": "In 2027, Apple could launch smart glasses and so many iPhones"
+        "zh": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+        "ja": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+        "en": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science"
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "date": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "source": "OpenAI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-14T09:00:00+09:00",
+      "summaries": {
+        "zh": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+        "ja": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+        "en": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+      },
+      "titles": {
+        "zh": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "ja": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "en": "At CodeRabbit, a designer turns ideas into software with Codex"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary": "",
+      "date": "Tue, 15 Dec 2026 15:13:08 GMT",
       "category": "model",
-      "published_at": "2026-12-14T04:33:17+09:00",
+      "published_at": "2026-12-16T00:13:08+09:00",
       "summaries": {
-        "zh": "Anthropic 向 490,074 名 Claude 与 Claude Code 用户询问 AI 如何影响他们的生活以及他们对公司的期望，用户最大的诉求是 AI 安全。",
-        "ja": "Anthropicは490,074人のClaudeおよびClaude Codeユーザーに、AIが生活にどう影響したかと同社への要望を尋ねた。ユーザーの最大の要望はAI安全性だった。",
-        "en": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company, and users' biggest request is AI safety."
+        "zh": "",
+        "ja": "",
+        "en": ""
       },
       "titles": {
-        "zh": "Claude 用户最大的诉求是 AI 安全",
-        "ja": "Claudeユーザーの最大の要望はAI安全性",
-        "en": "Claude users’ biggest request is AI safety"
+        "zh": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "ja": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
       }
     },
     {
       "source": "TechCrunch AI",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "date": "Sun, 13 Dec 2026 16:00:00 +0000",
-      "category": "general",
-      "published_at": "2026-12-14T01:00:00+09:00",
-      "summaries": {
-        "zh": "这些视频呼应了在极右政治运动周围挥之不去的维京风格意象，网上流传的 AI 维京低质内容背后还有更多值得关注之处。",
-        "ja": "これらの動画は、極右政治運動の周辺に残るバイキング風のイメージと響き合っており、ネットに広がるAIバイキング系低品質コンテンツにはさらなる背景がある。",
-        "en": "These videos echo Viking-inspired imagery that lingers around far-right political movements, and there is more to the AI viking slop circulating the internet."
-      },
-      "titles": {
-        "zh": "网上流传的 AI 维京低质内容背后还有更多",
-        "ja": "ネットに広がるAIバイキング系低品質コンテンツの背景",
-        "en": "There’s more to the AI viking slop that’s circulating the internet"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
-      "category": "general",
-      "published_at": "2026-12-14T00:00:00+09:00",
-      "summaries": {
-        "zh": "研究人员发现了一种不寻常的工具，可能有助于对抗日益增长的 AI 驱动网络攻击威胁，《俄罗斯方块》等电子游戏可阻碍此类攻击。",
-        "ja": "研究者は、AIを活用したサイバー攻撃の増大する脅威に対抗するのに役立ちうる意外な手段を特定した。テトリスのようなビデオゲームがそうした攻撃を妨げうるという。",
-        "en": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks, finding that video games like Tetris can hinder such attacks."
-      },
-      "titles": {
-        "zh": "研究发现《俄罗斯方块》等电子游戏可阻碍 AI 网络攻击",
-        "ja": "テトリスのようなゲームがAIサイバー攻撃を妨げうると研究者が発見",
-        "en": "Researchers found that video games like Tetris can hinder AI cyberattacks"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "date": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "date": "Tue, 15 Dec 2026 15:11:14 +0000",
       "category": "us_china",
-      "published_at": "2026-12-13T05:50:56+09:00",
+      "published_at": "2026-12-16T00:11:14+09:00",
       "summaries": {
-        "zh": "Google 可能已暂停与数据标注初创公司 Mercor 的合作。该消息表面上与有关 Mercor 在华业务的指控无关。",
-        "ja": "GoogleはデータラベリングのスタートアップMercorとの協業を一時停止した可能性がある。この報道は、Mercorの中国事業に関する非難とは表向き無関係とされる。",
-        "en": "Google may have paused its work with data labeling startup Mercor. The news is ostensibly unrelated to accusations about Mercor's business in China."
+        "zh": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+        "ja": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+        "en": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws."
       },
       "titles": {
-        "zh": "Google 可能已暂停与数据标注初创公司 Mercor 的合作",
-        "ja": "Google、データラベリング企業Mercorとの協業を一時停止した可能性",
-        "en": "Google may have paused its work with data labeling startup Mercor"
+        "zh": "Nvidia reportedly pauses AI chip shipments to China",
+        "ja": "Nvidia reportedly pauses AI chip shipments to China",
+        "en": "Nvidia reportedly pauses AI chip shipments to China"
       }
     },
     {
       "source": "TechCrunch AI",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "date": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "category": "capital",
+      "published_at": "2026-12-15T23:00:00+09:00",
+      "summaries": {
+        "zh": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+        "ja": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+        "en": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+      },
+      "titles": {
+        "zh": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "ja": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "en": "Freebuff raises $15M as it bets ads can pay for free AI tools"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "date": "Tue, 15 Dec 2026 12:41:58 +0000",
       "category": "policy",
-      "published_at": "2026-12-13T03:00:00+09:00",
+      "published_at": "2026-12-15T21:41:58+09:00",
       "summaries": {
-        "zh": "OpenAI 与 Anthropic 的前安全员工正推动立法以放缓前沿 AI 开发，理由是实验室内部的竞争压力削弱了确保 AI 安全的努力。",
-        "ja": "OpenAIとAnthropicの元安全性担当従業員は、最先端AI開発を減速させる立法を推進している。研究所内部の競争圧力がAI安全性確保の取り組みを損なってきたと指摘する。",
-        "en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+        "zh": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "ja": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "en": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
       },
       "titles": {
-        "zh": "OpenAI 与 Anthropic 前安全人员转向立法者以约束前雇主",
-        "ja": "OpenAIとAnthropicの元安全性担当者、元雇用主を抑えるため立法者に働きかけ",
-        "en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+        "zh": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "ja": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
       }
     },
     {
       "source": "TechCrunch AI",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "date": "Sat, 12 Dec 2026 17:27:55 +0000",
-      "category": "general",
-      "published_at": "2026-12-13T02:27:55+09:00",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "date": "Tue, 15 Dec 2026 12:24:20 +0000",
+      "category": "model",
+      "published_at": "2026-12-15T21:24:20+09:00",
       "summaries": {
-        "zh": "据报 OpenAI 营收大幅放缓，未能达成 11 月的大多数营收目标。",
-        "ja": "OpenAIは売上高が大幅に減速し、11月の売上目標の大部分を達成できなかったと報じられている。",
-        "en": "OpenAI reportedly sees a major revenue slowdown and missed most of its revenue targets in November."
+        "zh": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+        "ja": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+        "en": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store."
       },
       "titles": {
-        "zh": "据报 OpenAI 营收大幅放缓",
-        "ja": "OpenAI、売上高の大幅な減速が報じられる",
-        "en": "OpenAI reportedly sees major revenue slowdown"
+        "zh": "Claude now lets you create widgets on iOS and Android",
+        "ja": "Claude now lets you create widgets on iOS and Android",
+        "en": "Claude now lets you create widgets on iOS and Android"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "category": "general",
+      "published_at": "2026-12-15T21:00:00+09:00",
+      "summaries": {
+        "zh": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+        "ja": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+        "en": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+      },
+      "titles": {
+        "zh": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "ja": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "en": "Neuralwatt says it can double inference capacity without new power plants — here’s how"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "date": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-15T15:00:00+09:00",
+      "summaries": {
+        "zh": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "ja": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "en": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+      },
+      "titles": {
+        "zh": "AI use is accelerating. So is the gap between companies.",
+        "ja": "AI use is accelerating. So is the gap between companies.",
+        "en": "AI use is accelerating. So is the gap between companies."
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "date": "Tue, 15 Dec 2026 00:46:47 +0000",
+      "category": "general",
+      "published_at": "2026-12-15T09:46:47+09:00",
+      "summaries": {
+        "zh": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+        "ja": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+        "en": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+      },
+      "titles": {
+        "zh": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "ja": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "date": "Mon, 14 Dec 2026 20:41:52 +0000",
+      "category": "capital",
+      "published_at": "2026-12-15T05:41:52+09:00",
+      "summaries": {
+        "zh": "Perplexity's pivot to enterprise AI is working.",
+        "ja": "Perplexity's pivot to enterprise AI is working.",
+        "en": "Perplexity's pivot to enterprise AI is working."
+      },
+      "titles": {
+        "zh": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "ja": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "en": "Perplexity raises at $35B valuation with participation from Nvidia"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "date": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-15T05:00:00+09:00",
+      "summaries": {
+        "zh": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+        "ja": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+        "en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+      },
+      "titles": {
+        "zh": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "ja": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "date": "Mon, 14 Dec 2026 19:38:11 +0000",
+      "category": "model",
+      "published_at": "2026-12-15T04:38:11+09:00",
+      "summaries": {
+        "zh": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "ja": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "en": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+      },
+      "titles": {
+        "zh": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "ja": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "en": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-15T03:00:00+09:00",
+      "summaries": {
+        "zh": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "ja": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "en": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+      },
+      "titles": {
+        "zh": "Meet Skydive",
+        "ja": "Meet Skydive",
+        "en": "Meet Skydive"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-15T03:00:00+09:00",
+      "summaries": {
+        "zh": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "ja": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+      },
+      "titles": {
+        "zh": "Is insurance the answer?",
+        "ja": "Is insurance the answer?",
+        "en": "Is insurance the answer?"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "date": "Mon, 14 Dec 2026 17:00:04 +0000",
+      "category": "model",
+      "published_at": "2026-12-15T02:00:04+09:00",
+      "summaries": {
+        "zh": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+        "ja": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+        "en": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+      },
+      "titles": {
+        "zh": "The free Gemini Agent begins rolling out in Gemini app today",
+        "ja": "The free Gemini Agent begins rolling out in Gemini app today",
+        "en": "The free Gemini Agent begins rolling out in Gemini app today"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "date": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-14T21:00:00+09:00",
+      "summaries": {
+        "zh": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "ja": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+      },
+      "titles": {
+        "zh": "Preserving human understanding in the age of superintelligence",
+        "ja": "Preserving human understanding in the age of superintelligence",
+        "en": "Preserving human understanding in the age of superintelligence"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-14T09:00:00+09:00",
+      "summaries": {
+        "zh": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "ja": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "en": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+      },
+      "titles": {
+        "zh": "How teams across MIXI build software with Codex",
+        "ja": "How teams across MIXI build software with Codex",
+        "en": "How teams across MIXI build software with Codex"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-14T09:00:00+09:00",
+      "summaries": {
+        "zh": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "ja": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      },
+      "titles": {
+        "zh": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "ja": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "en": "Ollive AI keeps agents in check with the Decisions API and Codex"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "date": "Mon, 14 Dec 2026 12:00:59 +0000",
+      "category": "general",
+      "published_at": "2026-12-14T21:00:59+09:00",
+      "summaries": {
+        "zh": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+        "ja": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+        "en": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+      },
+      "titles": {
+        "zh": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "ja": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "en": "AI vultures devour remains of bankrupt companies and feast on employee data"
       }
     }
   ]
