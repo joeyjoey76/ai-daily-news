@@ -12,13 +12,13 @@
       "category": "capital",
       "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p",
-        "ja": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p",
-        "en": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p"
+        "zh": "研究者提出 2.4 亿参数语言模型 Sphota-240M，主张将意义维护为显式、持续演化的计算状态，而非 token 序列的副产物。",
+        "ja": "研究者は2億4000万パラメータの言語モデルSphota-240Mを提案し、意味をトークン列の副産物ではなく、明示的で進化し続ける計算状態として保持すべきだと主張している。",
+        "en": "Researchers present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than a by-product of the token sequence."
       },
       "titles": {
-        "zh": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-        "ja": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "zh": "Sphota-240M 技术报告：十亿参数以下规模的意义优先语言建模",
+        "ja": "Sphota-240M技術レポート：10億パラメータ未満規模の意味優先言語モデリング",
         "en": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale"
       }
     },
@@ -31,13 +31,13 @@
       "category": "model",
       "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2603.11051v3 Announce Type: replace-cross \nAbstract: We release OpenSanctions Pairs, the first large-scale public benchmark for entity matching on sanctions and OSINT data. The dataset includes 755,540 expert-labeled pairs over 1 million entities, aggregated from 293 source datasets across 45",
-        "ja": "arXiv:2603.11051v3 Announce Type: replace-cross \nAbstract: We release OpenSanctions Pairs, the first large-scale public benchmark for entity matching on sanctions and OSINT data. The dataset includes 755,540 expert-labeled pairs over 1 million entities, aggregated from 293 source datasets across 45",
-        "en": "arXiv:2603.11051v3 Announce Type: replace-cross \nAbstract: We release OpenSanctions Pairs, the first large-scale public benchmark for entity matching on sanctions and OSINT data. The dataset includes 755,540 expert-labeled pairs over 1 million entities, aggregated from 293 source datasets across 45"
+        "zh": "OpenSanctions Pairs 是首个面向制裁与开源情报数据的实体匹配大规模公开基准，包含 755,540 对专家标注样本、覆盖逾 100 万个实体，汇集自 293 个源数据集。",
+        "ja": "OpenSanctions Pairsは、制裁・OSINTデータにおけるエンティティマッチング向けの初の大規模公開ベンチマークで、100万件超のエンティティに対する専門家ラベル付き755,540ペアを含み、293のソースデータセットから集約されている。",
+        "en": "OpenSanctions Pairs is the first large-scale public benchmark for entity matching on sanctions and OSINT data, with 755,540 expert-labeled pairs over 1 million entities aggregated from 293 source datasets."
       },
       "titles": {
-        "zh": "OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching",
-        "ja": "OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching",
+        "zh": "OpenSanctions Pairs：用于成对实体匹配的大规模数据集",
+        "ja": "OpenSanctions Pairs：ペアワイズ・エンティティマッチングの大規模データセット",
         "en": "OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching"
       }
     },
@@ -50,13 +50,13 @@
       "category": "model",
       "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi",
-        "ja": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi",
-        "en": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi"
+        "zh": "研究团队开发了 EXAMCHECKER，一套基于大语言模型的数学入学考试题目审核支持系统；它将审核分阶段进行，控制各阶段可用的信息，并记录输入、输出与执行过程。",
+        "ja": "研究チームは、数学入試問題向けのLLMベース審査支援システムEXAMCHECKERを開発した。審査を段階に分け、各段階で利用できる情報を制御し、入力・出力・実行を記録する。",
+        "en": "Researchers developed EXAMCHECKER, an LLM-based review support system for mathematics entrance examination problems that divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution."
       },
       "titles": {
-        "zh": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-        "ja": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+        "zh": "基于大语言模型的大学数学入学考试审核支持系统：开发与实证评估",
+        "ja": "大学数学入試向けLLMベース審査支援システムの開発と実証評価",
         "en": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations"
       }
     },
@@ -69,13 +69,13 @@
       "category": "model",
       "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yi",
-        "ja": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yi",
-        "en": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yi"
+        "zh": "文章指出，AI 证明著名猜想的成果多来自最强系统在知名问题上的表现，并不能说明公开可用的智能体在多大程度上能推进一个领域的开放问题、哪些问题更可能取得进展。",
+        "ja": "AIが著名な予想を証明した成果は最強のシステムによる目立つ問題での結果が多く、公開利用可能なエージェントが分野の未解決問題をどれほど前進させられるか、どの問題が進展しやすいかを示すものではないと論じている。",
+        "en": "The paper argues that AI proofs of celebrated conjectures come from the strongest systems on prominent problems and do not show how often publicly available agents improve a field's open problems or which ones will yield progress."
       },
       "titles": {
-        "zh": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
-        "ja": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+        "zh": "AI 辅助数学发现的剖析：什么有效、什么失败、为何如此",
+        "ja": "AI支援による数学的発見の解剖：何が効き、何が失敗し、なぜか",
         "en": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why"
       }
     },
@@ -88,13 +88,13 @@
       "category": "model",
       "published_at": "2026-12-15T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atom",
-        "ja": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atom",
-        "en": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atom"
+        "zh": "AIMS-Matter 是一个 AI 智能体，让研究者用自然语言设置并运行第一性原理计算；大语言模型负责理解用户请求、规划工作流，并调用专用工具构建原子结构等。",
+        "ja": "AIMS-Matterは、研究者が自然言語で第一原理計算を設定・実行できるAIエージェントである。LLMがユーザーの要求を解釈してワークフローを計画し、専門ツールを呼び出して原子構造などを構築する。",
+        "en": "AIMS-Matter is an AI agent that lets researchers use natural language to set up and run first-principles calculations, with an LLM interpreting requests, planning workflows, and calling specialized tools to build atomic structures."
       },
       "titles": {
-        "zh": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
-        "ja": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+        "zh": "AIMS-Matter：面向材料科学第一性原理计算的 AI 智能体",
+        "ja": "AIMS-Matter：材料科学の第一原理計算のためのAIエージェント",
         "en": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science"
       }
     },
@@ -107,13 +107,13 @@
       "category": "industry",
       "published_at": "2026-12-14T09:00:00+09:00",
       "summaries": {
-        "zh": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-        "ja": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-        "en": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+        "zh": "CodeRabbit 的 Isabella Wang 使用 Codex 将设计一路推进到生产环境，从她的第一个拉取请求到一款深受客户喜爱的动画。",
+        "ja": "CodeRabbitのIsabella Wangは、初めてのプルリクエストから顧客に好評のアニメーションまで、Codexを使ってデザインを本番環境まで届けている。",
+        "en": "At CodeRabbit, Isabella Wang uses Codex to take her designs all the way to production, from her first pull request to an animation that customers love."
       },
       "titles": {
-        "zh": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "ja": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "zh": "在 CodeRabbit，一位设计师用 Codex 把想法变成软件",
+        "ja": "CodeRabbitで、デザイナーがCodexでアイデアをソフトウェアに変える",
         "en": "At CodeRabbit, a designer turns ideas into software with Codex"
       }
     },
@@ -126,13 +126,13 @@
       "category": "model",
       "published_at": "2026-12-16T00:13:08+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍如何构建稳健且适配特定领域的表格基础模型。",
+        "ja": "本記事は、堅牢でドメインに適応した表形式基盤モデルの構築について紹介している。",
+        "en": "This post covers building robust and domain-adapted tabular foundation models."
       },
       "titles": {
-        "zh": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "ja": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "zh": "构建稳健且适配领域的表格基础模型",
+        "ja": "堅牢でドメイン適応した表形式基盤モデルの構築",
         "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
       }
     },
@@ -145,13 +145,13 @@
       "category": "us_china",
       "published_at": "2026-12-16T00:11:14+09:00",
       "summaries": {
-        "zh": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-        "ja": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-        "en": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws."
+        "zh": "据报 Nvidia 正在暂停向中国交付多款 AI 芯片，尽管按现行美国出口管制法规，这些芯片在技术上仍被允许销售。",
+        "ja": "Nvidiaは、現行の米国の輸出管理法では技術的に販売が認められているにもかかわらず、複数のAIチップの中国への出荷を一時停止していると報じられている。",
+        "en": "Nvidia is reportedly pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws."
       },
       "titles": {
-        "zh": "Nvidia reportedly pauses AI chip shipments to China",
-        "ja": "Nvidia reportedly pauses AI chip shipments to China",
+        "zh": "据报 Nvidia 暂停向中国交付 AI 芯片",
+        "ja": "Nvidia、中国へのAIチップ出荷を一時停止か",
         "en": "Nvidia reportedly pauses AI chip shipments to China"
       }
     },
@@ -164,13 +164,13 @@
       "category": "capital",
       "published_at": "2026-12-15T23:00:00+09:00",
       "summaries": {
-        "zh": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-        "ja": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-        "en": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+        "zh": "获 Y Combinator 支持的 Freebuff 完成 1500 万美元融资，押注广告收入可以支撑免费 AI 工具；该公司称其拥有 100 万用户，年化收入运行率达 750 万美元。",
+        "ja": "Y Combinator支援のFreebuffが1500万ドルを調達し、広告収入で無料AIツールを支える方針を打ち出した。同社はユーザー100万人、年間ランレート750万ドルだとしている。",
+        "en": "Y Combinator-backed Freebuff raised $15 million betting ads can pay for free AI tools, saying it has 1 million users and a $7.5 million annual run rate."
       },
       "titles": {
-        "zh": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-        "ja": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "zh": "Freebuff 融资 1500 万美元，押注广告能为免费 AI 工具买单",
+        "ja": "Freebuff、広告で無料AIツールを支える賭けに1500万ドル調達",
         "en": "Freebuff raises $15M as it bets ads can pay for free AI tools"
       }
     },
@@ -183,13 +183,13 @@
       "category": "policy",
       "published_at": "2026-12-15T21:41:58+09:00",
       "summaries": {
-        "zh": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-        "ja": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-        "en": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+        "zh": "英国竞争与市场管理局（CMA）表示，在其调查持续期间，Meta 必须允许 rival AI 智能体在 WhatsApp 上接入，此前 WhatsApp 曾封锁 Instinct。",
+        "ja": "英国競争・市場庁（CMA）は、調査が続く間、MetaはWhatsApp上で競合エージェントを許可しなければならないと述べた。WhatsAppは以前Instinctを遮断していた。",
+        "en": "The UK's CMA said Meta has to allow rival AI agents on WhatsApp while its investigation continues, after WhatsApp blocked Instinct."
       },
       "titles": {
-        "zh": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-        "ja": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "zh": "英国 CMA 在 WhatsApp 封锁 Instinct 后下令其允许其他 AI 智能体接入",
+        "ja": "英CMA、Instinctを遮断したWhatsAppに他AIエージェントの許可を命令",
         "en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
       }
     },
@@ -202,13 +202,13 @@
       "category": "model",
       "published_at": "2026-12-15T21:24:20+09:00",
       "summaries": {
-        "zh": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-        "ja": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-        "en": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store."
+        "zh": "Claude 现允许用户为 iOS 和 Android 设备创建自定义小部件，这类小部件本质上是在设备上运行、无需提交到应用商店的迷你应用。",
+        "ja": "ClaudeはiOSとAndroidデバイス向けにカスタムウィジェットを作成できるようになった。ウィジェットはデバイス上で動作し、アプリストアへの提出が不要なミニアプリである。",
+        "en": "Claude now lets users create custom widgets for iOS and Android devices — essentially mini-apps that run on the device without needing to be submitted to an app store."
       },
       "titles": {
-        "zh": "Claude now lets you create widgets on iOS and Android",
-        "ja": "Claude now lets you create widgets on iOS and Android",
+        "zh": "Claude 现可在 iOS 和 Android 上创建小部件",
+        "ja": "Claude、iOSとAndroidでウィジェット作成が可能に",
         "en": "Claude now lets you create widgets on iOS and Android"
       }
     },
@@ -221,13 +221,13 @@
       "category": "general",
       "published_at": "2026-12-15T21:00:00+09:00",
       "summaries": {
-        "zh": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-        "ja": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-        "en": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+        "zh": "Neuralwatt 开发了软件，称可让现有数据中心在不增加额外电力的情况下处理两倍的推理工作量。",
+        "ja": "Neuralwattは、追加の電力なしに既存のデータセンターで2倍の推論を処理できるとするソフトウェアを開発したと述べている。",
+        "en": "Neuralwatt has built software it says can let today's data centers handle twice as much inference without needing additional power."
       },
       "titles": {
-        "zh": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-        "ja": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "zh": "Neuralwatt 称无需新建电厂即可让推理容量翻倍——其做法如下",
+        "ja": "Neuralwatt、新規発電所なしで推論容量を倍増できると主張",
         "en": "Neuralwatt says it can double inference capacity without new power plants — here’s how"
       }
     },
@@ -240,13 +240,13 @@
       "category": "industry",
       "published_at": "2026-12-15T15:00:00+09:00",
       "summaries": {
-        "zh": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-        "ja": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-        "en": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+        "zh": "OpenAI 指出，2026 年企业 AI 使用量增长逾一倍，智能体遍及各行各业；报告介绍了领先企业如何与 AI 协作，以及如何为 2027 年的智能体化企业做准备。",
+        "ja": "OpenAIによると、2026年に企業のAI利用は2倍超に増え、エージェントが各業界に広がった。先進企業がAIとどう働くか、2027年のエージェンティック企業にどう備えるかを紹介している。",
+        "en": "OpenAI says enterprise AI use more than doubled in 2026 and agents spread across industries, showing how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
       },
       "titles": {
-        "zh": "AI use is accelerating. So is the gap between companies.",
-        "ja": "AI use is accelerating. So is the gap between companies.",
+        "zh": "AI 应用正在加速，企业之间的差距也在扩大",
+        "ja": "AI活用は加速している。企業間の格差も広がっている",
         "en": "AI use is accelerating. So is the gap between companies."
       }
     },
@@ -259,13 +259,13 @@
       "category": "general",
       "published_at": "2026-12-15T09:46:47+09:00",
       "summaries": {
-        "zh": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-        "ja": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-        "en": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+        "zh": "Oracle 称其 AI 基础设施建设的资金已全额落实至 2030 年；但报道指出，其剩余履约义务仍显示资本支出与收入之间的差距。",
+        "ja": "OracleはAIインフラ構築の資金が2030年まで全額確保されていると主張している。一方で、その残存履行義務は設備投資と収益の隔たりを示していると報じられている。",
+        "en": "Oracle says it is 'fully funded' through 2030 for its AI build-out, though its remaining performance obligations illustrate the gap between capital expenditures and revenue."
       },
       "titles": {
-        "zh": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-        "ja": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "zh": "Oracle 不理会 AI 看空者，称其 AI 建设资金已全额落实至 2030 年",
+        "ja": "Oracle、AI悲観論を一蹴し2030年までAI構築資金は確保済みと主張",
         "en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out"
       }
     },
@@ -278,13 +278,13 @@
       "category": "capital",
       "published_at": "2026-12-15T05:41:52+09:00",
       "summaries": {
-        "zh": "Perplexity's pivot to enterprise AI is working.",
-        "ja": "Perplexity's pivot to enterprise AI is working.",
-        "en": "Perplexity's pivot to enterprise AI is working."
+        "zh": "Perplexity 以 350 亿美元估值完成新一轮融资，Nvidia 参与投资；报道称其向企业级 AI 的转型正在奏效。",
+        "ja": "PerplexityがNvidiaの参加を得て350億ドルの評価額で資金調達を行った。企業向けAIへの転換が奏功していると報じられている。",
+        "en": "Perplexity raised funding at a $35 billion valuation with participation from Nvidia, as its pivot to enterprise AI is working."
       },
       "titles": {
-        "zh": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "ja": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "zh": "Perplexity 以 350 亿美元估值融资，Nvidia 参与投资",
+        "ja": "Perplexity、Nvidia参加で350億ドル評価の資金調達",
         "en": "Perplexity raises at $35B valuation with participation from Nvidia"
       }
     },
@@ -297,13 +297,13 @@
       "category": "general",
       "published_at": "2026-12-15T05:00:00+09:00",
       "summaries": {
-        "zh": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-        "ja": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-        "en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+        "zh": "OpenAI 与 NORAD 在 Holiday Workshop 中推出三项节日活动：给精灵装扮、设计自己的玩具，或为经典节日故事加入自己的创意。",
+        "ja": "OpenAIとNORADはHoliday Workshopで3つの祝日アクティビティを提供する。エルフの着せ替え、自分の玩具のデザイン、古典的な祝日の物語への自分なりのアレンジである。",
+        "en": "OpenAI and NORAD offer three holiday activities in the Holiday Workshop: dress up an elf, design your own toy, or put your own spin on a classic holiday story."
       },
       "titles": {
-        "zh": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-        "ja": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "zh": "OpenAI 与 NORAD 为“NORAD 追踪圣诞老人”增添节日魔力",
+        "ja": "OpenAIとNORAD、「NORAD Tracks Santa」に祝日の魔法を追加",
         "en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
       }
     },
@@ -316,13 +316,13 @@
       "category": "model",
       "published_at": "2026-12-15T04:38:11+09:00",
       "summaries": {
-        "zh": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-        "ja": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-        "en": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+        "zh": "OpenAI 的 Skydive 允许用户直接对 OpenAI 模型说话来控制电脑，提供高速的语音控制电脑操作体验。",
+        "ja": "OpenAIのSkydiveは、OpenAIのモデルに直接話しかけることでコンピュータを制御でき、高速な音声制御のコンピュータ操作を提供する。",
+        "en": "OpenAI's Skydive offers high-speed voice-controlled computer use, allowing users to control their computer by speaking to OpenAI's models directly."
       },
       "titles": {
-        "zh": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-        "ja": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "zh": "OpenAI 的 Skydive 提供高速语音控制的电脑操作",
+        "ja": "OpenAIのSkydive、高速な音声制御のコンピュータ操作を提供",
         "en": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
       }
     },
@@ -335,13 +335,13 @@
       "category": "model",
       "published_at": "2026-12-15T03:00:00+09:00",
       "summaries": {
-        "zh": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-        "ja": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-        "en": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+        "zh": "Skydive 让 ChatGPT 实时查看并操作用户的 Mac；用户可通过打字或语音发出指令，并在其工作过程中加以引导。",
+        "ja": "SkydiveはChatGPTがユーザーのMacをリアルタイムで見て操作できるようにする。テキストまたは音声で指示を与え、作業中もガイドできる。",
+        "en": "Skydive lets ChatGPT see and operate your Mac in real time; give it typed or voice instructions and guide it while it works."
       },
       "titles": {
-        "zh": "Meet Skydive",
-        "ja": "Meet Skydive",
+        "zh": "认识 Skydive",
+        "ja": "Skydiveの紹介",
         "en": "Meet Skydive"
       }
     },
@@ -354,13 +354,13 @@
       "category": "industry",
       "published_at": "2026-12-15T03:00:00+09:00",
       "summaries": {
-        "zh": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-        "ja": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "zh": "Dean Ball 探讨保险公司如何利用独立评估，为研究实验室内部前沿 AI 智能体失去控制的风险定价。",
+        "ja": "Dean Ballは、保険会社が独立評価を用いて、研究ラボ内のフロンティアAIエージェントが制御を失うリスクをどう価格付けできるかを論じている。",
         "en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
       },
       "titles": {
-        "zh": "Is insurance the answer?",
-        "ja": "Is insurance the answer?",
+        "zh": "保险是答案吗？",
+        "ja": "保険が答えになるのか？",
         "en": "Is insurance the answer?"
       }
     },
@@ -373,13 +373,13 @@
       "category": "model",
       "published_at": "2026-12-15T02:00:04+09:00",
       "summaries": {
-        "zh": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-        "ja": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-        "en": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+        "zh": "免费版 Gemini Agent 今日开始在 Gemini 应用中推出，它存在于一个跨移动端、网页、macOS 和 Windows 的单一连续对话中。",
+        "ja": "無料のGemini Agentが本日からGeminiアプリで展開を開始する。モバイル、ウェブ、macOS、Windowsにまたがる単一の継続的なチャットとして動作する。",
+        "en": "The free Gemini Agent begins rolling out in the Gemini app today, living in a single continuous chat across mobile, web, macOS, and Windows."
       },
       "titles": {
-        "zh": "The free Gemini Agent begins rolling out in Gemini app today",
-        "ja": "The free Gemini Agent begins rolling out in Gemini app today",
+        "zh": "免费版 Gemini Agent 今日开始在 Gemini 应用中推出",
+        "ja": "無料のGemini Agent、本日からGeminiアプリで展開開始",
         "en": "The free Gemini Agent begins rolling out in Gemini app today"
       }
     },
@@ -392,13 +392,13 @@
       "category": "general",
       "published_at": "2026-12-14T21:00:00+09:00",
       "summaries": {
-        "zh": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-        "ja": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "zh": "OpenAI 阐述了它计划如何让 AI 研究继续由人类主导，以及为何不会追求完全的递归自我改进。",
+        "ja": "OpenAIは、AI研究を人間の主導下に保つ計画と、完全な再帰的自己改善を追求しない理由を説明している。",
         "en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
       },
       "titles": {
-        "zh": "Preserving human understanding in the age of superintelligence",
-        "ja": "Preserving human understanding in the age of superintelligence",
+        "zh": "在超级智能时代维护人类理解",
+        "ja": "超知能の時代に人間の理解を守る",
         "en": "Preserving human understanding in the age of superintelligence"
       }
     },
@@ -411,13 +411,13 @@
       "category": "industry",
       "published_at": "2026-12-14T09:00:00+09:00",
       "summaries": {
-        "zh": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-        "ja": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-        "en": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+        "zh": "MIXI 使用 Codex 测试手游并跨团队构建工具；一名从未写过代码的员工在约一周内将机器人与传感器连接起来完成了一次试验。",
+        "ja": "MIXIはCodexを使ってモバイルゲームをテストし、チーム横断でツールを構築している。コーディング未経験の従業員が約1週間でロボットとセンサーを接続して試行を行った。",
+        "en": "MIXI uses Codex to test mobile games and build tools across teams; one employee who had never coded connected a robot to a sensor for a trial in about a week."
       },
       "titles": {
-        "zh": "How teams across MIXI build software with Codex",
-        "ja": "How teams across MIXI build software with Codex",
+        "zh": "MIXI 各团队如何用 Codex 构建软件",
+        "ja": "MIXIの各チームがCodexでソフトウェアを構築する方法",
         "en": "How teams across MIXI build software with Codex"
       }
     },
@@ -430,13 +430,13 @@
       "category": "industry",
       "published_at": "2026-12-14T09:00:00+09:00",
       "summaries": {
-        "zh": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-        "ja": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-        "en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+        "zh": "Ollive AI 正在构建一层 AI 责任保险机制，使用 Decisions API 标记潜在违规，并用 Codex 测试修复方案。",
+        "ja": "Ollive AIはAI責任の保険レイヤーを構築しており、Decisions APIで潜在的な違反を検出し、Codexで修正をテストしている。",
+        "en": "Ollive AI is building an insurance layer for AI liability, using the Decisions API to flag potential violations and Codex to test fixes."
       },
       "titles": {
-        "zh": "Ollive AI keeps agents in check with the Decisions API and Codex",
-        "ja": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "zh": "Ollive AI 用 Decisions API 与 Codex 约束智能体行为",
+        "ja": "Ollive AI、Decisions APIとCodexでエージェントを制御",
         "en": "Ollive AI keeps agents in check with the Decisions API and Codex"
       }
     },
@@ -449,13 +449,13 @@
       "category": "general",
       "published_at": "2026-12-14T21:00:59+09:00",
       "summaries": {
-        "zh": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-        "ja": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-        "en": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+        "zh": "报道称，有人敦促美国联邦贸易委员会（FTC）制止可疑的破产出售，背景是 Google 准备收购 Spirit 的数据。",
+        "ja": "GoogleがSpiritのデータを買収する準備を進める中、疑わしい破産売却を止めるようFTCへの働きかけが行われていると報じられている。",
+        "en": "The FTC is being urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data, amid concerns over AI firms acquiring bankrupt companies' remains and employee data."
       },
       "titles": {
-        "zh": "AI vultures devour remains of bankrupt companies and feast on employee data",
-        "ja": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "zh": "AI 秃鹫吞噬破产公司残骸，觊觎员工数据",
+        "ja": "AIのハゲタカが破産企業の残骸を食い、従業員データを狙う",
         "en": "AI vultures devour remains of bankrupt companies and feast on employee data"
       }
     }
