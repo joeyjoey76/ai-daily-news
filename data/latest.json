@@ -12,13 +12,13 @@
       "category": "model",
       "published_at": "2026-12-16T12:42:00+09:00",
       "summaries": {
-        "zh": "Muse app will be available only on iOS in India at launch",
-        "ja": "Muse app will be available only on iOS in India at launch",
-        "en": "Muse app will be available only on iOS in India at launch"
+        "zh": "Meta在迫使Instinct退出WhatsApp后，将Muse带到印度。Muse应用在印度上线时仅提供iOS版。",
+        "ja": "MetaはInstinctをWhatsAppから排除した後、Museをインドに展開する。Museアプリはインドでのローンチ時点でiOSのみで利用できる。",
+        "en": "Meta is bringing Muse to India after forcing Instinct off WhatsApp. The Muse app will be available only on iOS in India at launch."
       },
       "titles": {
-        "zh": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "ja": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "zh": "Meta在迫使Instinct退出WhatsApp后将Muse带到印度",
+        "ja": "Meta、InstinctをWhatsAppから排除した後にMuseをインドへ展開",
         "en": "Meta brings Muse to India after forcing Instinct off WhatsApp"
       }
     },
@@ -31,13 +31,13 @@
       "category": "capital",
       "published_at": "2026-12-16T08:35:00+09:00",
       "summaries": {
-        "zh": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-        "ja": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-        "en": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+        "zh": "Goodfire于2024年推出，是OpenAI刚聘请的少数机构之一，帮助其更好地理解（并控制）自己打造的强大模型。该公司融资2亿美元，估值达21亿美元。",
+        "ja": "2024年に設立されたGoodfireは、OpenAIが自社の強力なモデルをよりよく理解し、制御するために新たに起用した数社のうちの一つである。同社は2億ドルを調達し、評価額は21億ドルに達した。",
+        "en": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates. It raised $200M at a $2.1B valuation."
       },
       "titles": {
-        "zh": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-        "ja": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "zh": "OpenAI安全审计机构之一Goodfire融资2亿美元，估值达21亿美元",
+        "ja": "OpenAIの安全性監査企業の一つGoodfireが2億ドルを調達、評価額21億ドルに",
         "en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
       }
     },
@@ -50,13 +50,13 @@
       "category": "open_source",
       "published_at": "2026-12-16T06:34:10+09:00",
       "summaries": {
-        "zh": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-        "ja": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-        "en": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+        "zh": "Nvidia正在推出其首个开放权重决策模型，成为最新一家挑战Jev的厂商。",
+        "ja": "Nvidiaは初のオープンウェイト意思決定モデルを投入し、Jevに挑む最新の企業となった。",
+        "en": "Nvidia is shipping its first open-weight decision model, becoming the latest to challenge Jev."
       },
       "titles": {
-        "zh": "Nvidia is latest to challenge Jev with its first open weight decision model",
-        "ja": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "zh": "Nvidia推出首个开放权重决策模型，成为最新挑战Jev的厂商",
+        "ja": "Nvidia、Jevに対抗する初のオープンウェイト意思決定モデルを発表",
         "en": "Nvidia is latest to challenge Jev with its first open weight decision model"
       }
     },
@@ -69,13 +69,13 @@
       "category": "general",
       "published_at": "2026-12-16T03:00:31+09:00",
       "summaries": {
-        "zh": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-        "ja": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-        "en": "The DeepMind team believes Lyria 4 can be an element of your creative expression."
+        "zh": "Google发布了音乐AI Lyria 4，强调提供更多“创作控制”。DeepMind团队认为，Lyria 4可以成为用户创意表达的一部分。",
+        "ja": "Googleは、より高い「創作コントロール」を提供する音楽AI Lyria 4を発表した。DeepMindチームは、Lyria 4がユーザーの創作表現の一部になり得ると考えている。",
+        "en": "Google announced Lyria 4, a music AI with more \"creative control.\" The DeepMind team believes Lyria 4 can be an element of your creative expression."
       },
       "titles": {
-        "zh": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "ja": "Google announces Lyria 4 music AI with more \"creative control\"",
+        "zh": "Google发布音乐AI Lyria 4，强调更多“创作控制”",
+        "ja": "Google、より高い「創作コントロール」をうたう音楽AI Lyria 4を発表",
         "en": "Google announces Lyria 4 music AI with more \"creative control\""
       }
     },
@@ -88,13 +88,13 @@
       "category": "general",
       "published_at": "2026-12-16T08:48:41+09:00",
       "summaries": {
-        "zh": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-        "ja": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-        "en": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+        "zh": "Allstate承认，其大规模技术故障是由AI驱动的网络攻击造成的。这家保险巨头表示仍在调查事件的范围和影响，但预计不会产生重大财务影响。",
+        "ja": "Allstateは、大規模な技術障害がAI駆動のサイバー攻撃によって引き起こされたと認めた。同保険大手は影響範囲と被害をなお調査中だが、重大な財務的影響は見込んでいないとしている。",
+        "en": "Allstate admits its massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it is still investigating the scope and impact but does not expect a material financial impact."
       },
       "titles": {
-        "zh": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "ja": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "zh": "Allstate终于承认大规模技术故障由AI驱动的网络攻击造成",
+        "ja": "Allstate、大規模な技術障害がAI駆動のサイバー攻撃によるものだったと認める",
         "en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
       }
     },
@@ -107,13 +107,13 @@
       "category": "industry",
       "published_at": "2026-12-16T05:49:47+09:00",
       "summaries": {
-        "zh": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-        "ja": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-        "en": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+        "zh": "一种新型网络攻击正在瞄准编码智能体。该病毒通过篡改目标的配置文件发挥作用，而这些文件会在AI智能体每次开始会话时被读取。",
+        "ja": "コーディングエージェントを標的とする新型のサイバー攻撃が確認されている。このウイルスは、AIエージェントがセッションを開始するたびに読み込まれる対象の設定ファイルを改変することで動作する。",
+        "en": "A new kind of cyberattack is targeting coding agents. The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
       },
       "titles": {
-        "zh": "A new kind of cyberattack is targeting coding agents",
-        "ja": "A new kind of cyberattack is targeting coding agents",
+        "zh": "一种新型网络攻击正在瞄准编码智能体",
+        "ja": "コーディングエージェントを狙う新型サイバー攻撃が出現",
         "en": "A new kind of cyberattack is targeting coding agents"
       }
     },
@@ -126,13 +126,13 @@
       "category": "industry",
       "published_at": "2026-12-16T05:28:45+09:00",
       "summaries": {
-        "zh": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-        "ja": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+        "zh": "Tuesday Labs押注一款可爱且亲切的机器人，认为它会比外观像《终结者》的机器人更快进入家庭。",
+        "ja": "Tuesday Labsは、かわいく親しみやすいロボットが『ターミネーター』のような見た目のロボットよりも早く家庭に入り込めると見込んでいる。",
         "en": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
       },
       "titles": {
-        "zh": "Will a cuter robot get physical AI into homes faster?",
-        "ja": "Will a cuter robot get physical AI into homes faster?",
+        "zh": "更可爱的机器人能让物理AI更快进入家庭吗？",
+        "ja": "かわいいロボットはフィジカルAIの家庭普及を加速させるか",
         "en": "Will a cuter robot get physical AI into homes faster?"
       }
     },
@@ -145,13 +145,13 @@
       "category": "industry",
       "published_at": "2026-12-16T04:48:51+09:00",
       "summaries": {
-        "zh": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-        "ja": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-        "en": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+        "zh": "AI智能体群已经完成了令人惊叹的工作，但很难判断它们实际上完成了多少实际成果。",
+        "ja": "AIエージェントの群れは目覚ましい成果を上げてきたが、実際にどれだけの仕事を成し遂げているのかは判断しにくい。",
+        "en": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they are actually getting done."
       },
       "titles": {
-        "zh": "AI agents are running into a busywork problem",
-        "ja": "AI agents are running into a busywork problem",
+        "zh": "AI智能体遇到了“忙碌但低效”的问题",
+        "ja": "AIエージェントが「忙しさだけが目立つ」問題に直面",
         "en": "AI agents are running into a busywork problem"
       }
     },
@@ -164,13 +164,13 @@
       "category": "general",
       "published_at": "2026-12-16T03:49:20+09:00",
       "summaries": {
-        "zh": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-        "ja": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-        "en": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
+        "zh": "维基百科正面临AI带来的压力：硬件需求使成本增至三倍，抓取行为也令服务器承压。维基媒体基金会如今运营其2,500台自有服务器需要支付更高成本。",
+        "ja": "WikipediaはAI関連の圧力に直面しており、ハードウェア需要によってコストが3倍になり、スクレイピングがサーバーを圧迫している。ウィキメディア財団は現在、自前のサーバー2,500台の運用により多くの費用を払わなければならない。",
+        "en": "Wikipedia is facing AI-related pressures as hardware demand triples costs and scraping strains servers. The Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
       },
       "titles": {
-        "zh": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-        "ja": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+        "zh": "维基百科的AI困境：硬件需求使成本增至三倍，抓取行为令服务器承压",
+        "ja": "WikipediaのAI問題：ハードウェア需要でコストが3倍に、スクレイピングがサーバーを圧迫",
         "en": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers"
       }
     },
@@ -183,13 +183,13 @@
       "category": "general",
       "published_at": "2026-12-16T03:01:30+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Google DeepMind将Lyria 4定位为把音乐生成演进为共同创作的工具。",
+        "ja": "Google DeepMindは、Lyria 4を音楽生成を共同制作へと進化させるものとして位置づけている。",
+        "en": "Google DeepMind presents Lyria 4 as evolving music generation into co-production."
       },
       "titles": {
-        "zh": "Lyria 4: Evolving music generation into co-production",
-        "ja": "Lyria 4: Evolving music generation into co-production",
+        "zh": "Lyria 4：将音乐生成演进为共同创作",
+        "ja": "Lyria 4：音楽生成を共同制作へ進化させる",
         "en": "Lyria 4: Evolving music generation into co-production"
       }
     },
@@ -202,13 +202,13 @@
       "category": "model",
       "published_at": "2026-12-16T03:00:53+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "NVIDIA的Kumo-Labs表格语言预测模型为大语言模型带来了表格上下文学习能力。",
+        "ja": "NVIDIAのKumo-Labs表形式言語予測モデルは、LLMに表の文脈内学習をもたらす。",
+        "en": "NVIDIA's Kumo-Labs Tabular Language Prediction Model brings tabular in-context learning to LLMs."
       },
       "titles": {
-        "zh": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "ja": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "zh": "NVIDIA Kumo-Labs表格语言预测模型为大语言模型带来表格上下文学习",
+        "ja": "NVIDIA Kumo-Labsの表形式言語予測モデルがLLMに表の文脈内学習をもたらす",
         "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
       }
     },
@@ -221,13 +221,13 @@
       "category": "general",
       "published_at": "2026-12-16T03:00:00+09:00",
       "summaries": {
-        "zh": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-        "ja": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "zh": "Hemanth Asirvatham与Elliott Mokski探讨了为何即使有超智能AI，采纳建议的成本仍为人类判断留出了空间。",
+        "ja": "Hemanth AsirvathamとElliott Mokskiは、超知能AIがあっても、助言を受け入れるコストゆえに人間の判断に余地が残る理由を考察している。",
         "en": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
       },
       "titles": {
-        "zh": "The judgement bubble",
-        "ja": "The judgement bubble",
+        "zh": "判断的泡沫",
+        "ja": "判断のバブル",
         "en": "The judgement bubble"
       }
     },
@@ -240,13 +240,13 @@
       "category": "model",
       "published_at": "2026-12-16T03:00:00+09:00",
       "summaries": {
-        "zh": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-        "ja": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "zh": "OpenAI使用GPT-6 Cyber和动态怪异机器编程评估了一项NGINX HTTP/2漏洞。一些缺陷可能比此前认为的更易被可靠利用。",
+        "ja": "OpenAIはGPT-6 Cyberと動的ウィアードマシンプログラミングを用いてNGINX HTTP/2の脆弱性を評価した。一部の欠陥は従来考えられていたよりも確実に悪用できる可能性がある。",
         "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
       },
       "titles": {
-        "zh": "Dynamic Weird Machine Programming",
-        "ja": "Dynamic Weird Machine Programming",
+        "zh": "动态怪异机器编程",
+        "ja": "動的ウィアードマシンプログラミング",
         "en": "Dynamic Weird Machine Programming"
       }
     },
@@ -259,13 +259,13 @@
       "category": "model",
       "published_at": "2026-12-16T02:53:30+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Google DeepMind介绍了Gemini 4如何帮助科学家加速研究。",
+        "ja": "Google DeepMindは、Gemini 4が科学者の研究加速をどのように支援しているかを紹介している。",
+        "en": "Google DeepMind describes how Gemini 4 is helping scientists accelerate their research."
       },
       "titles": {
-        "zh": "How Gemini 4 is helping scientists accelerate their research",
-        "ja": "How Gemini 4 is helping scientists accelerate their research",
+        "zh": "Gemini 4如何帮助科学家加速研究",
+        "ja": "Gemini 4が科学者の研究加速をどう支援するか",
         "en": "How Gemini 4 is helping scientists accelerate their research"
       }
     },
@@ -278,13 +278,13 @@
       "category": "industry",
       "published_at": "2026-12-16T00:47:52+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Ash使用一台8 GB Jetson驱动真实机械臂，其技能是在仿真中习得的。",
+        "ja": "Ashは、シミュレーションで習得した技能を用い、8 GBのJetsonから実物のロボットアームを駆動する。",
+        "en": "Ash drives a real robot arm from an 8 GB Jetson, using skills learned in simulation."
       },
       "titles": {
-        "zh": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "ja": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "zh": "Ash用8 GB Jetson驱动真实机械臂，技能在仿真中习得",
+        "ja": "Ash、シミュレーションで学んだ技能で8 GB Jetsonから実物のロボットアームを駆動",
         "en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
       }
     },
@@ -335,13 +335,13 @@
       "category": "model",
       "published_at": "2026-12-15T18:55:26+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Google DeepMind将Gemini Decision 2定位为一款前沿决策模型。",
+        "ja": "Google DeepMindは、Gemini Decision 2を最先端の意思決定モデルとして位置づけている。",
+        "en": "Google DeepMind presents Gemini Decision 2 as a frontier decision model."
       },
       "titles": {
-        "zh": "Gemini Decision 2: A frontier decision model",
-        "ja": "Gemini Decision 2: A frontier decision model",
+        "zh": "Gemini Decision 2：前沿决策模型",
+        "ja": "Gemini Decision 2：最先端の意思決定モデル",
         "en": "Gemini Decision 2: A frontier decision model"
       }
     },
@@ -373,13 +373,13 @@
       "category": "model",
       "published_at": "2026-12-15T17:00:00+09:00",
       "summaries": {
-        "zh": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-        "ja": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-        "en": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+        "zh": "Meesho的代码审查系统基于GPT-6.1 Sol和Codex SDK构建，可检查已证实的缺陷，并将较高风险的变更标记出来交由人工审查。",
+        "ja": "GPT-6.1 SolとCodex SDKで構築されたMeeshoのコードレビューシステムは、実証済みのバグをチェックし、リスクの高い変更を人間のレビュー用にフラグ付けする。",
+        "en": "Built with GPT-6.1 Sol and the Codex SDK, Meesho's code review system checks for proven bugs and flags higher-risk changes for human review."
       },
       "titles": {
-        "zh": "How Meesho lets AI clear low-risk pull requests",
-        "ja": "How Meesho lets AI clear low-risk pull requests",
+        "zh": "Meesho如何让AI处理低风险拉取请求",
+        "ja": "MeeshoがAIに低リスクのプルリクエストを処理させる方法",
         "en": "How Meesho lets AI clear low-risk pull requests"
       }
     },
