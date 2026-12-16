@@ -28,7 +28,7 @@ FEEDS = [
     ("OpenAI", "https://openai.com/news/rss.xml"),
     ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
     ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
-    ("MIT News AI", "https://news.mit.edu/topic/artificial-intelligence-rss.xml"),
+    ("MIT News AI", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
     # 科技媒体
     ("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/"),
     ("The Verge AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
@@ -173,20 +173,33 @@ def select_top(collected, max_items, previous_links=frozenset()):
 
 
 def load_previous(latest_path, today: str):
-    """读旧 latest.json：返回 (三语保留表, 昨天链接集合)。
+    """读旧 latest.json 与最近两天归档：返回 (三语保留表, 近两日链接集合)。
+    降权与三语保留都覆盖最近两天：72 小时扩窗会把两天前的条目带回来，
+    只看昨天的话它们既不降权、又会丢掉归档里已有的三语摘要。
     旧数据是今天的（同日重跑）时不降权，避免把今天已选条目洗掉。"""
     previous, previous_links = {}, set()
+    sources = []
     if latest_path.exists():
+        sources.append(latest_path)
+    archive_dir = latest_path.parent / "archive"
+    if archive_dir.is_dir():
+        past = sorted((f for f in archive_dir.glob("*.json") if f.stem < today),
+                      reverse=True)[:2]
+        sources.extend(past)
+    for path in sources:
         try:
-            old_payload = json.loads(latest_path.read_text(encoding="utf-8"))
-            for old in old_payload.get("items", []):
-                if old.get("summaries") or old.get("titles"):
-                    previous[old.get("link", "")] = {
-                        "summaries": old.get("summaries"), "titles": old.get("titles")}
-                if old_payload.get("date") != today and old.get("link"):
-                    previous_links.add(old["link"])
+            old_payload = json.loads(path.read_text(encoding="utf-8"))
         except Exception:
-            pass
+            continue
+        for old in old_payload.get("items", []):
+            link = old.get("link", "")
+            if not link:
+                continue
+            if (old.get("summaries") or old.get("titles")) and link not in previous:
+                previous[link] = {
+                    "summaries": old.get("summaries"), "titles": old.get("titles")}
+            if old_payload.get("date") != today:
+                previous_links.add(link)
     return previous, previous_links
 
 
@@ -196,7 +209,10 @@ def main():
     args = ap.parse_args()
 
     now = dt.datetime.now(JST)
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=48)
+    # 先按 72 小时硬窗口收集，再决定实际窗口：48 小时内供给不足 12 条时
+    # （周末常见：arXiv 周末无新公告、各源发稿少）扩到 72 小时补足，
+    # 否则维持 48 小时。2026-12-13 周日 48h 供给仅 9 条、72h 有 32 条。
+    hard_cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=72)
     seen, collected = set(), []
     for source, url in FEEDS:
         try:
@@ -206,7 +222,7 @@ def main():
             continue
         for item in parse_feed(source, raw):
             when = parse_date(item["date"])
-            if when is None or when < cutoff:
+            if when is None or when < hard_cutoff:
                 continue
             key = hashlib.sha1(re.sub(r"\W+", "", item["title"].lower()).encode()).hexdigest()
             if key in seen:
@@ -217,7 +233,18 @@ def main():
             item["category"] = categorize(item["title"], item["summary"])
             item["published_at"] = when.astimezone(JST).isoformat()
             item["_score"] = score(item, when)
+            item["_when"] = when
             collected.append(item)
+
+    cutoff48 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=48)
+    fresh48 = [i for i in collected if i["_when"] >= cutoff48]
+    if len(fresh48) >= 12:
+        collected = fresh48
+        print(f"[info] 48h window: {len(collected)} items", file=sys.stderr)
+    else:
+        print(f"[info] thin supply ({len(fresh48)} in 48h), widened to 72h: {len(collected)} items", file=sys.stderr)
+    for i in collected:
+        i.pop("_when", None)
 
     # 三语摘要：默认用原文摘要兜底；若旧数据里同一链接已有人工/AI 生成的三语摘要则保留，不覆盖
     previous, previous_links = load_previous(
