@@ -12,13 +12,13 @@
       "category": "general",
       "published_at": "2026-12-16T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2609.17180v2 Announce Type: replace \nAbstract: Multimodal counselor response generation (MCRG) aims to generate an appropriate counselor response from multimodal dialogue histories. Progress is limited by two gaps: first, existing datasets rarely capture sustained, human-recorded counseling in",
-        "ja": "arXiv:2609.17180v2 Announce Type: replace \nAbstract: Multimodal counselor response generation (MCRG) aims to generate an appropriate counselor response from multimodal dialogue histories. Progress is limited by two gaps: first, existing datasets rarely capture sustained, human-recorded counseling in",
-        "en": "arXiv:2609.17180v2 Announce Type: replace \nAbstract: Multimodal counselor response generation (MCRG) aims to generate an appropriate counselor response from multimodal dialogue histories. Progress is limited by two gaps: first, existing datasets rarely capture sustained, human-recorded counseling in"
+        "zh": "多模态咨询师回复生成旨在根据多模态对话历史生成合适的咨询师回复。论文指出，现有数据集很少记录持续的人工心理咨询过程，这是当前进展的限制之一。",
+        "ja": "マルチモーダル相談者応答生成は、マルチモーダルな対話履歴から適切な相談者の応答を生成することを目指す。論文は、既存データセットに持続的な人間による相談記録がほとんどないことを、進展を制限する要因の一つとして挙げている。",
+        "en": "Multimodal counselor response generation aims to produce an appropriate counselor response from multimodal dialogue histories. The paper notes that existing datasets rarely capture sustained, human-recorded counseling, one of the gaps limiting progress."
       },
       "titles": {
-        "zh": "MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning",
-        "ja": "MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning",
+        "zh": "MOCC-R1：以计划引导推理生成多模态心理咨询对话回复",
+        "ja": "MOCC-R1：計画ガイド推論によるマルチモーダル相談対話応答生成",
         "en": "MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning"
       }
     },
@@ -31,13 +31,13 @@
       "category": "capital",
       "published_at": "2026-12-16T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.19228v2 Announce Type: replace \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model",
-        "ja": "arXiv:2612.19228v2 Announce Type: replace \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model",
-        "en": "arXiv:2612.19228v2 Announce Type: replace \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model"
+        "zh": "Sphota-240M是一个2.4亿参数的语言模型，其前提是意义应作为显式、演化的计算状态来维持，而非仅作为表达它的词元序列的副产品。",
+        "ja": "Sphota-240Mは2億4,000万パラメータの言語モデルであり、意味はそれを表現するトークン列の副産物ではなく、明示的で進化する計算状態として維持されるべきだという前提に基づく。",
+        "en": "Sphota-240M is a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it."
       },
       "titles": {
-        "zh": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-        "ja": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "zh": "Sphota-240M技术报告：十亿参数以下规模的意义优先语言建模",
+        "ja": "Sphota-240M技術レポート：10億パラメータ未満規模の意味優先言語モデリング",
         "en": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale"
       }
     },
@@ -50,13 +50,13 @@
       "category": "model",
       "published_at": "2026-12-17T07:01:11+09:00",
       "summaries": {
-        "zh": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-        "ja": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-        "en": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+        "zh": "Google表示，其首款专用前沿网络安全模型能力显著，已被用于帮助研究人员发现关键系统中的零日漏洞。",
+        "ja": "Googleは、同社初の専用フロンティア・サイバーモデルが顕著な能力を持ち、研究者が重要システムのゼロデイ脆弱性を発見する支援に使われたとしている。",
+        "en": "Google says its first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems."
       },
       "titles": {
-        "zh": "Google launches Titanium, its first dedicated frontier cyber model",
-        "ja": "Google launches Titanium, its first dedicated frontier cyber model",
+        "zh": "Google推出Titanium，首款专用前沿网络安全模型",
+        "ja": "Google、初の専用フロンティア・サイバーモデル「Titanium」を発表",
         "en": "Google launches Titanium, its first dedicated frontier cyber model"
       }
     },
@@ -69,13 +69,13 @@
       "category": "general",
       "published_at": "2026-12-16T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.23467v1 Announce Type: new \nAbstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones.",
-        "ja": "arXiv:2612.23467v1 Announce Type: new \nAbstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones.",
-        "en": "arXiv:2612.23467v1 Announce Type: new \nAbstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones."
+        "zh": "递归自我改进系统会利用过去的实验记录决定下一步尝试什么。若记录包含错误或无依据的结论，系统可能追逐无前景的想法或放弃有用的想法。",
+        "ja": "再帰的自己改善システムは、過去の実験記録を用いて次に何を試すかを決める。記録に誤った、あるいは根拠のない結論が含まれると、有望でないアイデアを追ったり有用なものを捨てたりする可能性がある。",
+        "en": "A recursive self-improvement system uses records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, it may pursue unpromising ideas or abandon useful ones."
       },
       "titles": {
-        "zh": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
-        "ja": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+        "zh": "FalseLead：审计研究记录以实现可靠的AI自我改进",
+        "ja": "FalseLead：信頼できるAI自己改善のための研究記録監査",
         "en": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement"
       }
     },
@@ -88,13 +88,13 @@
       "category": "model",
       "published_at": "2026-12-16T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.23541v1 Announce Type: new \nAbstract: Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including",
-        "ja": "arXiv:2612.23541v1 Announce Type: new \nAbstract: Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including",
-        "en": "arXiv:2612.23541v1 Announce Type: new \nAbstract: Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including"
+        "zh": "前沿AI公司越来越多地使用AI智能体开展研究、运行实验和训练新模型。随着智能体承担更多研究与工程工作，人类审计员面临数量日益增长、复杂性不断提高的记录。",
+        "ja": "フロンティアAI企業は、研究の実施、実験の運営、新モデルの訓練にAIエージェントをますます利用している。エージェントがより多くの研究・エンジニアリング業務を担うにつれ、人間の監査者は増加し続ける複雑な記録に直面している。",
+        "en": "Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records."
       },
       "titles": {
-        "zh": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
-        "ja": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+        "zh": "自动化审计：扩大对前沿AI公司的独立监督",
+        "ja": "自動監査：フロンティアAI企業への独立した監督の拡大",
         "en": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies"
       }
     },
@@ -107,13 +107,13 @@
       "category": "model",
       "published_at": "2026-12-16T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.23792v1 Announce Type: new \nAbstract: Efficient range querying is fundamental to large-scale trajectory data analysis, yet classical spatial indexes remain constrained by the cost of identifying and retrieving matching records. Emerging quantum algorithms offer new opportunities for accel",
-        "ja": "arXiv:2612.23792v1 Announce Type: new \nAbstract: Efficient range querying is fundamental to large-scale trajectory data analysis, yet classical spatial indexes remain constrained by the cost of identifying and retrieving matching records. Emerging quantum algorithms offer new opportunities for accel",
-        "en": "arXiv:2612.23792v1 Announce Type: new \nAbstract: Efficient range querying is fundamental to large-scale trajectory data analysis, yet classical spatial indexes remain constrained by the cost of identifying and retrieving matching records. Emerging quantum algorithms offer new opportunities for accel"
+        "zh": "高效的范围查询是大规模轨迹数据分析的基础，但经典空间索引仍受制于识别和检索匹配记录的成本。论文探讨新兴量子算法为加速带来的新机会。",
+        "ja": "効率的なレンジクエリは大規模な軌跡データ分析の基盤だが、古典的な空間インデックスは一致する記録の特定と取得のコストに制約されている。論文は、新興の量子アルゴリズムがもたらす高速化の新たな機会を検討する。",
+        "en": "Efficient range querying is fundamental to large-scale trajectory data analysis, yet classical spatial indexes remain constrained by the cost of identifying and retrieving matching records. The paper explores new acceleration opportunities from emerging quantum algorithms."
       },
       "titles": {
-        "zh": "Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries",
-        "ja": "Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries",
+        "zh": "带LLM增强地点摘要的时空语义轨迹数据量子范围查询",
+        "ja": "LLM拡張の場所要約を用いた時空間・意味軌跡データの量子レンジクエリ",
         "en": "Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries"
       }
     },
@@ -126,13 +126,13 @@
       "category": "capital",
       "published_at": "2026-12-17T04:13:34+09:00",
       "summaries": {
-        "zh": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-        "ja": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+        "zh": "Cyera销售一款帮助企业监控和批准智能体行为的软件平台，如今估值已达200亿美元。",
+        "ja": "Cyeraは、企業がエージェントの挙動を監視・承認できるソフトウェアプラットフォームを販売しており、評価額は200億ドルに達している。",
         "en": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
       },
       "titles": {
-        "zh": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-        "ja": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "zh": "专注智能体安全的网络安全初创公司Cyera融资10亿美元",
+        "ja": "エージェント安全性に注力するサイバーセキュリティ新興企業Cyera、10億ドルを調達",
         "en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
       }
     },
@@ -145,13 +145,13 @@
       "category": "capital",
       "published_at": "2026-12-17T02:49:10+09:00",
       "summaries": {
-        "zh": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-        "ja": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-        "en": "FTC gets Google to cave to parents’ demands on AI search in schools."
+        "zh": "FTC促使Google在学校AI搜索问题上向家长的要求让步。",
+        "ja": "FTCは、学校におけるAI検索をめぐり、Googleを保護者の要求に応じさせた。",
+        "en": "The FTC got Google to cave to parents' demands on AI search in schools."
       },
       "titles": {
-        "zh": "Google’s hard stance on AI search in schools just cost it $1 billion",
-        "ja": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "zh": "Google在学校AI搜索上的强硬立场使其付出10亿美元代价",
+        "ja": "学校におけるAI検索へのGoogleの強硬姿勢、10億ドルの代償に",
         "en": "Google’s hard stance on AI search in schools just cost it $1 billion"
       }
     },
@@ -164,13 +164,13 @@
       "category": "capital",
       "published_at": "2026-12-17T00:54:58+09:00",
       "summaries": {
-        "zh": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-        "ja": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+        "zh": "Ramp正以780亿美元估值融资30亿美元，这是其今年第三轮融资，旨在扩展财务运营平台和不断增长的AI工具套件。",
+        "ja": "Rampは評価額780億ドルで30億ドルを調達しており、今年3度目の資金調達となる。財務オペレーションプラットフォームと拡大するAIツール群の拡充を目指す。",
         "en": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
       },
       "titles": {
-        "zh": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-        "ja": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+        "zh": "Ramp融资30亿美元，估值半年内近乎翻倍",
+        "ja": "Ramp、30億ドル調達で評価額が半年でほぼ倍増",
         "en": "Ramp’s valuation nearly doubles in 6 months with $3B raise"
       }
     },
@@ -183,13 +183,13 @@
       "category": "industry",
       "published_at": "2026-12-17T10:09:22+09:00",
       "summaries": {
-        "zh": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-        "ja": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-        "en": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+        "zh": "Meta的Muse智能体用户现在可以生成图片和视频，并在该社交媒体巨头的多个应用中分享。",
+        "ja": "MetaのMuseエージェントのユーザーは、画像や動画を生成し、同社の複数のアプリで共有できるようになった。",
+        "en": "Users of Meta's Muse agent can now generate images and video and share them across the social media giant's various apps."
       },
       "titles": {
-        "zh": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-        "ja": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "zh": "Meta的Muse现可生成图片和视频，假期AI低质内容或将涌现",
+        "ja": "MetaのMuse、画像と動画の生成が可能に。ホリデー期のAIスロップに備えを",
         "en": "Meta’s Muse can now make images and videos, so brace for holiday AI slop"
       }
     },
@@ -202,13 +202,13 @@
       "category": "policy",
       "published_at": "2026-12-17T09:21:58+09:00",
       "summaries": {
-        "zh": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-        "ja": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-        "en": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+        "zh": "前OpenAI和Anthropic研究员的宣誓陈述引发质疑：商业压力、员工财务激励和激烈竞争是否削弱了两家公司自我监管AI安全实践的能力。",
+        "ja": "OpenAIとAnthropicの元研究者による宣誓供述は、商業的圧力、従業員への金銭的インセンティブ、激しい競争が、両社のAI安全性を自ら監督する能力を損なっていないかという疑問を投げかけている。",
+        "en": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies' ability to police their own AI safety practices."
       },
       "titles": {
-        "zh": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-        "ja": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "zh": "前AI研究员指控OpenAI与Anthropic为保持竞争力放宽安全标准",
+        "ja": "元AI研究者ら、競争力維持のためOpenAIとAnthropicが安全基準を緩めたと主張",
         "en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
       }
     },
@@ -221,13 +221,13 @@
       "category": "policy",
       "published_at": "2026-12-17T05:48:54+09:00",
       "summaries": {
-        "zh": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-        "ja": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "zh": "四位州总检察长援引长期存在的疏忽、公共妨害等法律来制止潜在危险的前沿AI开发，而非等待立法者通过新的安全立法。",
+        "ja": "4人の州司法長官は、議員による新たな安全法制の成立を待つのではなく、過失や公的不法妨害など既存の法律を援用して潜在的に危険なフロンティアAI開発を止めようとしている。",
         "en": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
       },
       "titles": {
-        "zh": "State AGs say they don’t need new laws to rein in frontier AI",
-        "ja": "State AGs say they don’t need new laws to rein in frontier AI",
+        "zh": "各州总检察长称无需新法即可约束前沿AI",
+        "ja": "州司法長官ら、フロンティアAIの抑制に新法は不要と主張",
         "en": "State AGs say they don’t need new laws to rein in frontier AI"
       }
     },
@@ -240,13 +240,13 @@
       "category": "general",
       "published_at": "2026-12-17T05:40:00+09:00",
       "summaries": {
-        "zh": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-        "ja": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-        "en": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+        "zh": "文章更新梳理了Nvidia联合创始人兼CEO黄仁勋辞职又复职以来发生事件的时间线。",
+        "ja": "Nvidiaの共同創業者兼CEOであるジェンスン・フアン氏の辞任と復帰以降の出来事をまとめた更新版タイムラインである。",
+        "en": "An updated timeline of what has occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
       },
       "titles": {
-        "zh": "The unfolding Jensen Huang scandal: a timeline",
-        "ja": "The unfolding Jensen Huang scandal: a timeline",
+        "zh": "不断展开的黄仁勋丑闻：时间线梳理",
+        "ja": "展開するジェンスン・フアン氏のスキャンダル：タイムライン",
         "en": "The unfolding Jensen Huang scandal: a timeline"
       }
     },
@@ -259,13 +259,13 @@
       "category": "general",
       "published_at": "2026-12-17T05:38:07+09:00",
       "summaries": {
-        "zh": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-        "ja": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "zh": "此次升级将让佩戴者访问Muse连接的应用和服务、跨设备继续对话，并使用自定义唤醒词。",
+        "ja": "このアップグレードにより、装着者はMuseと連携したアプリやサービスにアクセスし、デバイス間で会話を続け、カスタムのウェイクワードを使えるようになる。",
         "en": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
       },
       "titles": {
-        "zh": "Muse arrives on Meta AI glasses in the US",
-        "ja": "Muse arrives on Meta AI glasses in the US",
+        "zh": "Muse登陆美国Meta AI眼镜",
+        "ja": "Muse、米国のMeta AIグラスに登場",
         "en": "Muse arrives on Meta AI glasses in the US"
       }
     },
@@ -278,13 +278,13 @@
       "category": "model",
       "published_at": "2026-12-17T05:03:38+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Google DeepMind发布Gemini Live 1与Gemini Live Duplex 1，旨在推进自然对话的前沿。",
+        "ja": "Google DeepMindは、自然な会話の最前線を推進するためGemini Live 1とGemini Live Duplex 1を発表した。",
+        "en": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1 to push the frontier of natural conversations."
       },
       "titles": {
-        "zh": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "ja": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "zh": "以Gemini Live 1和Gemini Live Duplex 1推进自然对话前沿",
+        "ja": "Gemini Live 1とGemini Live Duplex 1で自然な会話の最前線を推進",
         "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
       }
     },
@@ -297,13 +297,13 @@
       "category": "general",
       "published_at": "2026-12-17T03:47:34+09:00",
       "summaries": {
-        "zh": "US tech firms found Russian recruiters using their AI and social media tools.",
-        "ja": "US tech firms found Russian recruiters using their AI and social media tools.",
+        "zh": "美国科技公司发现俄罗斯招募人员在使用其AI和社交媒体工具。",
+        "ja": "米国のテック企業は、ロシアの勧誘担当者が自社のAIやソーシャルメディアのツールを利用していることを発見した。",
         "en": "US tech firms found Russian recruiters using their AI and social media tools."
       },
       "titles": {
-        "zh": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-        "ja": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+        "zh": "俄罗斯利用硅谷AI工具诱骗外国人赴乌克兰作战",
+        "ja": "ロシア、シリコンバレーのAIツールで外国人をウクライナでの戦闘に勧誘",
         "en": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
       }
     },
@@ -316,13 +316,13 @@
       "category": "model",
       "published_at": "2026-12-17T01:00:35+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Google DeepMind介绍Gemini Titanium，旨在推进前沿网络防御。",
+        "ja": "Google DeepMindは、フロンティア・サイバー防衛を推進するGemini Titaniumを紹介した。",
+        "en": "Google DeepMind introduces Gemini Titanium to advance frontier cyber defense."
       },
       "titles": {
-        "zh": "Advancing frontier cyber defense with Gemini Titanium",
-        "ja": "Advancing frontier cyber defense with Gemini Titanium",
+        "zh": "以Gemini Titanium推进前沿网络防御",
+        "ja": "Gemini Titaniumでフロンティア・サイバー防衛を推進",
         "en": "Advancing frontier cyber defense with Gemini Titanium"
       }
     },
@@ -335,13 +335,13 @@
       "category": "open_source",
       "published_at": "2026-12-16T21:20:44+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Hugging Face发布其备忘录系列。",
+        "ja": "Hugging Faceがメモシリーズを公開した。",
+        "en": "Hugging Face publishes its Memo Series."
       },
       "titles": {
-        "zh": "Hugging Face Memo Series",
-        "ja": "Hugging Face Memo Series",
+        "zh": "Hugging Face备忘录系列",
+        "ja": "Hugging Faceメモシリーズ",
         "en": "Hugging Face Memo Series"
       }
     },
@@ -354,13 +354,13 @@
       "category": "model",
       "published_at": "2026-12-16T21:15:53+09:00",
       "summaries": {
-        "zh": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-        "ja": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-        "en": "Kansas man fighting Airbnb faces sanctions over his AI use."
+        "zh": "一名堪萨斯男子在与Airbnb的纠纷中因其AI使用而面临制裁。",
+        "ja": "Airbnbと争うカンザス州の男性は、AIの利用を理由に制裁を受ける可能性がある。",
+        "en": "A Kansas man fighting Airbnb faces sanctions over his AI use."
       },
       "titles": {
-        "zh": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-        "ja": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+        "zh": "ChatGPT帮一名男子对抗Airbnb，但其AI使用可能让他付出代价",
+        "ja": "ChatGPTが男性のAirbnbとの争いを支援したが、AI利用が代償を招く可能性",
         "en": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him."
       }
     },
@@ -373,13 +373,13 @@
       "category": "model",
       "published_at": "2026-12-16T09:00:00+09:00",
       "summaries": {
-        "zh": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-        "ja": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-        "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        "zh": "Deutsche Telekom使用OpenAI模型和Codex将实时AI翻译融入通话，打破语言障碍并加速创新。",
+        "ja": "Deutsche TelekomはOpenAIのモデルとCodexを用い、通話にリアルタイムAI翻訳を組み込むことで言語の壁を越え、イノベーションを加速している。",
+        "en": "Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
       },
       "titles": {
-        "zh": "How Deutsche Telekom turns conversation into connection",
-        "ja": "How Deutsche Telekom turns conversation into connection",
+        "zh": "Deutsche Telekom如何把对话转化为连接",
+        "ja": "Deutsche Telekom、会話をつながりへ変える方法",
         "en": "How Deutsche Telekom turns conversation into connection"
       }
     },
@@ -392,13 +392,13 @@
       "category": "capital",
       "published_at": "2026-12-16T09:00:00+09:00",
       "summaries": {
-        "zh": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-        "ja": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+        "zh": "Brex正在应用安全领域测试Daybreak。其信任负责人分享了工程师在早期审查中关于警报优先排序的经验。",
+        "ja": "BrexはアプリケーションセキュリティでDaybreakをテストしている。同社のトラスト責任者は、初期レビューにおけるアラート優先付けについてエンジニアが学んだことを共有した。",
         "en": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
       },
       "titles": {
-        "zh": "How Brex is testing Daybreak to speed up security reviews",
-        "ja": "How Brex is testing Daybreak to speed up security reviews",
+        "zh": "Brex如何测试Daybreak以加快安全审查",
+        "ja": "Brex、セキュリティレビュー高速化に向けDaybreakをテスト",
         "en": "How Brex is testing Daybreak to speed up security reviews"
       }
     },
@@ -411,13 +411,13 @@
       "category": "general",
       "published_at": "2026-12-16T09:00:00+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "Hugging Face发布tokenizers v1.0.0，强调更快、正确、无处不在。",
+        "ja": "Hugging Faceは、より速く、正しく、どこでも使えることをうたうtokenizers v1.0.0を公開した。",
+        "en": "Hugging Face releases tokenizers v1.0.0: faster, correct, everywhere."
       },
       "titles": {
-        "zh": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-        "ja": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "zh": "tokenizers v1.0.0：更快、正确、无处不在",
+        "ja": "tokenizers v1.0.0：より速く、正しく、どこでも",
         "en": "tokenizers v1.0.0: Faster. Correct. Everywhere."
       }
     },
