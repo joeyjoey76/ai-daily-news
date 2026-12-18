@@ -1,462 +1,462 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T10:44:06.106466+09:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T09:17:27.585851+09:00",
   "count": 24,
   "items": [
     {
       "source": "arXiv cs.AI",
-      "title": "MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning",
-      "link": "https://arxiv.org/abs/2609.17180",
-      "summary": "arXiv:2609.17180v2 Announce Type: replace \nAbstract: Multimodal counselor response generation (MCRG) aims to generate an appropriate counselor response from multimodal dialogue histories. Progress is limited by two gaps: first, existing datasets rarely capture sustained, human-recorded counseling in",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "category": "general",
-      "published_at": "2026-12-16T14:00:00+09:00",
-      "summaries": {
-        "zh": "多模态咨询师回复生成旨在根据多模态对话历史生成合适的咨询师回复。论文指出，现有数据集很少记录持续的人工心理咨询过程，这是当前进展的限制之一。",
-        "ja": "マルチモーダル相談者応答生成は、マルチモーダルな対話履歴から適切な相談者の応答を生成することを目指す。論文は、既存データセットに持続的な人間による相談記録がほとんどないことを、進展を制限する要因の一つとして挙げている。",
-        "en": "Multimodal counselor response generation aims to produce an appropriate counselor response from multimodal dialogue histories. The paper notes that existing datasets rarely capture sustained, human-recorded counseling, one of the gaps limiting progress."
-      },
-      "titles": {
-        "zh": "MOCC-R1：以计划引导推理生成多模态心理咨询对话回复",
-        "ja": "MOCC-R1：計画ガイド推論によるマルチモーダル相談対話応答生成",
-        "en": "MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning"
-      }
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-      "link": "https://arxiv.org/abs/2612.19228",
-      "summary": "arXiv:2612.19228v2 Announce Type: replace \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "category": "capital",
-      "published_at": "2026-12-16T14:00:00+09:00",
-      "summaries": {
-        "zh": "Sphota-240M是一个2.4亿参数的语言模型，其前提是意义应作为显式、演化的计算状态来维持，而非仅作为表达它的词元序列的副产品。",
-        "ja": "Sphota-240Mは2億4,000万パラメータの言語モデルであり、意味はそれを表現するトークン列の副産物ではなく、明示的で進化する計算状態として維持されるべきだという前提に基づく。",
-        "en": "Sphota-240M is a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it."
-      },
-      "titles": {
-        "zh": "Sphota-240M技术报告：十亿参数以下规模的意义优先语言建模",
-        "ja": "Sphota-240M技術レポート：10億パラメータ未満規模の意味優先言語モデリング",
-        "en": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "date": "Wed, 16 Dec 2026 22:01:11 +0000",
-      "category": "model",
-      "published_at": "2026-12-17T07:01:11+09:00",
-      "summaries": {
-        "zh": "Google表示，其首款专用前沿网络安全模型能力显著，已被用于帮助研究人员发现关键系统中的零日漏洞。",
-        "ja": "Googleは、同社初の専用フロンティア・サイバーモデルが顕著な能力を持ち、研究者が重要システムのゼロデイ脆弱性を発見する支援に使われたとしている。",
-        "en": "Google says its first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems."
-      },
-      "titles": {
-        "zh": "Google推出Titanium，首款专用前沿网络安全模型",
-        "ja": "Google、初の専用フロンティア・サイバーモデル「Titanium」を発表",
-        "en": "Google launches Titanium, its first dedicated frontier cyber model"
-      }
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
-      "link": "https://arxiv.org/abs/2612.23467",
-      "summary": "arXiv:2612.23467v1 Announce Type: new \nAbstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones.",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "category": "general",
-      "published_at": "2026-12-16T14:00:00+09:00",
-      "summaries": {
-        "zh": "递归自我改进系统会利用过去的实验记录决定下一步尝试什么。若记录包含错误或无依据的结论，系统可能追逐无前景的想法或放弃有用的想法。",
-        "ja": "再帰的自己改善システムは、過去の実験記録を用いて次に何を試すかを決める。記録に誤った、あるいは根拠のない結論が含まれると、有望でないアイデアを追ったり有用なものを捨てたりする可能性がある。",
-        "en": "A recursive self-improvement system uses records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, it may pursue unpromising ideas or abandon useful ones."
-      },
-      "titles": {
-        "zh": "FalseLead：审计研究记录以实现可靠的AI自我改进",
-        "ja": "FalseLead：信頼できるAI自己改善のための研究記録監査",
-        "en": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement"
-      }
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
-      "link": "https://arxiv.org/abs/2612.23541",
-      "summary": "arXiv:2612.23541v1 Announce Type: new \nAbstract: Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "category": "model",
-      "published_at": "2026-12-16T14:00:00+09:00",
-      "summaries": {
-        "zh": "前沿AI公司越来越多地使用AI智能体开展研究、运行实验和训练新模型。随着智能体承担更多研究与工程工作，人类审计员面临数量日益增长、复杂性不断提高的记录。",
-        "ja": "フロンティアAI企業は、研究の実施、実験の運営、新モデルの訓練にAIエージェントをますます利用している。エージェントがより多くの研究・エンジニアリング業務を担うにつれ、人間の監査者は増加し続ける複雑な記録に直面している。",
-        "en": "Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records."
-      },
-      "titles": {
-        "zh": "自动化审计：扩大对前沿AI公司的独立监督",
-        "ja": "自動監査：フロンティアAI企業への独立した監督の拡大",
-        "en": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies"
-      }
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries",
-      "link": "https://arxiv.org/abs/2612.23792",
-      "summary": "arXiv:2612.23792v1 Announce Type: new \nAbstract: Efficient range querying is fundamental to large-scale trajectory data analysis, yet classical spatial indexes remain constrained by the cost of identifying and retrieving matching records. Emerging quantum algorithms offer new opportunities for accel",
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "category": "model",
-      "published_at": "2026-12-16T14:00:00+09:00",
-      "summaries": {
-        "zh": "高效的范围查询是大规模轨迹数据分析的基础，但经典空间索引仍受制于识别和检索匹配记录的成本。论文探讨新兴量子算法为加速带来的新机会。",
-        "ja": "効率的なレンジクエリは大規模な軌跡データ分析の基盤だが、古典的な空間インデックスは一致する記録の特定と取得のコストに制約されている。論文は、新興の量子アルゴリズムがもたらす高速化の新たな機会を検討する。",
-        "en": "Efficient range querying is fundamental to large-scale trajectory data analysis, yet classical spatial indexes remain constrained by the cost of identifying and retrieving matching records. The paper explores new acceleration opportunities from emerging quantum algorithms."
-      },
-      "titles": {
-        "zh": "带LLM增强地点摘要的时空语义轨迹数据量子范围查询",
-        "ja": "LLM拡張の場所要約を用いた時空間・意味軌跡データの量子レンジクエリ",
-        "en": "Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "date": "Wed, 16 Dec 2026 19:13:34 +0000",
-      "category": "capital",
-      "published_at": "2026-12-17T04:13:34+09:00",
-      "summaries": {
-        "zh": "Cyera销售一款帮助企业监控和批准智能体行为的软件平台，如今估值已达200亿美元。",
-        "ja": "Cyeraは、企業がエージェントの挙動を監視・承認できるソフトウェアプラットフォームを販売しており、評価額は200億ドルに達している。",
-        "en": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-      },
-      "titles": {
-        "zh": "专注智能体安全的网络安全初创公司Cyera融资10亿美元",
-        "ja": "エージェント安全性に注力するサイバーセキュリティ新興企業Cyera、10億ドルを調達",
-        "en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
-      }
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "date": "Wed, 16 Dec 2026 17:49:10 +0000",
-      "category": "capital",
-      "published_at": "2026-12-17T02:49:10+09:00",
-      "summaries": {
-        "zh": "FTC促使Google在学校AI搜索问题上向家长的要求让步。",
-        "ja": "FTCは、学校におけるAI検索をめぐり、Googleを保護者の要求に応じさせた。",
-        "en": "The FTC got Google to cave to parents' demands on AI search in schools."
-      },
-      "titles": {
-        "zh": "Google在学校AI搜索上的强硬立场使其付出10亿美元代价",
-        "ja": "学校におけるAI検索へのGoogleの強硬姿勢、10億ドルの代償に",
-        "en": "Google’s hard stance on AI search in schools just cost it $1 billion"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "date": "Wed, 16 Dec 2026 15:54:58 +0000",
-      "category": "capital",
-      "published_at": "2026-12-17T00:54:58+09:00",
-      "summaries": {
-        "zh": "Ramp正以780亿美元估值融资30亿美元，这是其今年第三轮融资，旨在扩展财务运营平台和不断增长的AI工具套件。",
-        "ja": "Rampは評価額780億ドルで30億ドルを調達しており、今年3度目の資金調達となる。財務オペレーションプラットフォームと拡大するAIツール群の拡充を目指す。",
-        "en": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
-      },
-      "titles": {
-        "zh": "Ramp融资30亿美元，估值半年内近乎翻倍",
-        "ja": "Ramp、30億ドル調達で評価額が半年でほぼ倍増",
-        "en": "Ramp’s valuation nearly doubles in 6 months with $3B raise"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "date": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "link": "https://arxiv.org/abs/2612.25628",
+      "summary": "arXiv:2612.25628v1 Announce Type: new \nAbstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recogn",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
       "category": "industry",
-      "published_at": "2026-12-17T10:09:22+09:00",
+      "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "Meta的Muse智能体用户现在可以生成图片和视频，并在该社交媒体巨头的多个应用中分享。",
-        "ja": "MetaのMuseエージェントのユーザーは、画像や動画を生成し、同社の複数のアプリで共有できるようになった。",
-        "en": "Users of Meta's Muse agent can now generate images and video and share them across the social media giant's various apps."
+        "zh": "arXiv:2612.25628v1 Announce Type: new \nAbstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recogn",
+        "ja": "arXiv:2612.25628v1 Announce Type: new \nAbstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recogn",
+        "en": "arXiv:2612.25628v1 Announce Type: new \nAbstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recogn"
       },
       "titles": {
-        "zh": "Meta的Muse现可生成图片和视频，假期AI低质内容或将涌现",
-        "ja": "MetaのMuse、画像と動画の生成が可能に。ホリデー期のAIスロップに備えを",
-        "en": "Meta’s Muse can now make images and videos, so brace for holiday AI slop"
+        "zh": "FEAL: The First Exam for Agentic Laboratories",
+        "ja": "FEAL: The First Exam for Agentic Laboratories",
+        "en": "FEAL: The First Exam for Agentic Laboratories"
       }
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "date": "Thu, 17 Dec 2026 00:21:58 +0000",
-      "category": "policy",
-      "published_at": "2026-12-17T09:21:58+09:00",
-      "summaries": {
-        "zh": "前OpenAI和Anthropic研究员的宣誓陈述引发质疑：商业压力、员工财务激励和激烈竞争是否削弱了两家公司自我监管AI安全实践的能力。",
-        "ja": "OpenAIとAnthropicの元研究者による宣誓供述は、商業的圧力、従業員への金銭的インセンティブ、激しい競争が、両社のAI安全性を自ら監督する能力を損なっていないかという疑問を投げかけている。",
-        "en": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies' ability to police their own AI safety practices."
-      },
-      "titles": {
-        "zh": "前AI研究员指控OpenAI与Anthropic为保持竞争力放宽安全标准",
-        "ja": "元AI研究者ら、競争力維持のためOpenAIとAnthropicが安全基準を緩めたと主張",
-        "en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "date": "Wed, 16 Dec 2026 20:48:54 +0000",
-      "category": "policy",
-      "published_at": "2026-12-17T05:48:54+09:00",
-      "summaries": {
-        "zh": "四位州总检察长援引长期存在的疏忽、公共妨害等法律来制止潜在危险的前沿AI开发，而非等待立法者通过新的安全立法。",
-        "ja": "4人の州司法長官は、議員による新たな安全法制の成立を待つのではなく、過失や公的不法妨害など既存の法律を援用して潜在的に危険なフロンティアAI開発を止めようとしている。",
-        "en": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
-      },
-      "titles": {
-        "zh": "各州总检察长称无需新法即可约束前沿AI",
-        "ja": "州司法長官ら、フロンティアAIの抑制に新法は不要と主張",
-        "en": "State AGs say they don’t need new laws to rein in frontier AI"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "date": "Wed, 16 Dec 2026 20:40:00 +0000",
-      "category": "general",
-      "published_at": "2026-12-17T05:40:00+09:00",
-      "summaries": {
-        "zh": "文章更新梳理了Nvidia联合创始人兼CEO黄仁勋辞职又复职以来发生事件的时间线。",
-        "ja": "Nvidiaの共同創業者兼CEOであるジェンスン・フアン氏の辞任と復帰以降の出来事をまとめた更新版タイムラインである。",
-        "en": "An updated timeline of what has occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
-      },
-      "titles": {
-        "zh": "不断展开的黄仁勋丑闻：时间线梳理",
-        "ja": "展開するジェンスン・フアン氏のスキャンダル：タイムライン",
-        "en": "The unfolding Jensen Huang scandal: a timeline"
-      }
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "date": "Wed, 16 Dec 2026 20:38:07 +0000",
-      "category": "general",
-      "published_at": "2026-12-17T05:38:07+09:00",
-      "summaries": {
-        "zh": "此次升级将让佩戴者访问Muse连接的应用和服务、跨设备继续对话，并使用自定义唤醒词。",
-        "ja": "このアップグレードにより、装着者はMuseと連携したアプリやサービスにアクセスし、デバイス間で会話を続け、カスタムのウェイクワードを使えるようになる。",
-        "en": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-      },
-      "titles": {
-        "zh": "Muse登陆美国Meta AI眼镜",
-        "ja": "Muse、米国のMeta AIグラスに登場",
-        "en": "Muse arrives on Meta AI glasses in the US"
-      }
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "date": "Wed, 16 Dec 2026 20:03:38 +0000",
-      "category": "model",
-      "published_at": "2026-12-17T05:03:38+09:00",
-      "summaries": {
-        "zh": "Google DeepMind发布Gemini Live 1与Gemini Live Duplex 1，旨在推进自然对话的前沿。",
-        "ja": "Google DeepMindは、自然な会話の最前線を推進するためGemini Live 1とGemini Live Duplex 1を発表した。",
-        "en": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1 to push the frontier of natural conversations."
-      },
-      "titles": {
-        "zh": "以Gemini Live 1和Gemini Live Duplex 1推进自然对话前沿",
-        "ja": "Gemini Live 1とGemini Live Duplex 1で自然な会話の最前線を推進",
-        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-      }
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "date": "Wed, 16 Dec 2026 18:47:34 +0000",
-      "category": "general",
-      "published_at": "2026-12-17T03:47:34+09:00",
-      "summaries": {
-        "zh": "美国科技公司发现俄罗斯招募人员在使用其AI和社交媒体工具。",
-        "ja": "米国のテック企業は、ロシアの勧誘担当者が自社のAIやソーシャルメディアのツールを利用していることを発見した。",
-        "en": "US tech firms found Russian recruiters using their AI and social media tools."
-      },
-      "titles": {
-        "zh": "俄罗斯利用硅谷AI工具诱骗外国人赴乌克兰作战",
-        "ja": "ロシア、シリコンバレーのAIツールで外国人をウクライナでの戦闘に勧誘",
-        "en": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
-      }
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "date": "Wed, 16 Dec 2026 16:00:35 +0000",
-      "category": "model",
-      "published_at": "2026-12-17T01:00:35+09:00",
-      "summaries": {
-        "zh": "Google DeepMind介绍Gemini Titanium，旨在推进前沿网络防御。",
-        "ja": "Google DeepMindは、フロンティア・サイバー防衛を推進するGemini Titaniumを紹介した。",
-        "en": "Google DeepMind introduces Gemini Titanium to advance frontier cyber defense."
-      },
-      "titles": {
-        "zh": "以Gemini Titanium推进前沿网络防御",
-        "ja": "Gemini Titaniumでフロンティア・サイバー防衛を推進",
-        "en": "Advancing frontier cyber defense with Gemini Titanium"
-      }
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Hugging Face Memo Series",
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "summary": "",
-      "date": "Wed, 16 Dec 2026 12:20:44 GMT",
-      "category": "open_source",
-      "published_at": "2026-12-16T21:20:44+09:00",
-      "summaries": {
-        "zh": "Hugging Face发布其备忘录系列。",
-        "ja": "Hugging Faceがメモシリーズを公開した。",
-        "en": "Hugging Face publishes its Memo Series."
-      },
-      "titles": {
-        "zh": "Hugging Face备忘录系列",
-        "ja": "Hugging Faceメモシリーズ",
-        "en": "Hugging Face Memo Series"
-      }
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "date": "Wed, 16 Dec 2026 12:15:53 +0000",
-      "category": "model",
-      "published_at": "2026-12-16T21:15:53+09:00",
-      "summaries": {
-        "zh": "一名堪萨斯男子在与Airbnb的纠纷中因其AI使用而面临制裁。",
-        "ja": "Airbnbと争うカンザス州の男性は、AIの利用を理由に制裁を受ける可能性がある。",
-        "en": "A Kansas man fighting Airbnb faces sanctions over his AI use."
-      },
-      "titles": {
-        "zh": "ChatGPT帮一名男子对抗Airbnb，但其AI使用可能让他付出代价",
-        "ja": "ChatGPTが男性のAirbnbとの争いを支援したが、AI利用が代償を招く可能性",
-        "en": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him."
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "category": "model",
-      "published_at": "2026-12-16T09:00:00+09:00",
-      "summaries": {
-        "zh": "Deutsche Telekom使用OpenAI模型和Codex将实时AI翻译融入通话，打破语言障碍并加速创新。",
-        "ja": "Deutsche TelekomはOpenAIのモデルとCodexを用い、通話にリアルタイムAI翻訳を組み込むことで言語の壁を越え、イノベーションを加速している。",
-        "en": "Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-      },
-      "titles": {
-        "zh": "Deutsche Telekom如何把对话转化为连接",
-        "ja": "Deutsche Telekom、会話をつながりへ変える方法",
-        "en": "How Deutsche Telekom turns conversation into connection"
-      }
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "source": "arXiv cs.AI",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "link": "https://arxiv.org/abs/2612.26213",
+      "summary": "arXiv:2612.26213v1 Announce Type: new \nAbstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
       "category": "capital",
-      "published_at": "2026-12-16T09:00:00+09:00",
+      "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "Brex正在应用安全领域测试Daybreak。其信任负责人分享了工程师在早期审查中关于警报优先排序的经验。",
-        "ja": "BrexはアプリケーションセキュリティでDaybreakをテストしている。同社のトラスト責任者は、初期レビューにおけるアラート優先付けについてエンジニアが学んだことを共有した。",
-        "en": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+        "zh": "arXiv:2612.26213v1 Announce Type: new \nAbstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security",
+        "ja": "arXiv:2612.26213v1 Announce Type: new \nAbstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security",
+        "en": "arXiv:2612.26213v1 Announce Type: new \nAbstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security"
       },
       "titles": {
-        "zh": "Brex如何测试Daybreak以加快安全审查",
-        "ja": "Brex、セキュリティレビュー高速化に向けDaybreakをテスト",
-        "en": "How Brex is testing Daybreak to speed up security reviews"
+        "zh": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+        "ja": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+        "en": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure"
       }
     },
     {
-      "source": "Hugging Face",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "link": "https://huggingface.co/blog/tokenizers-v1-release",
-      "summary": "",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "category": "general",
-      "published_at": "2026-12-16T09:00:00+09:00",
+      "source": "arXiv cs.AI",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2612.27067",
+      "summary": "arXiv:2612.27067v1 Announce Type: new \nAbstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "Hugging Face发布tokenizers v1.0.0，强调更快、正确、无处不在。",
-        "ja": "Hugging Faceは、より速く、正しく、どこでも使えることをうたうtokenizers v1.0.0を公開した。",
-        "en": "Hugging Face releases tokenizers v1.0.0: faster, correct, everywhere."
+        "zh": "arXiv:2612.27067v1 Announce Type: new \nAbstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures",
+        "ja": "arXiv:2612.27067v1 Announce Type: new \nAbstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures",
+        "en": "arXiv:2612.27067v1 Announce Type: new \nAbstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures"
       },
       "titles": {
-        "zh": "tokenizers v1.0.0：更快、正确、无处不在",
-        "ja": "tokenizers v1.0.0：より速く、正しく、どこでも",
-        "en": "tokenizers v1.0.0: Faster. Correct. Everywhere."
+        "zh": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+        "ja": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+        "en": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2612.27068",
+      "summary": "arXiv:2612.27068v1 Announce Type: new \nAbstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respo",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-17T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.27068v1 Announce Type: new \nAbstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respo",
+        "ja": "arXiv:2612.27068v1 Announce Type: new \nAbstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respo",
+        "en": "arXiv:2612.27068v1 Announce Type: new \nAbstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respo"
+      },
+      "titles": {
+        "zh": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+        "ja": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+        "en": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Are we aligned yet?",
+      "link": "https://arxiv.org/abs/2612.27075",
+      "summary": "arXiv:2612.27075v1 Announce Type: new \nAbstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as",
+      "date": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-17T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.27075v1 Announce Type: new \nAbstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as",
+        "ja": "arXiv:2612.27075v1 Announce Type: new \nAbstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as",
+        "en": "arXiv:2612.27075v1 Announce Type: new \nAbstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as"
+      },
+      "titles": {
+        "zh": "Are we aligned yet?",
+        "ja": "Are we aligned yet?",
+        "en": "Are we aligned yet?"
       }
     },
     {
       "source": "Ars Technica AI",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "date": "Tue, 15 Dec 2026 18:00:31 +0000",
-      "category": "general",
-      "published_at": "2026-12-16T03:00:31+09:00",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "date": "Thu, 17 Dec 2026 21:45:45 +0000",
+      "category": "model",
+      "published_at": "2026-12-18T06:45:45+09:00",
       "summaries": {
-        "zh": "Google发布了音乐AI Lyria 4，强调提供更多“创作控制”。DeepMind团队认为，Lyria 4可以成为用户创意表达的一部分。",
-        "ja": "Googleは、より高い「創作コントロール」を提供する音楽AI Lyria 4を発表した。DeepMindチームは、Lyria 4がユーザーの創作表現の一部になり得ると考えている。",
-        "en": "Google announced Lyria 4, a music AI with more \"creative control.\" The DeepMind team believes Lyria 4 can be an element of your creative expression."
+        "zh": "OpenAI canceled plans to unveil the gadget this year.",
+        "ja": "OpenAI canceled plans to unveil the gadget this year.",
+        "en": "OpenAI canceled plans to unveil the gadget this year."
       },
       "titles": {
-        "zh": "Google发布音乐AI Lyria 4，强调更多“创作控制”",
-        "ja": "Google、より高い「創作コントロール」をうたう音楽AI Lyria 4を発表",
-        "en": "Google announces Lyria 4 music AI with more \"creative control\""
+        "zh": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "ja": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "en": "OpenAI reportedly delays smart speaker as it mulls potential business use"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "date": "Thu, 17 Dec 2026 19:18:22 +0000",
+      "category": "general",
+      "published_at": "2026-12-18T04:18:22+09:00",
+      "summaries": {
+        "zh": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+        "ja": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+        "en": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+      },
+      "titles": {
+        "zh": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "ja": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "en": "LG announces \"AI sidekick\" software for its 2027 monitors"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "date": "Thu, 17 Dec 2026 18:29:37 +0000",
+      "category": "open_source",
+      "published_at": "2026-12-18T03:29:37+09:00",
+      "summaries": {
+        "zh": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+        "ja": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+        "en": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+      },
+      "titles": {
+        "zh": "Mistral takes aim at China’s open AI dominance with two new models",
+        "ja": "Mistral takes aim at China’s open AI dominance with two new models",
+        "en": "Mistral takes aim at China’s open AI dominance with two new models"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "date": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "category": "model",
+      "published_at": "2026-12-18T02:00:00+09:00",
+      "summaries": {
+        "zh": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+        "ja": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+        "en": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+      },
+      "titles": {
+        "zh": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "ja": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "en": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "summary": "",
+      "date": "Thu, 17 Dec 2026 22:51:03 GMT",
+      "category": "model",
+      "published_at": "2026-12-18T07:51:03+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "ja": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "date": "Thu, 17 Dec 2026 22:16:36 +0000",
+      "category": "policy",
+      "published_at": "2026-12-18T07:16:36+09:00",
+      "summaries": {
+        "zh": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "ja": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "en": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+      },
+      "titles": {
+        "zh": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "ja": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+      }
+    },
+    {
+      "source": "MIT News AI",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "date": "Thu, 17 Dec 2026 16:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-18T06:00:00+09:00",
+      "summaries": {
+        "zh": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+        "ja": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+        "en": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power."
+      },
+      "titles": {
+        "zh": "To adapt an AI model to a small device, keep its training notes concise",
+        "ja": "To adapt an AI model to a small device, keep its training notes concise",
+        "en": "To adapt an AI model to a small device, keep its training notes concise"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "date": "Thu, 17 Dec 2026 20:58:38 +0000",
+      "category": "us_china",
+      "published_at": "2026-12-18T05:58:38+09:00",
+      "summaries": {
+        "zh": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "ja": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "en": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+      },
+      "titles": {
+        "zh": "Mercor acknowledges customers paused projects after security incident",
+        "ja": "Mercor acknowledges customers paused projects after security incident",
+        "en": "Mercor acknowledges customers paused projects after security incident"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "date": "Thu, 17 Dec 2026 20:52:29 +0000",
+      "category": "policy",
+      "published_at": "2026-12-18T05:52:29+09:00",
+      "summaries": {
+        "zh": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "ja": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "en": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+      },
+      "titles": {
+        "zh": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "ja": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "en": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "date": "Thu, 17 Dec 2026 19:55:41 +0000",
+      "category": "us_china",
+      "published_at": "2026-12-18T04:55:41+09:00",
+      "summaries": {
+        "zh": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "ja": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "en": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+      },
+      "titles": {
+        "zh": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "ja": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "en": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
+      "date": "Thu, 17 Dec 2026 19:30:32 +0000",
+      "category": "general",
+      "published_at": "2026-12-18T04:30:32+09:00",
+      "summaries": {
+        "zh": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
+        "ja": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
+        "en": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex"
+      },
+      "titles": {
+        "zh": "Small pipes could be a big business—if Autofac can automate it",
+        "ja": "Small pipes could be a big business—if Autofac can automate it",
+        "en": "Small pipes could be a big business—if Autofac can automate it"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+      "category": "model",
+      "published_at": "2026-12-18T04:24:18+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "ja": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "en": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "date": "Thu, 17 Dec 2026 18:09:35 +0000",
+      "category": "general",
+      "published_at": "2026-12-18T03:09:35+09:00",
+      "summaries": {
+        "zh": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+        "ja": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+        "en": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+      },
+      "titles": {
+        "zh": "Lovable now lets you vibe-code native iOS and Android apps",
+        "ja": "Lovable now lets you vibe-code native iOS and Android apps",
+        "en": "Lovable now lets you vibe-code native iOS and Android apps"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "date": "Thu, 17 Dec 2026 17:52:43 GMT",
+      "category": "model",
+      "published_at": "2026-12-18T02:52:43+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "ja": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
       }
     },
     {
       "source": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
       "category": "model",
-      "published_at": "2026-12-16T03:00:00+09:00",
+      "published_at": "2026-12-18T02:00:00+09:00",
       "summaries": {
-        "zh": "OpenAI使用GPT-6 Cyber和动态怪异机器编程评估了一项NGINX HTTP/2漏洞。一些缺陷可能比此前认为的更易被可靠利用。",
-        "ja": "OpenAIはGPT-6 Cyberと動的ウィアードマシンプログラミングを用いてNGINX HTTP/2の脆弱性を評価した。一部の欠陥は従来考えられていたよりも確実に悪用できる可能性がある。",
-        "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        "zh": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "ja": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
       },
       "titles": {
-        "zh": "动态怪异机器编程",
-        "ja": "動的ウィアードマシンプログラミング",
-        "en": "Dynamic Weird Machine Programming"
+        "zh": "Global post-election report",
+        "ja": "Global post-election report",
+        "en": "Global post-election report"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "date": "Thu, 17 Dec 2026 12:00:05 +0000",
+      "category": "open_source",
+      "published_at": "2026-12-17T21:00:05+09:00",
+      "summaries": {
+        "zh": "Experts explain why open models don’t work quite like open source software.",
+        "ja": "Experts explain why open models don’t work quite like open source software.",
+        "en": "Experts explain why open models don’t work quite like open source software."
+      },
+      "titles": {
+        "zh": "Open models had a moment this year: Here's what you need to know about them.",
+        "ja": "Open models had a moment this year: Here's what you need to know about them.",
+        "en": "Open models had a moment this year: Here's what you need to know about them."
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "summaries": {
+        "zh": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+        "ja": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+        "en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+      },
+      "titles": {
+        "zh": "PerfectTed is making AI everyone’s advantage",
+        "ja": "PerfectTed is making AI everyone’s advantage",
+        "en": "PerfectTed is making AI everyone’s advantage"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "summary": "",
+      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "category": "capital",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "ja": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "summary": "",
+      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "category": "general",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "SmolSwarm: learning to collaborate through self-distillation",
+        "ja": "SmolSwarm: learning to collaborate through self-distillation",
+        "en": "SmolSwarm: learning to collaborate through self-distillation"
       }
     }
   ]
