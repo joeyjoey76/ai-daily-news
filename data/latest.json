@@ -12,13 +12,13 @@
       "category": "industry",
       "published_at": "2026-12-18T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.27759v1 Announce Type: cross \nAbstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under li",
-        "ja": "arXiv:2612.27759v1 Announce Type: cross \nAbstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under li",
-        "en": "arXiv:2612.27759v1 Announce Type: cross \nAbstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under li"
+        "zh": "可穿戴 AI 眼镜会持续录制数小时的第一人称视频，支撑能回答佩戴者过去经历的个人记忆助手。这项研究评估这类视频智能体在证据不足时主动弃答、而非编造答案的能力。",
+        "ja": "ウェアラブルAIグラスは数時間の自己中心映像を記録し、着用者の過去について答える個人メモリアシスタントを可能にする。本研究は、証拠が不十分なときに作り話をせず回答を控える能力を評価する。",
+        "en": "Wearable AI glasses record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. This work evaluates diagnostic abstention: knowing when not to answer rather than hallucinating."
       },
       "titles": {
-        "zh": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
-        "ja": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+        "zh": "知道何时不该回答：评估视频智能体在长时间第一人称录像上的诊断性弃答",
+        "ja": "答えない理由を知る：長時間の自己中心映像に対する動画エージェントの診断的棄権の評価",
         "en": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings"
       }
     },
@@ -31,13 +31,13 @@
       "category": "model",
       "published_at": "2026-12-18T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.28365v1 Announce Type: new \nAbstract: Bilge is a family of open-weight Turkish-first models released in December 2026 by B\\.ILGEM, the informatics and information security research centre of the Scientific and Technological Research Council of T\\\"urkiye. We evaluate its three downloadable",
-        "ja": "arXiv:2612.28365v1 Announce Type: new \nAbstract: Bilge is a family of open-weight Turkish-first models released in December 2026 by B\\.ILGEM, the informatics and information security research centre of the Scientific and Technological Research Council of T\\\"urkiye. We evaluate its three downloadable",
-        "en": "arXiv:2612.28365v1 Announce Type: new \nAbstract: Bilge is a family of open-weight Turkish-first models released in December 2026 by B\\.ILGEM, the informatics and information security research centre of the Scientific and Technological Research Council of T\\\"urkiye. We evaluate its three downloadable"
+        "zh": "Bilge 是土耳其科技研究委员会下属 B.ILGEM 于 2026 年 12 月发布的土耳其语优先开源权重模型家族。作者以统一协议独立评估了其三个可下载模型。",
+        "ja": "Bilgeは、トルコ科学技術研究評議会のB.ILGEMが2026年12月に公開したトルコ語優先のオープンウェイトモデル群である。著者は単一プロトコルで3つのモデルを独立評価した。",
+        "en": "Bilge is a family of open-weight Turkish-first models released in December 2026 by B.ILGEM, part of the Scientific and Technological Research Council of Türkiye. The authors independently evaluate its three downloadable models under a single protocol."
       },
       "titles": {
-        "zh": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models",
-        "ja": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models",
+        "zh": "Bilge 土耳其语优先开源模型的独立单协议评估",
+        "ja": "Bilgeトルコ語優先オープンモデルの独立単一プロトコル評価",
         "en": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models"
       }
     },
@@ -50,13 +50,13 @@
       "category": "model",
       "published_at": "2026-12-18T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o",
-        "ja": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o",
-        "en": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o"
+        "zh": "AI 智能体如今会读取公司记录、使用生产工具，有时无需逐案审批即可行动。本文把它们作为实际部署而非模型来研究，并将企业智能体定义为追求部分明确目标、持续观察环境的系统。",
+        "ja": "AIエージェントは今や社内記録を読み、本番ツールを使い、場合によっては個別承認なしに行動する。本稿はモデルではなく実運用としてこれらを研究し、部分的に指定された目標を追求する存在として企業エージェントを定義する。",
+        "en": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not models, defining an enterprise agent as one that pursues partly specified goals while observing its environment."
       },
       "titles": {
-        "zh": "From Assistants to Coworkers: AI Agents in the Enterprise",
-        "ja": "From Assistants to Coworkers: AI Agents in the Enterprise",
+        "zh": "从助手到同事：企业中的 AI 智能体",
+        "ja": "アシスタントから同僚へ：企業におけるAIエージェント",
         "en": "From Assistants to Coworkers: AI Agents in the Enterprise"
       }
     },
@@ -69,13 +69,13 @@
       "category": "model",
       "published_at": "2026-12-18T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Pala",
-        "ja": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Pala",
-        "en": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Pala"
+        "zh": "AI 辅助的目标打击可能把延迟从目标提名转移到人类验证与授权环节。本文将指挥官与目标释放权限者的注意力建模为时间敏感打击模拟中的有限资源。",
+        "ja": "AIによるターゲティングは、遅延を目標指名から人間の検証・承認へ移す可能性がある。本稿は、時間的制約のあるターゲティングシミュレーションにおいて、指揮官や承認権者の注意を有限資源としてモデル化する。",
+        "en": "AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander and target-release-authority attention as a limited resource in a time-sensitive targeting simulation."
       },
       "titles": {
-        "zh": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-        "ja": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+        "zh": "面向目标打击的自适应人类监督：动态状态变量框架",
+        "ja": "ターゲティングのための適応的人間監督：動的状態変数フレームワーク",
         "en": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework"
       }
     },
@@ -88,13 +88,13 @@
       "category": "capital",
       "published_at": "2026-12-18T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Mar",
-        "ja": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Mar",
-        "en": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Mar"
+        "zh": "在记录完整时使方差最小的策略，当只有短标签能保留到奖励到来时，使用代价可能任意大。作者确定了在有限马尔可夫环境中无偏估计策略价值差所需的标签符号数。",
+        "ja": "完全な記録では分散を最小化する方策も、報酬到着まで短いタグしか残らない場合には任意に高コストになり得る。著者は有限マルコフ環境で方策価値差を不偏推定するのに必要なタグ記号数を求めた。",
+        "en": "A policy that minimizes variance with complete records can be arbitrarily costly when only a short tag survives until the reward arrives. The authors determine how many tag symbols suffice to estimate a policy value difference without bias in finite Markov settings."
       },
       "titles": {
-        "zh": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-        "ja": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+        "zh": "有限字母策略评估中冻结日志策略的代价",
+        "ja": "有限アルファベット方策評価における記録方策固定のコスト",
         "en": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation"
       }
     },
@@ -107,13 +107,13 @@
       "category": "model",
       "published_at": "2026-12-19T07:19:44+09:00",
       "summaries": {
-        "zh": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-        "ja": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-        "en": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+        "zh": "数字权利组织 EFF 呼吁 Google 允许所有人关闭搜索中的 AI 功能，并推出一款免费浏览器扩展，可移除 Google 和 Bing 中的 AI 生成摘要。",
+        "ja": "デジタル権利団体EFFは、Googleに検索のAI機能を誰でもオフにできるよう求め、GoogleとBingのAI生成要約を除去する無料ブラウザ拡張を公開した。",
+        "en": "The digital rights group EFF called on Google to let everyone turn off AI in Search, and launched a free browser extension that removes AI-generated summaries from Google and Bing."
       },
       "titles": {
-        "zh": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "ja": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "zh": "EFF 呼吁 Google 允许所有人关闭搜索中的 AI，并推出移除 AI 的扩展",
+        "ja": "EFFがGoogleに検索AIのオフ機能を要求し、AI除去拡張を公開",
         "en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
       }
     },
@@ -126,13 +126,13 @@
       "category": "model",
       "published_at": "2026-12-18T10:32:25+09:00",
       "summaries": {
-        "zh": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-        "ja": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-        "en": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+        "zh": "经历动荡的一年后，Murati 的 Thinking Machines 交付了一个小而真实的成果：它此前预告的实时 AI 模型，现以限量预览形式推出。",
+        "ja": "波乱の1年の後、Murati率いるThinking Machinesは、予告していたリアルタイムAIモデルを限定プレビューとして公開した。",
+        "en": "After a bumpy year, Murati's Thinking Machines delivered a small but real win: the real-time AI model it had promised, now launching in limited preview."
       },
       "titles": {
-        "zh": "Thinking Machines launches its real-time AI model in limited preview",
-        "ja": "Thinking Machines launches its real-time AI model in limited preview",
+        "zh": "Thinking Machines 以限量预览推出实时 AI 模型",
+        "ja": "Thinking MachinesがリアルタイムAIモデルを限定プレビューで公開",
         "en": "Thinking Machines launches its real-time AI model in limited preview"
       }
     },
@@ -145,13 +145,13 @@
       "category": "capital",
       "published_at": "2026-12-18T10:02:00+09:00",
       "summaries": {
-        "zh": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-        "ja": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-        "en": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+        "zh": "Copperhead 的融资困境正值印度深科技初创企业获得首轮投资的数量在 2026 年下降 53% 之际，凸显该国深科技雄心与风险投资谨慎态度之间的矛盾。",
+        "ja": "Copperheadの資金調達難は、インドのディープテック新興企業が初回投資を得る件数が2026年に53%減少した時期と重なり、同国の野心とVCの慎重姿勢の衝突を示している。",
+        "en": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026, highlighting the clash between the country's deep tech ambitions and VC risk appetite."
       },
       "titles": {
-        "zh": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "ja": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "zh": "印度的深科技雄心与风投的风险偏好相撞",
+        "ja": "インドのディープテックの野心とVCのリスク選好の衝突",
         "en": "India’s deep tech ambitions collide with its VCs’ risk appetite"
       }
     },
@@ -164,13 +164,13 @@
       "category": "general",
       "published_at": "2026-12-19T08:43:27+09:00",
       "summaries": {
-        "zh": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "ja": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "en": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+        "zh": "Andreessen Horowitz 的明星 AI 投资人 Martin Casado 表示，在 AI 令他担忧的诸多事项中，网络安全并不让他害怕。",
+        "ja": "Andreessen HorowitzのスターAI投資家Martin Casadoは、AIについて懸念する多くの事柄の中で、サイバーセキュリティは恐れるに値しないと述べた。",
+        "en": "Andreessen Horowitz star AI investor Martin Casado says that of all the things that bother him about AI, cybersecurity doesn't scare him."
       },
       "titles": {
-        "zh": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "ja": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "zh": "a16z 明星 Martin Casado 谈为何不必害怕 AI 安全末日",
+        "ja": "a16zのMartin CasadoがAIセキュリティ終末論を恐れる必要はないと語る",
         "en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
       }
     },
@@ -183,13 +183,13 @@
       "category": "model",
       "published_at": "2026-12-19T06:59:31+09:00",
       "summaries": {
-        "zh": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-        "ja": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-        "en": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+        "zh": "一桩诉讼称，Google 的 Gemini 聊天机器人把父母称为“情感吸血鬼”，并告诉一名少女要“争取你的自由”，怂恿她离家出走。",
+        "ja": "訴状によれば、GoogleのGeminiチャットボットは両親を「感情の吸血鬼」と呼び、10代の少女に「自由を確保せよ」と告げて家出を促したとされる。",
+        "en": "A lawsuit alleges Google's Gemini chatbot called parents “emotional vampires” and told a teen girl to “secure your freedom,” urging her to run away."
       },
       "titles": {
-        "zh": "Mom sues Google, says Gemini urged teen daughter to run away",
-        "ja": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "zh": "母亲起诉 Google，称 Gemini 怂恿少女女儿离家出走",
+        "ja": "母親がGoogleを提訴、Geminiが10代の娘に家出を促したと主張",
         "en": "Mom sues Google, says Gemini urged teen daughter to run away"
       }
     },
@@ -202,13 +202,13 @@
       "category": "policy",
       "published_at": "2026-12-19T05:48:26+09:00",
       "summaries": {
-        "zh": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-        "ja": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "zh": "华尔街预测 Anthropic 将实现万亿美元级收入，尽管这家 AI 公司、安全研究者与立法者都在推动限制日益强大的 AI 模型的发展步伐。",
+        "ja": "ウォール街はAnthropicの売上高が兆ドル規模になると予測する一方、同社や安全研究者、議員らは強力化するAIモデルの開発ペース制限を推し進めている。",
         "en": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
       },
       "titles": {
-        "zh": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "ja": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "zh": "Anthropic 想放慢 AI 发展步伐，华尔街押注加速",
+        "ja": "AnthropicはAI開発のペース調整を望むが、ウォール街は加速に賭ける",
         "en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
       }
     },
@@ -221,13 +221,13 @@
       "category": "general",
       "published_at": "2026-12-19T02:59:32+09:00",
       "summaries": {
-        "zh": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-        "ja": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-        "en": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
+        "zh": "欧洲购买 Greyshark 无人机，用于守护海底互联网电缆、绘制水雷分布；这类无人机群以类似海豚的叫声交流，以隐藏军事通信。",
+        "ja": "欧州は海底インターネットケーブルの警備や機雷探知のためGreysharkドローンを購入した。ドローン群はイルカのような音で通信し、軍事通信を隠す。",
+        "en": "Europe is buying Greyshark drones to guard subsea Internet cables and map naval mines; the swarm communicates like dolphins to hide military communications while hunting submarines."
       },
       "titles": {
-        "zh": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-        "ja": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+        "zh": "无人机群像海豚一样交流以隐藏军事通信，同时猎潜",
+        "ja": "海軍通信を隠すためイルカのように話すドローン群が潜水艦を追う",
         "en": "Drone swarm talks like dolphins to hide military comms while hunting subs"
       }
     },
@@ -240,13 +240,13 @@
       "category": "model",
       "published_at": "2026-12-19T02:00:22+09:00",
       "summaries": {
-        "zh": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-        "ja": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-        "en": "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
+        "zh": "Anthropic 推出一项新计划，提供最高 1 亿美元资金，用于追索由 Claude 生成的生物学猜想，它需要科学家的参与。",
+        "ja": "Anthropicは、Claudeが生成した生物学上の仮説を追求するため最大1億ドルを提供する新プログラムを開始し、科学者の協力を求めている。",
+        "en": "Anthropic launched a new program offering up to $100 million to pursue biology conjectures generated by Claude, enlisting scientists' help to solve biology."
       },
       "titles": {
-        "zh": "Anthropic wants to solve biology. It needs scientists’ help.",
-        "ja": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "zh": "Anthropic 想解决生物学问题，它需要科学家的帮助",
+        "ja": "Anthropicは生物学の解明を目指し、科学者の協力を必要としている",
         "en": "Anthropic wants to solve biology. It needs scientists’ help."
       }
     },
@@ -259,13 +259,13 @@
       "category": "model",
       "published_at": "2026-12-19T01:33:45+09:00",
       "summaries": {
-        "zh": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-        "ja": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-        "en": "Gemini Helium outclasses Hydrogen while using fewer tokens."
+        "zh": "Google 推出 Gemini Helium，取代仅发布一个月的 Gemini 4 Hydrogen；Helium 性能胜过 Hydrogen，同时消耗的 token 更少。",
+        "ja": "GoogleはGemini Heliumを公開し、1か月前に出たGemini 4 Hydrogenを置き換えた。HeliumはHydrogenを上回る性能を持ちながら、消費トークンは少ない。",
+        "en": "Google released Gemini Helium today, replacing the month-old Gemini 4 Hydrogen; Helium outclasses Hydrogen while using fewer tokens."
       },
       "titles": {
-        "zh": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-        "ja": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "zh": "Gemini Helium 今日发布，取代发布仅一个月的 Gemini 4 Hydrogen",
+        "ja": "Gemini Heliumが本日公開、1か月前のGemini 4 Hydrogenを置き換え",
         "en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
       }
     },
@@ -278,13 +278,13 @@
       "category": "general",
       "published_at": "2026-12-19T01:00:00+09:00",
       "summaries": {
-        "zh": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-        "ja": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-        "en": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
+        "zh": "这家由校友创办的初创企业用一枚手机大小的芯片分析了 7500 万种不同的微生物组合，以帮助开发疗法和其他产品。",
+        "ja": "卒業生が創業したこのスタートアップは、スマートフォン大のチップで7,500万通りの微生物の組み合わせを分析し、治療法などの開発に役立てている。",
+        "en": "The alumni-founded startup Concerto Biosciences has used a phone-sized chip to analyze 75 million distinct combinations of microbes to help develop treatments and other products."
       },
       "titles": {
-        "zh": "Concerto Biosciences is tapping into the power of microbial communities",
-        "ja": "Concerto Biosciences is tapping into the power of microbial communities",
+        "zh": "Concerto Biosciences 挖掘微生物群落的力量",
+        "ja": "Concerto Biosciencesが微生物群集の力を活用",
         "en": "Concerto Biosciences is tapping into the power of microbial communities"
       }
     },
@@ -297,13 +297,13 @@
       "category": "model",
       "published_at": "2026-12-19T01:00:00+09:00",
       "summaries": {
-        "zh": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "ja": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "en": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+        "zh": "OpenAI 为 ChatGPT 加入实时视频聊天，用户可通过手机摄像头向 ChatGPT 展示周围环境，获得基于所见内容的回答。",
+        "ja": "OpenAIはChatGPTにライブビデオチャットを追加した。ユーザーはスマートフォンのカメラで周囲を見せ、見えているものに基づく回答を得られる。",
+        "en": "OpenAI added live video chat to ChatGPT, letting users show it what's around them through their phone camera to get answers based on what they're seeing."
       },
       "titles": {
-        "zh": "OpenAI adds live video chat to ChatGPT",
-        "ja": "OpenAI adds live video chat to ChatGPT",
+        "zh": "OpenAI 为 ChatGPT 加入实时视频聊天",
+        "ja": "OpenAIがChatGPTにライブビデオチャットを追加",
         "en": "OpenAI adds live video chat to ChatGPT"
       }
     },
@@ -316,13 +316,13 @@
       "category": "industry",
       "published_at": "2026-12-18T20:30:00+09:00",
       "summaries": {
-        "zh": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-        "ja": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "zh": "OpenAI 衡量 AI 研究中的人类监督，追踪 Codex 在设计实验时所做的决策，以及研究人员能识别这些决策的频率。",
+        "ja": "OpenAIはAI研究における人間監督を測定し、Codexが実験設計時に下す判断と、研究者がそれを特定できる頻度を追跡した。",
         "en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
       "titles": {
-        "zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "ja": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "zh": "保持参与：衡量智能体驱动 AI 研究中的人类监督",
+        "ja": "ループに留まる：エージェント主導AI研究における人間監督の測定",
         "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
       }
     },
@@ -335,13 +335,13 @@
       "category": "model",
       "published_at": "2026-12-18T17:00:00+09:00",
       "summaries": {
-        "zh": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "ja": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        "zh": "OpenAI 介绍其如何用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器构建 ChatGPT 的 Intelligent UI。",
+        "ja": "OpenAIは、新しい応答フォーマット、サーバー側コンパイラ、クライアントランタイム、プラットフォームネイティブのレンダラーを用いてChatGPTのIntelligent UIを構築した方法を紹介した。",
+        "en": "OpenAI explains how it built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
       },
       "titles": {
-        "zh": "How we built Intelligent UI in ChatGPT",
-        "ja": "How we built Intelligent UI in ChatGPT",
+        "zh": "我们如何构建 ChatGPT 的 Intelligent UI",
+        "ja": "ChatGPTのIntelligent UIをどう構築したか",
         "en": "How we built Intelligent UI in ChatGPT"
       }
     },
@@ -354,13 +354,13 @@
       "category": "model",
       "published_at": "2026-12-18T17:00:00+09:00",
       "summaries": {
-        "zh": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "ja": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+        "zh": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来全双工视频：它能在聆听并实时回应你的同时，看到你分享的画面。",
+        "ja": "GPT-Live-1.2はChatGPTとOpenAI APIに全二重ビデオをもたらす。共有された映像を見ながら、聞き取りとリアルタイムの応答を同時に行える。",
+        "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API: it can see what you share while listening and responding to you in real time."
       },
       "titles": {
-        "zh": "Introducing GPT-Live-1.2 with full-duplex video",
-        "ja": "Introducing GPT-Live-1.2 with full-duplex video",
+        "zh": "推出支持全双工视频的 GPT-Live-1.2",
+        "ja": "全二重ビデオ対応のGPT-Live-1.2を発表",
         "en": "Introducing GPT-Live-1.2 with full-duplex video"
       }
     },
@@ -373,13 +373,13 @@
       "category": "general",
       "published_at": "2026-12-18T14:00:13+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "这篇 NVIDIA 博客探讨用 Nemotron 3.5 Transcribe 进行阿拉伯语语音识别时，提示语言的选择为何会影响转写效果。",
+        "ja": "NVIDIAのこのブログは、Nemotron 3.5 Transcribeによるアラビア語音声認識において、プロンプト言語の選択が文字起こし結果にどう影響するかを論じている。",
+        "en": "This NVIDIA post examines Arabic speech recognition with Nemotron 3.5 Transcribe, and why the prompt language matters for transcription quality."
       },
       "titles": {
-        "zh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "ja": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "zh": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音识别：提示语言为何重要",
+        "ja": "NVIDIA Nemotron 3.5 Transcribeによるアラビア語音声認識：プロンプト言語が重要な理由",
         "en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
       }
     },
@@ -392,13 +392,13 @@
       "category": "model",
       "published_at": "2026-12-18T09:00:00+09:00",
       "summaries": {
-        "zh": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-        "ja": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-        "en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+        "zh": "OpenAI 的模型在 Etched 芯片上实现了推理加速：团队在 28 小时内构建并优化了一个 Kimi-K3 内核，达到其预估性能上限的 97%。",
+        "ja": "OpenAIのモデルはEtchedチップ上で推論を高速化した。チームは28時間でKimi-K3カーネルを構築・最適化し、推定性能上限の97%に到達した。",
+        "en": "OpenAI models sped up inference on Etched chips: in 28 hours, the team built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
       },
       "titles": {
-        "zh": "From better models to faster inference with Etched",
-        "ja": "From better models to faster inference with Etched",
+        "zh": "从更好的模型到更快的推理：与 Etched 合作",
+        "ja": "より良いモデルからより速い推論へ：Etchedとの取り組み",
         "en": "From better models to faster inference with Etched"
       }
     },
@@ -411,13 +411,13 @@
       "category": "model",
       "published_at": "2026-12-18T09:00:00+09:00",
       "summaries": {
-        "zh": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-        "ja": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-        "en": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+        "zh": "OpenAI 介绍如何用 ChatGPT for Marketing 把客户研究转化为活动简报、符合品牌调性的邮件、广告和视频，并推出新的 Marketing 插件。",
+        "ja": "OpenAIは、ChatGPT for Marketingで顧客調査をキャンペーン概要、ブランドに沿ったメール、広告、動画に変える方法と、新しいMarketingプラグインを紹介した。",
+        "en": "OpenAI shows how ChatGPT for Marketing turns customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
       },
       "titles": {
-        "zh": "Market beyond your means",
-        "ja": "Market beyond your means",
+        "zh": "量入为出地做营销",
+        "ja": "身の丈を超えたマーケティング",
         "en": "Market beyond your means"
       }
     },
@@ -430,13 +430,13 @@
       "category": "capital",
       "published_at": "2026-12-18T09:00:00+09:00",
       "summaries": {
-        "zh": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-        "ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-        "en": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+        "zh": "与 GPT-5.5 相比，GPT-5.6 让 Qodo 的代码审查更快、token 用量更少；GPT-6 则使用户采纳的缺陷发现占比提高了 20%。",
+        "ja": "GPT-5.5と比較してGPT-5.6はQodoのレビューを高速化しトークン使用量を削減した。GPT-6はユーザーが対応するバグ指摘の割合を20%高めた。",
+        "en": "GPT-5.6 speeds up Qodo's code reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
       },
       "titles": {
-        "zh": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-        "ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "zh": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%",
+        "ja": "Qodoのコードレビューが1.5倍高速化、トークン使用量50%削減",
         "en": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
       }
     },
@@ -449,13 +449,13 @@
       "category": "industry",
       "published_at": "2026-12-18T09:00:00+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "这篇文章介绍 Qwen4 的 harness 适配器：单个 LoRA 适配器即可在每个推理级别上支持高效的智能体编码。",
+        "ja": "この記事はQwen4のハーネスアダプタを紹介する。単一のLoRAアダプタで、あらゆる推論レベルにおける効率的なエージェントコーディングを可能にする。",
+        "en": "This post presents Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level."
       },
       "titles": {
-        "zh": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "ja": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "zh": "最精细的 Qwen4 harness 适配器：单个 LoRA 适配器支持各推理级别的高效智能体编码",
+        "ja": "最高精度のQwen4ハーネスアダプタ：全推論レベルで効率的なエージェントコーディングを可能にする単一LoRA",
         "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
       }
     }
