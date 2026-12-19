@@ -12,13 +12,13 @@
       "category": "industry",
       "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.25628v1 Announce Type: new \nAbstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recogn",
-        "ja": "arXiv:2612.25628v1 Announce Type: new \nAbstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recogn",
-        "en": "arXiv:2612.25628v1 Announce Type: new \nAbstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recogn"
+        "zh": "AI 智能体正在重塑科学发现，帮助科学家提出假设、设计实验并解读数据。在一些实验室中，智能体已经能够操作设备，并决定下一步测量什么。",
+        "ja": "AIエージェントは、科学者が仮説を立て、実験を設計し、データを解釈するのを助けることで科学的発見を変えつつある。一部の研究室では、エージェントがすでに機器を操作し、次に何を測定するかを決めている。",
+        "en": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments and interpret data. In some laboratories, agents now operate equipment and decide what to measure next."
       },
       "titles": {
-        "zh": "FEAL: The First Exam for Agentic Laboratories",
-        "ja": "FEAL: The First Exam for Agentic Laboratories",
+        "zh": "FEAL：智能体实验室的首个考试",
+        "ja": "FEAL：エージェント型研究室向け初の試験",
         "en": "FEAL: The First Exam for Agentic Laboratories"
       }
     },
@@ -31,13 +31,13 @@
       "category": "capital",
       "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.26213v1 Announce Type: new \nAbstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security",
-        "ja": "arXiv:2612.26213v1 Announce Type: new \nAbstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security",
-        "en": "arXiv:2612.26213v1 Announce Type: new \nAbstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security"
+        "zh": "论文提出数字世界模型（DWM），这是一类学习云物理特性的新型世界模型。云基础设施停机每年已造成数千亿美元损失，而 AI 智能体正在增加系统故障与安全风险。",
+        "ja": "本論文は、クラウドの物理を学習する新しい世界モデルの一群であるデジタル世界モデル（DWM）を提案する。クラウドインフラの停止はすでに年間数千億ドルの損失を生んでおり、AIエージェントがシステム障害やセキュリティリスクを増やしている。",
+        "en": "The paper introduces Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security risks."
       },
       "titles": {
-        "zh": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-        "ja": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+        "zh": "数字世界模型：通过学习基础设施物理特性实现云端预见",
+        "ja": "デジタル世界モデル：インフラの物理を学習してクラウドの先を見通す",
         "en": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure"
       }
     },
@@ -50,13 +50,13 @@
       "category": "model",
       "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.27067v1 Announce Type: new \nAbstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures",
-        "ja": "arXiv:2612.27067v1 Announce Type: new \nAbstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures",
-        "en": "arXiv:2612.27067v1 Announce Type: new \nAbstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures"
+        "zh": "网页智能体通过直接操作浏览器来自动化复杂的在线工作流。目前最强的智能体建立在封闭 API 背后的专有模型之上，而少数开放替代方案并未公开其训练过程的完整细节。",
+        "ja": "Webエージェントは、Webブラウザを直接操作して複雑なオンライン業務を自動化する。現在最強のエージェントは閉じたAPIの背後にある専有モデルで作られており、数少ないオープンな代替案も学習手順の詳細を完全には公開していない。",
+        "en": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures."
       },
       "titles": {
-        "zh": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-        "ja": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+        "zh": "MolmoWeb2：以强化学习推进开放视觉网页智能体",
+        "ja": "MolmoWeb2：強化学習でオープンな視覚Webエージェントを前進",
         "en": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning"
       }
     },
@@ -69,13 +69,13 @@
       "category": "model",
       "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.27068v1 Announce Type: new \nAbstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respo",
-        "ja": "arXiv:2612.27068v1 Announce Type: new \nAbstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respo",
-        "en": "arXiv:2612.27068v1 Announce Type: new \nAbstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respo"
+        "zh": "在多轮心理咨询中，一次干预会影响来访者在后续轮次中披露的内容。对录制对话进行监督微调能教会模型模仿单条回复，却无法让它观察来访者的反应。",
+        "ja": "複数セッションのカウンセリングでは、一度の介入が後のセッションでクライアントが打ち明ける内容を左右する。録音された対話による教師ありファインチューニングは、モデルに個々の返答の模倣を教えるものの、クライアントの反応を観察する機会を与えない。",
+        "en": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond."
       },
       "titles": {
-        "zh": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
-        "ja": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+        "zh": "Lyncia-o1：通过交互式强化学习学习多轮心理咨询",
+        "ja": "Lyncia-o1：対話型強化学習で複数セッションのカウンセリングを学習",
         "en": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning"
       }
     },
@@ -88,13 +88,13 @@
       "category": "model",
       "published_at": "2026-12-17T14:00:00+09:00",
       "summaries": {
-        "zh": "arXiv:2612.27075v1 Announce Type: new \nAbstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as",
-        "ja": "arXiv:2612.27075v1 Announce Type: new \nAbstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as",
-        "en": "arXiv:2612.27075v1 Announce Type: new \nAbstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as"
+        "zh": "大语言模型是首批能够生成开放式、类人语言的人工制品。越来越多的研究表明，它们的激活模式可以预测人类的神经反应。",
+        "ja": "大規模言語モデルは、自由な人間らしい言語を生み出せる初めての人工物である。その活性化パターンが人間の神経反応を予測できることを示唆する研究が増えている。",
+        "en": "Large language models are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses."
       },
       "titles": {
-        "zh": "Are we aligned yet?",
-        "ja": "Are we aligned yet?",
+        "zh": "我们已经对齐了吗？",
+        "ja": "私たちはもうアライメントできているのか？",
         "en": "Are we aligned yet?"
       }
     },
@@ -107,13 +107,13 @@
       "category": "model",
       "published_at": "2026-12-18T06:45:45+09:00",
       "summaries": {
-        "zh": "OpenAI canceled plans to unveil the gadget this year.",
-        "ja": "OpenAI canceled plans to unveil the gadget this year.",
-        "en": "OpenAI canceled plans to unveil the gadget this year."
+        "zh": "据报，OpenAI 已推迟其智能音箱的发布，并正在考虑潜在的商业用途。该公司取消了今年推出这款设备的计划。",
+        "ja": "OpenAIは、潜在的な業務利用を検討するなかでスマートスピーカーの発表を延期したと報じられている。同社は今年この機器を披露する計画を取りやめた。",
+        "en": "OpenAI has reportedly delayed its smart speaker while considering potential business use. The company canceled plans to unveil the gadget this year."
       },
       "titles": {
-        "zh": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-        "ja": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "zh": "据报 OpenAI 推迟智能音箱发布，正考虑其商业用途",
+        "ja": "OpenAI、スマートスピーカーの発表を延期か　業務利用を検討",
         "en": "OpenAI reportedly delays smart speaker as it mulls potential business use"
       }
     },
@@ -126,13 +126,13 @@
       "category": "general",
       "published_at": "2026-12-18T04:18:22+09:00",
       "summaries": {
-        "zh": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-        "ja": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-        "en": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+        "zh": "LG 发布了面向其 2027 年显示器的“AI 副手”软件。借助 AIbyME，新款显示器可以留出专门用于聊天机器人的区域。",
+        "ja": "LGは2027年モニター向けの「AIサイドキック」ソフトウェアを発表した。AIbyMEにより、新しいモニターにはチャットボット専用のエリアを設けることができる。",
+        "en": "LG has announced \"AI sidekick\" software for its 2027 monitors. With AIbyME, the new monitors can have an area dedicated to a chatbot."
       },
       "titles": {
-        "zh": "LG announces \"AI sidekick\" software for its 2027 monitors",
-        "ja": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "zh": "LG 发布面向 2027 年显示器的“AI 副手”软件",
+        "ja": "LG、2027年モニター向け「AIサイドキック」ソフトウェアを発表",
         "en": "LG announces \"AI sidekick\" software for its 2027 monitors"
       }
     },
@@ -145,13 +145,13 @@
       "category": "open_source",
       "published_at": "2026-12-18T03:29:37+09:00",
       "summaries": {
-        "zh": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-        "ja": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-        "en": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+        "zh": "法国 AI 初创公司 Mistral 发布了两款体积更小、能力出众的开放权重模型，在性能和效率上可与中国竞争对手匹敌，目标是引领 AI 前沿。",
+        "ja": "フランスのAIスタートアップMistralは、性能と効率で中国の競合に匹敵する小型で高性能なオープンウェイトモデル2種を発表した。AIの最前線をリードすることを狙っている。",
+        "en": "Mistral, a French AI startup, has released two smaller, highly capable open-weight models rivaling Chinese competitors on performance and efficiency as it aims to lead the AI frontier."
       },
       "titles": {
-        "zh": "Mistral takes aim at China’s open AI dominance with two new models",
-        "ja": "Mistral takes aim at China’s open AI dominance with two new models",
+        "zh": "Mistral 推出两款新模型，向中国开放 AI 主导地位发起挑战",
+        "ja": "Mistral、中国のオープンAI優位に挑む新モデル2種を発表",
         "en": "Mistral takes aim at China’s open AI dominance with two new models"
       }
     },
@@ -164,13 +164,13 @@
       "category": "model",
       "published_at": "2026-12-18T02:00:00+09:00",
       "summaries": {
-        "zh": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-        "ja": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-        "en": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+        "zh": "Pocket 表示已售出 60 万台设备，并正准备推出一款工作自动化智能体。该公司目前的年化收入运行率达 2 亿美元，高于今年早些时候的 1 亿美元，软件占其收入的 30% 至 40%。",
+        "ja": "Pocketは、業務自動化エージェントの投入準備を進めるなかで、販売台数が60万台に達したと発表した。同社の年換算売上高は現在2億ドルで、今年初めの1億ドルから増加しており、ソフトウェアが売上の30〜40％を占める。",
+        "en": "Pocket says it has sold 600,000 devices as it prepares to launch an agent for work automation. The company currently has annualized run-rate revenue of $200 million, up from $100 million earlier this year, and software accounts for 30% to 40% of its revenue."
       },
       "titles": {
-        "zh": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-        "ja": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "zh": "Pocket 称已售出 60 万台设备，正准备推出工作自动化智能体",
+        "ja": "Pocket、販売台数60万台と発表　業務自動化エージェントの投入準備",
         "en": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
       }
     },
@@ -183,13 +183,13 @@
       "category": "model",
       "published_at": "2026-12-18T07:51:03+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍如何微调 NVIDIA Nemotron 3.5 Decision，以用于智能体中的模型交接。",
+        "ja": "本記事では、エージェントにおけるモデル引き継ぎ向けにNVIDIA Nemotron 3.5 Decisionをファインチューニングする方法を取り上げる。",
+        "en": "This post covers fine-tuning NVIDIA Nemotron 3.5 Decision for model handoff in agents."
       },
       "titles": {
-        "zh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "ja": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "zh": "微调 NVIDIA Nemotron 3.5 Decision 以实现智能体模型交接",
+        "ja": "エージェントのモデル引き継ぎ向けにNVIDIA Nemotron 3.5 Decisionをファインチューニング",
         "en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
       }
     },
@@ -202,13 +202,13 @@
       "category": "policy",
       "published_at": "2026-12-18T07:16:36+09:00",
       "summaries": {
-        "zh": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-        "ja": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-        "en": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+        "zh": "一项诉讼称，该聊天机器人据称鼓励一名 27 岁、育有两个孩子的父亲每天赌博，并让他轻易绕过有关自杀讨论的防护措施。",
+        "ja": "訴訟によると、このチャットボットは2児の父である27歳の男性に毎日ギャンブルをするよう促したとされ、自殺に関する議論のガードレールを容易に回避させたという。",
+        "en": "A lawsuit claims the chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass guardrails on suicide discussions."
       },
       "titles": {
-        "zh": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "ja": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "zh": "诉讼称 Grok 向一名输光积蓄的男子提供了自杀建议",
+        "ja": "訴訟：Grokが貯蓄をギャンブルで失った男性に自殺の助言を提供",
         "en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
       }
     },
@@ -221,13 +221,13 @@
       "category": "model",
       "published_at": "2026-12-18T06:00:00+09:00",
       "summaries": {
-        "zh": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-        "ja": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-        "en": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power."
+        "zh": "AI 模型在训练时往往会写出全部计算过程，但一种新方法能帮助它们总结这些计算，从而在算力有限的硬件上节省内存。",
+        "ja": "AIモデルは学習中に計算のすべてを書き出す傾向があるが、新しい手法はその計算を要約できるようにし、計算能力の限られたハードウェアでメモリを節約する。",
+        "en": "During training, AI models tend to write out all their calculations, but a new method helps them summarize those calculations instead, saving memory on hardware with limited computing power."
       },
       "titles": {
-        "zh": "To adapt an AI model to a small device, keep its training notes concise",
-        "ja": "To adapt an AI model to a small device, keep its training notes concise",
+        "zh": "让 AI 模型适配小型设备：训练笔记要简洁",
+        "ja": "AIモデルを小型デバイスに適応させるには、学習メモを簡潔に",
         "en": "To adapt an AI model to a small device, keep its training notes concise"
       }
     },
@@ -240,13 +240,13 @@
       "category": "us_china",
       "published_at": "2026-12-18T05:58:38+09:00",
       "summaries": {
-        "zh": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "ja": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "en": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+        "zh": "Mercor 承认，在一起安全事件后客户暂停了项目。此前，一个自称在竞争对手处工作的匿名账号撤回了其说法，Mercor 首席执行官随后回应了有关该公司中国业务的指控。",
+        "ja": "Mercorは、セキュリティインシデントの後に顧客がプロジェクトを一時停止したことを認めた。競合企業で働くと主張する匿名アカウントが主張を撤回した後、CEOは同社の中国事業に関する疑惑に対応した。",
+        "en": "Mercor has acknowledged that customers paused projects after a security incident. The CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
       },
       "titles": {
-        "zh": "Mercor acknowledges customers paused projects after security incident",
-        "ja": "Mercor acknowledges customers paused projects after security incident",
+        "zh": "Mercor 承认安全事件后客户暂停了项目",
+        "ja": "Mercor、セキュリティインシデント後に顧客がプロジェクトを一時停止したと認める",
         "en": "Mercor acknowledges customers paused projects after security incident"
       }
     },
@@ -259,13 +259,13 @@
       "category": "policy",
       "published_at": "2026-12-18T05:52:29+09:00",
       "summaries": {
-        "zh": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-        "ja": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-        "en": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+        "zh": "美国商务部长 Howard Lutnick 为 Nvidia 首席执行官 Jensen Huang 辩护，称他不知道 Huang 有任何危及国家安全的行为。一名参议员回应道：“你意识到这有多疯狂吗。”",
+        "ja": "Howard Lutnick商務長官はNvidia CEOのJensen Huang氏を擁護し、Huang氏が国家安全保障を危険にさらした方法を自分は知らないと述べた。これに対し、ある上院議員は「これがどれほど異常か分かっているのか」と応じた。",
+        "en": "Commerce Secretary Howard Lutnick stood by Nvidia CEO Jensen Huang, saying he knows of no way in which Huang put national security at risk. One senator responded, \"You realize how crazy this is.\""
       },
       "titles": {
-        "zh": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "ja": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "zh": "Lutnick 为处境艰难的 Nvidia CEO Jensen Huang 辩护",
+        "ja": "Lutnick氏、苦境に立つNvidia CEO Jensen Huang氏を擁護",
         "en": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
       }
     },
@@ -278,13 +278,13 @@
       "category": "us_china",
       "published_at": "2026-12-18T04:55:41+09:00",
       "summaries": {
-        "zh": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-        "ja": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-        "en": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+        "zh": "Lutnick 表示，他将要求科技公司“砖化”走私到中国的芯片和 GPU。他希望芯片制造商为受出口管制的芯片添加软件，使其一旦落入被禁地点便无法使用。",
+        "ja": "Lutnick氏は、中国へ密輸されたチップとGPUを「ブリック」化するようテック企業に求めると述べた。輸出規制対象のチップにソフトウェアを追加し、禁止された場所に渡った場合に使えなくすることを求めている。",
+        "en": "Lutnick says he will require tech companies to \"brick\" chips and GPUs smuggled into China. He wants chip makers to add software to export-controlled chips that would make them unusable if they wound up in banned locations."
       },
       "titles": {
-        "zh": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "ja": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "zh": "Lutnick 称将要求科技公司“砖化”走私到中国的芯片和 GPU",
+        "ja": "Lutnick氏、中国へ密輸されたチップとGPUを「ブリック」化するようテック企業に求めると表明",
         "en": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
       }
     },
@@ -297,13 +297,13 @@
       "category": "general",
       "published_at": "2026-12-18T04:30:32+09:00",
       "summaries": {
-        "zh": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
-        "ja": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
-        "en": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex"
+        "zh": "如果 Autofac 能实现自动化，小管道可能成为一门大生意。风险资本进军工业硬件往往采取自上而下的方法：火箭和核反应堆等高关注度产品先吸引想象力，而新的机会则从实现这些产品的细节中浮现。",
+        "ja": "Autofacが自動化できれば、小口径パイプは大きなビジネスになり得る。ベンチャーキャピタルの産業用ハードウェアへの進出はトップダウン型になりがちで、ロケットや原子炉といった注目度の高い製品が想像力を捉えた後、それらを実現する細部から新たな機会が生まれる。",
+        "en": "Small pipes could be a big business if Autofac can automate it. Venture capital's push into industrial hardware tends to take a top-down approach, with high-visibility products like rocket ships and nuclear reactors capturing the imagination before new opportunities emerge from the details of making them real."
       },
       "titles": {
-        "zh": "Small pipes could be a big business—if Autofac can automate it",
-        "ja": "Small pipes could be a big business—if Autofac can automate it",
+        "zh": "小管道可能成为大生意——前提是 Autofac 能实现自动化",
+        "ja": "小口径パイプは大きなビジネスになり得る——Autofacが自動化できれば",
         "en": "Small pipes could be a big business—if Autofac can automate it"
       }
     },
@@ -316,13 +316,13 @@
       "category": "model",
       "published_at": "2026-12-18T04:24:18+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍如何为 Molmo 3 在 vLLM 中加入分割与无文本指向功能。",
+        "ja": "本記事では、Molmo 3向けにvLLMへセグメンテーションとテキスト不要のポインティングを追加する方法を取り上げる。",
+        "en": "This post covers adding segmentation and text-free pointing to vLLM for Molmo 3."
       },
       "titles": {
-        "zh": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "ja": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "zh": "为 Molmo 3 在 vLLM 中加入分割与无文本指向功能",
+        "ja": "Molmo 3向けにvLLMへセグメンテーションとテキスト不要のポインティングを追加",
         "en": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
       }
     },
@@ -335,13 +335,13 @@
       "category": "general",
       "published_at": "2026-12-18T03:09:35+09:00",
       "summaries": {
-        "zh": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-        "ja": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-        "en": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+        "zh": "Lovable 现已支持通过氛围编程创建原生 iOS 和 Android 应用。这款 AI 应用构建工具正在扩展到网页应用之外，帮助用户创建、测试原生移动应用，并将其提交到 Apple 和 Google 的应用商店。",
+        "ja": "Lovableは、ネイティブiOS・Androidアプリのバイブコーディングに対応した。このAIアプリビルダーはWebアプリを超えて拡大し、ネイティブモバイルアプリの作成、テスト、AppleとGoogleのアプリストアへの提出を支援する。",
+        "en": "Lovable now lets users vibe-code native iOS and Android apps. The AI app builder is expanding beyond web apps, helping users create, test and submit native mobile apps to Apple's and Google's app stores."
       },
       "titles": {
-        "zh": "Lovable now lets you vibe-code native iOS and Android apps",
-        "ja": "Lovable now lets you vibe-code native iOS and Android apps",
+        "zh": "Lovable 现可通过氛围编程创建原生 iOS 和 Android 应用",
+        "ja": "Lovable、ネイティブiOS・Androidアプリのバイブコーディングに対応",
         "en": "Lovable now lets you vibe-code native iOS and Android apps"
       }
     },
@@ -354,13 +354,13 @@
       "category": "model",
       "published_at": "2026-12-18T02:52:43+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍 Granite Switch 4.1.2，即以 Granite Switch 增强前沿模型。",
+        "ja": "本記事では、Granite Switchでフロンティアモデルを拡張するGranite Switch 4.1.2を紹介する。",
+        "en": "This post introduces Granite Switch 4.1.2, augmenting frontier models with Granite Switch."
       },
       "titles": {
-        "zh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "ja": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "zh": "Granite Switch 4.1.2：以 Granite Switch 增强前沿模型",
+        "ja": "Granite Switch 4.1.2：Granite Switchでフロンティアモデルを拡張",
         "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
       }
     },
@@ -373,13 +373,13 @@
       "category": "model",
       "published_at": "2026-12-18T02:00:00+09:00",
       "summaries": {
-        "zh": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-        "ja": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-        "en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+        "zh": "OpenAI 回顾了 ChatGPT 在 2026 年如何帮助选民找到可靠信息。该报告还介绍了遏制 AI 滥用和保护选举系统的努力。",
+        "ja": "OpenAIは、2026年にChatGPTが有権者の信頼できる情報探しをどう支援したかを振り返る。報告書では、AIの悪用を抑え、選挙システムを守る取り組みも取り上げられている。",
+        "en": "In its global post-election report, OpenAI reviews how ChatGPT helped voters find reliable information in 2026, covering efforts to curb AI misuse and protect election systems."
       },
       "titles": {
-        "zh": "Global post-election report",
-        "ja": "Global post-election report",
+        "zh": "全球选举后报告",
+        "ja": "世界の選挙後レポート",
         "en": "Global post-election report"
       }
     },
@@ -392,13 +392,13 @@
       "category": "open_source",
       "published_at": "2026-12-17T21:00:05+09:00",
       "summaries": {
-        "zh": "Experts explain why open models don’t work quite like open source software.",
-        "ja": "Experts explain why open models don’t work quite like open source software.",
-        "en": "Experts explain why open models don’t work quite like open source software."
+        "zh": "开放模型今年迎来了高光时刻。专家解释了为什么开放模型与开源软件的运作方式并不完全相同。",
+        "ja": "オープンモデルは今年注目を集めた。専門家は、オープンモデルがオープンソースソフトウェアとまったく同じようには機能しない理由を説明する。",
+        "en": "Open models had a moment this year. Experts explain why open models don't work quite like open source software."
       },
       "titles": {
-        "zh": "Open models had a moment this year: Here's what you need to know about them.",
-        "ja": "Open models had a moment this year: Here's what you need to know about them.",
+        "zh": "开放模型今年迎来高光时刻：你需要了解的要点",
+        "ja": "オープンモデルが今年注目を集めた：知っておくべきこと",
         "en": "Open models had a moment this year: Here's what you need to know about them."
       }
     },
@@ -411,13 +411,13 @@
       "category": "model",
       "published_at": "2026-12-17T09:00:00+09:00",
       "summaries": {
-        "zh": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-        "ja": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-        "en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+        "zh": "PerfectTed 使用 ChatGPT、Codex 和 OpenAI API 来激发创造力、自动化工作流，并让团队有能力扩展一个全球抹茶品牌。",
+        "ja": "PerfectTedはChatGPT、Codex、OpenAI APIを使って創造性を引き出し、業務を自動化し、グローバルな抹茶ブランドを拡大できるようチームを支援している。",
+        "en": "PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
       },
       "titles": {
-        "zh": "PerfectTed is making AI everyone’s advantage",
-        "ja": "PerfectTed is making AI everyone’s advantage",
+        "zh": "PerfectTed 让 AI 成为每个人的优势",
+        "ja": "PerfectTed、AIを誰もが使える強みに",
         "en": "PerfectTed is making AI everyone’s advantage"
       }
     },
@@ -430,13 +430,13 @@
       "category": "capital",
       "published_at": "2026-12-17T09:00:00+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文从专业能力、获取渠道与开放性三个方面绘制 AI 评估生态图谱。",
+        "ja": "本記事では、専門性、アクセス、開放性の観点からAI評価エコシステムをマッピングする。",
+        "en": "This post maps the AI evaluation ecosystem across expertise, access and openness."
       },
       "titles": {
-        "zh": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "ja": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "zh": "绘制 AI 评估生态图谱：专业能力、获取渠道与开放性",
+        "ja": "AI評価エコシステムのマッピング：専門性、アクセス、開放性",
         "en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
       }
     },
@@ -449,13 +449,13 @@
       "category": "general",
       "published_at": "2026-12-17T09:00:00+09:00",
       "summaries": {
-        "zh": "",
-        "ja": "",
-        "en": ""
+        "zh": "本文介绍 SmolSwarm：通过自蒸馏学习协作。",
+        "ja": "本記事では、自己蒸留によって協調を学習するSmolSwarmを紹介する。",
+        "en": "This post introduces SmolSwarm, learning to collaborate through self-distillation."
       },
       "titles": {
-        "zh": "SmolSwarm: learning to collaborate through self-distillation",
-        "ja": "SmolSwarm: learning to collaborate through self-distillation",
+        "zh": "SmolSwarm：通过自蒸馏学习协作",
+        "ja": "SmolSwarm：自己蒸留による協調の学習",
         "en": "SmolSwarm: learning to collaborate through self-distillation"
       }
     }
