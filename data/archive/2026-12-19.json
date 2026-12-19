@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T09:10:01.857714+09:00",
+  "count": 24,
+  "items": [
+    {
+      "source": "arXiv cs.AI",
+      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+      "link": "https://arxiv.org/abs/2612.27759",
+      "summary": "arXiv:2612.27759v1 Announce Type: cross \nAbstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under li",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "industry",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.27759v1 Announce Type: cross \nAbstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under li",
+        "ja": "arXiv:2612.27759v1 Announce Type: cross \nAbstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under li",
+        "en": "arXiv:2612.27759v1 Announce Type: cross \nAbstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under li"
+      },
+      "titles": {
+        "zh": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+        "ja": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+        "en": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings"
+      }
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models",
+      "link": "https://arxiv.org/abs/2612.28365",
+      "summary": "arXiv:2612.28365v1 Announce Type: new \nAbstract: Bilge is a family of open-weight Turkish-first models released in December 2026 by B\\.ILGEM, the informatics and information security research centre of the Scientific and Technological Research Council of T\\\"urkiye. We evaluate its three downloadable",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.28365v1 Announce Type: new \nAbstract: Bilge is a family of open-weight Turkish-first models released in December 2026 by B\\.ILGEM, the informatics and information security research centre of the Scientific and Technological Research Council of T\\\"urkiye. We evaluate its three downloadable",
+        "ja": "arXiv:2612.28365v1 Announce Type: new \nAbstract: Bilge is a family of open-weight Turkish-first models released in December 2026 by B\\.ILGEM, the informatics and information security research centre of the Scientific and Technological Research Council of T\\\"urkiye. We evaluate its three downloadable",
+        "en": "arXiv:2612.28365v1 Announce Type: new \nAbstract: Bilge is a family of open-weight Turkish-first models released in December 2026 by B\\.ILGEM, the informatics and information security research centre of the Scientific and Technological Research Council of T\\\"urkiye. We evaluate its three downloadable"
+      },
+      "titles": {
+        "zh": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models",
+        "ja": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models",
+        "en": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "link": "https://arxiv.org/abs/2612.27320",
+      "summary": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o",
+        "ja": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o",
+        "en": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes o"
+      },
+      "titles": {
+        "zh": "From Assistants to Coworkers: AI Agents in the Enterprise",
+        "ja": "From Assistants to Coworkers: AI Agents in the Enterprise",
+        "en": "From Assistants to Coworkers: AI Agents in the Enterprise"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "link": "https://arxiv.org/abs/2612.27429",
+      "summary": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Pala",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "model",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Pala",
+        "ja": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Pala",
+        "en": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Pala"
+      },
+      "titles": {
+        "zh": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+        "ja": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+        "en": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework"
+      }
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "link": "https://arxiv.org/abs/2612.27533",
+      "summary": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Mar",
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "category": "capital",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "summaries": {
+        "zh": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Mar",
+        "ja": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Mar",
+        "en": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Mar"
+      },
+      "titles": {
+        "zh": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+        "ja": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+        "en": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "date": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "category": "model",
+      "published_at": "2026-12-19T07:19:44+09:00",
+      "summaries": {
+        "zh": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "ja": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "en": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+      },
+      "titles": {
+        "zh": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "ja": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "date": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "category": "model",
+      "published_at": "2026-12-18T10:32:25+09:00",
+      "summaries": {
+        "zh": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "ja": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "en": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+      },
+      "titles": {
+        "zh": "Thinking Machines launches its real-time AI model in limited preview",
+        "ja": "Thinking Machines launches its real-time AI model in limited preview",
+        "en": "Thinking Machines launches its real-time AI model in limited preview"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "date": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "category": "capital",
+      "published_at": "2026-12-18T10:02:00+09:00",
+      "summaries": {
+        "zh": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "ja": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "en": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+      },
+      "titles": {
+        "zh": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "ja": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "en": "India’s deep tech ambitions collide with its VCs’ risk appetite"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "date": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "category": "general",
+      "published_at": "2026-12-19T08:43:27+09:00",
+      "summaries": {
+        "zh": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "ja": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "en": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+      },
+      "titles": {
+        "zh": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "ja": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "date": "Fri, 18 Dec 2026 21:59:31 +0000",
+      "category": "model",
+      "published_at": "2026-12-19T06:59:31+09:00",
+      "summaries": {
+        "zh": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+        "ja": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+        "en": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+      },
+      "titles": {
+        "zh": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "ja": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "en": "Mom sues Google, says Gemini urged teen daughter to run away"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "date": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "category": "policy",
+      "published_at": "2026-12-19T05:48:26+09:00",
+      "summaries": {
+        "zh": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "ja": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "en": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+      },
+      "titles": {
+        "zh": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "ja": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "date": "Fri, 18 Dec 2026 17:59:32 +0000",
+      "category": "general",
+      "published_at": "2026-12-19T02:59:32+09:00",
+      "summaries": {
+        "zh": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+        "ja": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+        "en": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
+      },
+      "titles": {
+        "zh": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+        "ja": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+        "en": "Drone swarm talks like dolphins to hide military comms while hunting subs"
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "date": "Fri, 18 Dec 2026 17:00:22 +0000",
+      "category": "model",
+      "published_at": "2026-12-19T02:00:22+09:00",
+      "summaries": {
+        "zh": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+        "ja": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+        "en": "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
+      },
+      "titles": {
+        "zh": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "ja": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "en": "Anthropic wants to solve biology. It needs scientists’ help."
+      }
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "date": "Fri, 18 Dec 2026 16:33:45 +0000",
+      "category": "model",
+      "published_at": "2026-12-19T01:33:45+09:00",
+      "summaries": {
+        "zh": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+        "ja": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+        "en": "Gemini Helium outclasses Hydrogen while using fewer tokens."
+      },
+      "titles": {
+        "zh": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "ja": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+      }
+    },
+    {
+      "source": "MIT News AI",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "date": "Fri, 18 Dec 2026 11:00:00 -0500",
+      "category": "general",
+      "published_at": "2026-12-19T01:00:00+09:00",
+      "summaries": {
+        "zh": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+        "ja": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+        "en": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
+      },
+      "titles": {
+        "zh": "Concerto Biosciences is tapping into the power of microbial communities",
+        "ja": "Concerto Biosciences is tapping into the power of microbial communities",
+        "en": "Concerto Biosciences is tapping into the power of microbial communities"
+      }
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "category": "model",
+      "published_at": "2026-12-19T01:00:00+09:00",
+      "summaries": {
+        "zh": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "ja": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "en": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+      },
+      "titles": {
+        "zh": "OpenAI adds live video chat to ChatGPT",
+        "ja": "OpenAI adds live video chat to ChatGPT",
+        "en": "OpenAI adds live video chat to ChatGPT"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "date": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-18T20:30:00+09:00",
+      "summaries": {
+        "zh": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "ja": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      },
+      "titles": {
+        "zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "ja": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "summaries": {
+        "zh": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "ja": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+      },
+      "titles": {
+        "zh": "How we built Intelligent UI in ChatGPT",
+        "ja": "How we built Intelligent UI in ChatGPT",
+        "en": "How we built Intelligent UI in ChatGPT"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "summaries": {
+        "zh": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "ja": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+      },
+      "titles": {
+        "zh": "Introducing GPT-Live-1.2 with full-duplex video",
+        "ja": "Introducing GPT-Live-1.2 with full-duplex video",
+        "en": "Introducing GPT-Live-1.2 with full-duplex video"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "summary": "",
+      "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "category": "general",
+      "published_at": "2026-12-18T14:00:13+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "ja": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "summaries": {
+        "zh": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "ja": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      },
+      "titles": {
+        "zh": "From better models to faster inference with Etched",
+        "ja": "From better models to faster inference with Etched",
+        "en": "From better models to faster inference with Etched"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "category": "model",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "summaries": {
+        "zh": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "ja": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "en": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+      },
+      "titles": {
+        "zh": "Market beyond your means",
+        "ja": "Market beyond your means",
+        "en": "Market beyond your means"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "category": "capital",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "summaries": {
+        "zh": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "en": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+      },
+      "titles": {
+        "zh": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "en": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "category": "industry",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "summaries": {
+        "zh": "",
+        "ja": "",
+        "en": ""
+      },
+      "titles": {
+        "zh": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "ja": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+      }
+    }
+  ]
+}
